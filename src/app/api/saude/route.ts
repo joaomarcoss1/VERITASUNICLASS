@@ -1,0 +1,25 @@
+import { NextResponse } from "next/server";
+import { createClient } from "@supabase/supabase-js";
+import { SUPABASE_ANON_KEY, SUPABASE_URL, isDemoMode } from "@/lib/env";
+
+export const dynamic = "force-dynamic";
+
+/**
+ * Diagnóstico de implantação: confirma se o Supabase está configurado e se
+ * o banco foi instalado (lê tabelas públicas do catálogo com a chave pública).
+ * Não expõe dados de alunos nem segredos.
+ */
+export async function GET() {
+  if (isDemoMode) return NextResponse.json({ modo: "demonstracao", supabase: false });
+  const sb = createClient(SUPABASE_URL, SUPABASE_ANON_KEY, { auth: { persistSession: false } });
+  const [planos, auth] = await Promise.all([
+    sb.from("plans").select("id", { count: "exact", head: true }),
+    fetch(`${SUPABASE_URL}/auth/v1/health`, { headers: { apikey: SUPABASE_ANON_KEY }, cache: "no-store" }).then((r) => r.status).catch(() => 0),
+  ]);
+  return NextResponse.json({
+    modo: "producao",
+    supabase: true,
+    auth: auth === 200 ? "ok" : `status ${auth}`,
+    banco: planos.error ? { instalado: false, erro: planos.error.message } : { instalado: (planos.count ?? 0) > 0, planos: planos.count },
+  });
+}
