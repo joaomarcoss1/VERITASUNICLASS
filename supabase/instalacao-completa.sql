@@ -1046,8 +1046,12 @@ revoke execute on function public.refresh_topic_mastery(uuid) from authenticated
 do $$
 begin
   if exists (select 1 from pg_available_extensions where name = 'pg_cron') then
-    create extension if not exists pg_cron;
-    perform cron.schedule('vu-topic-mastery', '* * * * *', 'select public.refresh_topic_mastery()');
+    begin
+      create extension if not exists pg_cron;
+      perform cron.schedule('vu-topic-mastery', '* * * * *', 'select public.refresh_topic_mastery()');
+    exception when others then
+      raise notice 'pg_cron não ativado (%). Ative em Database > Extensions e agende refresh_topic_mastery depois.', sqlerrm;
+    end;
   end if;
 end $$;
 
