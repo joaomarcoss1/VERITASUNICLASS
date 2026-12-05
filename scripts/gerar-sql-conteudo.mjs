@@ -53,3 +53,16 @@ for (const cu of c) {
 out += "select 'Fase 2 instalada: ' || (select count(*) from public.questions where status = 'publicado') || ' questões, ' || (select count(*) from public.lessons where code is not null) || ' aulas.' as resultado;\n";
 writeFileSync("supabase/fase-2.sql", out);
 console.log("supabase/fase-2.sql", out.length, "bytes");
+
+// ---------------------------------------------------------------------
+// FASE 3: funções + índice das provas do ENEM → supabase/fase-3.sql
+// ---------------------------------------------------------------------
+const enem = JSON.parse(readFileSync("src/conteudo/dados/enem.json", "utf8"));
+const indice = JSON.stringify(enem.map((x) => [x.id, x.disciplina, x.assunto, x.ano, x.alternativas.length, x.correta]));
+if (indice.includes("$ENEM$")) throw new Error("delimitador em conflito");
+const fase3 = readFileSync("supabase/fase-3-funcoes.sql", "utf8").replace("__INDICE_ENEM__", indice);
+writeFileSync(
+  "supabase/fase-3.sql",
+  `-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão (edite supabase/fase-3-funcoes.sql).\n${fase3}`,
+);
+console.log(`fase-3.sql: ${enem.length} questões do ENEM no índice (${(fase3.length / 1024).toFixed(0)} KB)`);

@@ -9,6 +9,8 @@ const securityHeaders = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
+  // Importação de questões no painel (arquivos JSON/CSV de até 8 MB)
+  experimental: { serverActions: { bodySizeLimit: "10mb" } },
   async headers() {
     return [{ source: "/(.*)", headers: securityHeaders }];
   },

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ClipboardList, History, Timer } from "lucide-react";
+import { ClipboardList, GraduationCap, History, Timer } from "lucide-react";
 import { EDITAIS } from "@/lib/catalog";
 import { getProgresso } from "@/lib/progresso";
 import { CabecalhoPagina, Card, CardTitulo } from "@/components/ui/card";
@@ -16,6 +16,15 @@ export default async function SimuladosPage() {
     sub: `${e.banca} · ${Object.keys(e.pesos).length} disciplinas · nota de corte ${e.notaCorte}%`,
     href: `/simulados/realizar?d=${Object.keys(e.pesos).join(",")}&n=20&r=${e.banca === "Cebraspe" ? "cebraspe" : "sem_penalidade"}&t=40&titulo=${encodeURIComponent(`Simulado ${e.nome.split("—")[0].trim()}`)}`,
   }));
+  const enem = [
+    { titulo: "ENEM · 1º dia (Linguagens + Humanas)", d: "enem-linguagens,enem-humanas", n: 90, t: 330 },
+    { titulo: "ENEM · 2º dia (Natureza + Matemática)", d: "enem-natureza,enem-matematica", n: 90, t: 300 },
+    { titulo: "ENEM · Matemática", d: "enem-matematica", n: 45, t: 150 },
+    { titulo: "ENEM · Ciências da Natureza", d: "enem-natureza", n: 45, t: 150 },
+    { titulo: "ENEM · Ciências Humanas", d: "enem-humanas", n: 45, t: 150 },
+    { titulo: "ENEM · Linguagens e Códigos", d: "enem-linguagens", n: 45, t: 150 },
+    { titulo: "ENEM · Treino rápido (todas as áreas)", d: "enem-linguagens,enem-humanas,enem-natureza,enem-matematica", n: 20, t: 60 },
+  ];
   return (
     <div className="escalonado space-y-6">
       <CabecalhoPagina sobretitulo="Praticar" titulo="Simulados" descricao="Provas cronometradas com correção na regra da banca (inclusive a do Cebraspe: um erro anula um acerto)." />
@@ -40,6 +49,21 @@ export default async function SimuladosPage() {
           </ul>
         </Card>
       </div>
+
+      <Card>
+        <CardTitulo icone={<GraduationCap />} subtitulo="Questões oficiais do INEP (2009–2023), sorteadas a cada tentativa">Simulados ENEM</CardTitulo>
+        <ul className="grid gap-2.5 sm:grid-cols-2 xl:grid-cols-3">
+          {enem.map((p) => (
+            <li key={p.titulo}>
+              <Link href={`/simulados/realizar?d=${p.d}&n=${p.n}&r=sem_penalidade&t=${p.t}&titulo=${encodeURIComponent(p.titulo)}`} className="group flex h-full items-center gap-3 rounded-xl border border-borda p-3.5 transition hover:border-borda-forte hover:bg-superficie-alta/60">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg text-white" style={{ background: `var(--disc-${p.d.split(",")[0]})` }}><GraduationCap className="h-4 w-4" /></span>
+                <span className="min-w-0 flex-1"><span className="block text-sm font-semibold">{p.titulo}</span><span className="block text-[0.75rem] text-texto-suave">{p.n} questões · {Math.floor(p.t / 60)}h{p.t % 60 ? String(p.t % 60).padStart(2, "0") : ""}</span></span>
+                <span className="text-[0.8125rem] font-semibold text-info">Iniciar →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Card>
 
       <Card>
         <CardTitulo icone={<History />} subtitulo="Seus últimos simulados">Histórico</CardTitulo>

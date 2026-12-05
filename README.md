@@ -63,3 +63,10 @@ Acervo em `src/conteudo/dados/` (questões comentadas, cursos, aulas com apostil
 Para gravar o progresso dos alunos no banco, rode `supabase/fase-2.sql` no SQL Editor do Supabase
 (gerado por `node scripts/gerar-sql-conteudo.mjs`; pode ser executado mais de uma vez).
 Sem esse passo a plataforma funciona do mesmo jeito, guardando o progresso num cookie do navegador.
+
+## Fase 3 — ENEM oficial, importador e videoaulas
+
+- **2.689 questões do ENEM 2009–2023** (INEP) com gabarito oficial e imagens, em `src/conteudo/dados/enem.json` (fonte: API pública enem.dev). Filtros por origem, ano e banca no Banco de Questões; simulados ENEM por área e por dia de prova (90 questões).
+- **`supabase/fase-3.sql`** (rode depois da fase 2): disciplinas do ENEM, índice das provas com gabarito (para registrar respostas, estatísticas e simulados no banco), importador `importar_questoes`, vídeos das aulas (`definir_video_aula` / `videos_das_aulas`). Gerado por `node scripts/gerar-sql-conteudo.mjs` a partir de `supabase/fase-3-funcoes.sql`.
+- **Painel `/admin`** (papéis professor/revisor/admin + 2FA em `/configuracoes/seguranca`): importar questões em JSON/CSV, vincular vídeos do YouTube por aula ou playlist inteira por curso.
+- **YouTube**: funciona sem chave (oEmbed para validar vídeos e feed RSS para os 15 últimos vídeos de uma playlist). Opcional: `YOUTUBE_API_KEY` na Vercel para playlists com até 200 vídeos.

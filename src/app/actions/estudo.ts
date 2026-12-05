@@ -1,11 +1,12 @@
 "use server";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
-import { aulasDoCurso, cursoPorSlug, letras, localizarAula, questaoPorId } from "@/conteudo";
+import { CODIGO_QUESTAO, aulasDoCurso, cursoPorSlug, letras, localizarAula, questaoPorId } from "@/conteudo";
+import { responderImportada } from "@/lib/questoes";
 import { estatisticaQuestao, getProgresso, nomeDoAluno, salvarAulaConcluida, salvarCertificado, salvarResposta, salvarSimulado } from "@/lib/progresso";
 
 const Resp = z.object({
-  id: z.string().regex(/^q-\d{3}$/),
+  id: z.string().max(60).regex(CODIGO_QUESTAO),
   letra: z.string().min(1).max(1),
   origem: z.enum(["banco", "aula", "revisao", "diagnostico"]).default("banco"),
   tempo: z.number().int().min(0).max(7200).optional(),
@@ -18,7 +19,14 @@ export async function responderQuestao(input: z.input<typeof Resp>): Promise<Cor
   const d = Resp.safeParse(input);
   if (!d.success) return { ok: false, erro: "Resposta inválida." };
   const q = questaoPorId(d.data.id);
-  if (!q || !letras(q).includes(d.data.letra)) return { ok: false, erro: "Questão ou alternativa inválida." };
+  if (!q) {
+    // Questão importada pelo painel: a correção acontece no banco
+    const r = await responderImportada(d.data.id, d.data.letra, d.data.origem, d.data.tempo);
+    if (!r) return { ok: false, erro: "Questão não encontrada." };
+    revalidatePath("/inicio");
+    return { ok: true, ...r, estatistica: await estatisticaQuestao(d.data.id) };
+  }
+  if (!letras(q).includes(d.data.letra)) return { ok: false, erro: "Questão ou alternativa inválida." };
   const correta = q.correta === d.data.letra;
   await salvarResposta(q.id, d.data.letra, correta, d.data.origem, d.data.tempo);
   const estatistica = await estatisticaQuestao(q.id);
@@ -39,7 +47,7 @@ const Sim = z.object({
   titulo: z.string().min(1).max(120),
   regra: z.enum(["sem_penalidade", "cebraspe"]),
   duracao: z.number().int().min(1).max(600),
-  questoes: z.array(z.string().regex(/^q-\d{3}$/)).min(1).max(120),
+  questoes: z.array(z.string().max(60).regex(CODIGO_QUESTAO)).min(1).max(120),
   respostas: z.record(z.string(), z.string().max(1)),
 });
 

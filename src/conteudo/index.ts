@@ -8,6 +8,7 @@
  */
 import questoesJson from "./dados/questoes.json";
 import cursosJson from "./dados/cursos.json";
+import enemJson from "./dados/enem.json";
 
 export type Letra = string;
 export type Questao = {
@@ -22,6 +23,10 @@ export type Questao = {
   alternativas: string[];
   correta: Letra;
   comentario: string;
+  /** Órgão/prova de origem (ex.: "ENEM"). */
+  orgao?: string;
+  /** Crédito da fonte oficial, exibido junto da questão. */
+  fonte?: string;
 };
 export type QuestaoPublica = Omit<Questao, "correta" | "comentario">;
 
@@ -29,7 +34,13 @@ export type Aula = { id: string; titulo: string; assunto: string; disciplina: st
 export type Modulo = { id: string; titulo: string; aulas: Aula[] };
 export type Curso = { slug: string; titulo: string; descricao: string; area: string; horas: number; modulos: Modulo[] };
 
-export const QUESTOES = questoesJson as Questao[];
+/** Questões inéditas Veritas (comentadas) + provas oficiais do ENEM (INEP, 2009–2023). */
+export const QUESTOES_VERITAS = questoesJson as Questao[];
+export const QUESTOES_ENEM = enemJson as Questao[];
+export const QUESTOES: Questao[] = [...QUESTOES_VERITAS, ...QUESTOES_ENEM];
+const POR_ID = new Map(QUESTOES.map((q) => [q.id, q]));
+/** Formato dos códigos de questão aceitos pelas ações do servidor. */
+export const CODIGO_QUESTAO = /^(q-\d{3}|enem-\d{4}-\d{3}(-[a-z]{1,2})?|[a-z0-9]{2,12}-[a-z0-9-]{1,40})$/;
 export const CURSOS = cursosJson as Curso[];
 
 export function letras(q: Pick<Questao, "tipo" | "alternativas">): string[] {
@@ -42,7 +53,7 @@ export function publica(q: Questao): QuestaoPublica {
   return resto;
 }
 
-export const questaoPorId = (id: string) => QUESTOES.find((q) => q.id === id);
+export const questaoPorId = (id: string) => POR_ID.get(id);
 export const cursoPorSlug = (slug: string) => CURSOS.find((c) => c.slug === slug);
 export const aulasDoCurso = (c: Curso) => c.modulos.flatMap((m) => m.aulas);
 

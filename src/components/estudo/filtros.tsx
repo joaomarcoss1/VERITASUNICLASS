@@ -6,7 +6,7 @@ import { CONTEUDOS, DISCIPLINAS } from "@/lib/catalog";
 const sel = "h-10 w-full min-w-0 rounded-lg border border-borda bg-superficie px-3 text-sm text-texto outline-none transition focus:border-info focus:ring-2 focus:ring-info/20";
 
 /** Filtros combináveis do banco de questões (estado na URL, compartilhável). */
-export function FiltrosQuestoes({ total }: { total: number }) {
+export function FiltrosQuestoes({ total, anos, bancas }: { total: number; anos: number[]; bancas: string[] }) {
   const router = useRouter();
   const sp = useSearchParams();
   const v = (k: string) => sp.get(k) ?? "";
@@ -21,7 +21,7 @@ export function FiltrosQuestoes({ total }: { total: number }) {
 
   const disc = v("d");
   const assuntos = disc ? CONTEUDOS[disc] ?? [] : [];
-  const ativos = ["d", "a", "t", "b", "n", "s", "q"].filter((k) => v(k)).length;
+  const ativos = ["d", "a", "t", "b", "n", "s", "q", "o", "y"].filter((k) => v(k)).length;
 
   return (
     <div className="cartao-premium rounded-2xl border border-borda p-4 sm:p-5">
@@ -52,8 +52,18 @@ export function FiltrosQuestoes({ total }: { total: number }) {
         </select>
         <select aria-label="Estilo de banca" className={sel} value={v("b")} onChange={(e) => mudar("b", e.target.value)}>
           <option value="">Todas as bancas</option>
-          <option value="Cebraspe">Estilo Cebraspe (certo/errado)</option>
-          <option value="FCC">Estilo FCC (múltipla escolha)</option>
+          {bancas.map((b) => (
+            <option key={b} value={b}>{b === "Cebraspe" ? "Estilo Cebraspe (certo/errado)" : b === "FCC" ? "Estilo FCC (múltipla escolha)" : b === "INEP" ? "INEP (ENEM)" : b}</option>
+          ))}
+        </select>
+        <select aria-label="Origem" className={sel} value={v("o")} onChange={(e) => mudar("o", e.target.value)}>
+          <option value="">Todas as origens</option>
+          <option value="veritas">Inéditas Veritas (comentadas)</option>
+          <option value="enem">Provas oficiais do ENEM</option>
+        </select>
+        <select aria-label="Ano" className={sel} value={v("y")} onChange={(e) => mudar("y", e.target.value)}>
+          <option value="">Todos os anos</option>
+          {anos.map((a) => <option key={a} value={a}>{a}</option>)}
         </select>
         <select aria-label="Situação" className={sel} value={v("s")} onChange={(e) => mudar("s", e.target.value)}>
           <option value="">Todas as questões</option>
@@ -72,8 +82,8 @@ export function FiltrosQuestoes({ total }: { total: number }) {
           <option value="multipla_escolha">Múltipla escolha</option>
           <option value="certo_errado">Certo ou errado</option>
         </select>
-        <p className="flex items-center text-[0.8125rem] text-texto-suave sm:col-span-2 lg:col-span-2 lg:justify-end">
-          <strong className="num mr-1 font-semibold text-texto">{total}</strong> questão(ões) encontrada(s)
+        <p className="flex items-center text-[0.8125rem] text-texto-suave sm:col-span-2 lg:col-span-4 lg:justify-end">
+          <strong className="num mr-1 font-semibold text-texto">{total.toLocaleString("pt-BR")}</strong> questão(ões) encontrada(s)
         </p>
       </form>
     </div>

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, ChevronLeft, ChevronRight, Download, PlayCircle } from "lucide-react";
 import { aulasDoCurso, cursoPorSlug, parseMapa, publica, questoesDoAssunto } from "@/conteudo";
 import { getProgresso } from "@/lib/progresso";
+import { videosDasAulas } from "@/lib/questoes";
 import { nomeDisciplina } from "@/lib/catalog";
 import { AbasAula } from "@/components/estudo/abas-aula";
 import { Apostila } from "@/components/estudo/apostila";
@@ -41,10 +42,12 @@ export default async function AulaPage({ params }: P) {
   const cor = `var(--disc-${a.disciplina})`;
   const base = `/cursos/${c.slug}/aula`;
   const proxima = aulas[i + 1] ? `${base}/${i + 2}` : undefined;
+  const yt = (await videosDasAulas())[a.id];
+  const src = yt ? `https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1` : a.video;
 
-  const video = a.video ? (
+  const video = src ? (
     <div className="aspect-video overflow-hidden rounded-2xl border border-borda bg-black">
-      <iframe src={a.video} title={a.titulo} className="h-full w-full" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+      <iframe src={src} title={a.titulo} className="h-full w-full" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
     </div>
   ) : (
     <div className="relative grid aspect-video place-items-center overflow-hidden rounded-2xl bg-[linear-gradient(160deg,#13233D,#0E1B2E_60%,#0B1626)] text-center text-white">

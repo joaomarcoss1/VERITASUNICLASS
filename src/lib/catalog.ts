@@ -32,7 +32,14 @@ export const DISCIPLINAS = [
   { id: "raciocinio-logico", nome: "Raciocínio Lógico", curto: "Rac. Lógico" },
   { id: "informatica", nome: "Informática", curto: "Informática" },
   { id: "direito-penal", nome: "Direito Penal", curto: "Penal" },
+  { id: "enem-linguagens", nome: "ENEM · Linguagens e Códigos", curto: "Linguagens" },
+  { id: "enem-humanas", nome: "ENEM · Ciências Humanas", curto: "Humanas" },
+  { id: "enem-natureza", nome: "ENEM · Ciências da Natureza", curto: "Natureza" },
+  { id: "enem-matematica", nome: "ENEM · Matemática", curto: "Matemática" },
 ] as const;
+
+/** Disciplinas das provas do ENEM (questões oficiais do INEP). */
+export const DISCIPLINAS_ENEM = ["enem-linguagens", "enem-humanas", "enem-natureza", "enem-matematica"] as const;
 
 export const CONTEUDOS: Record<string, string[]> = {
   portugues: ["Interpretação de texto", "Concordância verbal e nominal", "Regência e crase", "Pontuação", "Classes de palavras", "Coesão e coerência"],
@@ -41,6 +48,10 @@ export const CONTEUDOS: Record<string, string[]> = {
   "raciocinio-logico": ["Proposições e conectivos", "Equivalências lógicas", "Porcentagem", "Análise combinatória", "Probabilidade"],
   informatica: ["Segurança da informação", "Redes e internet", "Planilhas eletrônicas", "Sistemas operacionais", "Computação em nuvem"],
   "direito-penal": ["Aplicação da lei penal", "Teoria do crime", "Excludentes de ilicitude", "Crimes contra a Administração Pública"],
+  "enem-linguagens": ["Linguagens e Códigos", "Língua inglesa", "Língua espanhola"],
+  "enem-humanas": ["Ciências Humanas"],
+  "enem-natureza": ["Ciências da Natureza"],
+  "enem-matematica": ["Matemática"],
 };
 
 export type DisciplinaId = (typeof DISCIPLINAS)[number]["id"];
@@ -88,6 +99,7 @@ export const EDITAIS: Edital[] = [
 
 /** Pesos padrão quando o aluno ainda não escolheu edital ("ainda não sei"). */
 export function pesosPorArea(areaId: string): Record<string, number> {
+  if (areaId === "enem") return { "enem-linguagens": 45, "enem-humanas": 45, "enem-natureza": 45, "enem-matematica": 45 };
   const e = EDITAIS.find((x) => x.areaId === areaId);
   if (e) return e.pesos;
   return Object.fromEntries(DISCIPLINAS.slice(0, 5).map((d) => [d.id, 1]));

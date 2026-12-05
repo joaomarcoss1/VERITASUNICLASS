@@ -16,6 +16,11 @@ export default function ConfiguracoesPage() {
         <Link href="/onboarding" className="mt-3 inline-block text-sm font-semibold text-info hover:underline">Refazer objetivo e rotina</Link>
       </Card>
       <Card>
+        <CardTitulo>Segurança</CardTitulo>
+        <p className="text-sm text-texto-suave">Proteja sua conta com verificação em duas etapas (obrigatória para professores e administradores).</p>
+        <Link href="/configuracoes/seguranca" className="mt-3 inline-block text-sm font-semibold text-info hover:underline">Verificação em duas etapas</Link>
+      </Card>
+      <Card>
         <CardTitulo>Privacidade (LGPD)</CardTitulo>
         <p className="text-sm text-texto-suave">Exportação e exclusão dos seus dados pelo próprio painel chegam na Fase 4. Até lá, solicite pelo suporte.</p>
       </Card>

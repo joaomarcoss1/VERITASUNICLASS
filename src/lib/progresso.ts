@@ -30,6 +30,12 @@ export type Progresso = {
 };
 
 const COOKIE = "vu-progresso";
+const COOKIE_RESP = "vu-respostas";
+const LIMITE = 3800;
+
+/** enem-2019-050 → e19050; enem-2019-001-es → e19001s (economiza espaço no cookie). */
+const encurtar = (k: string) => k.replace(/^enem-20(\d\d)-(\d{3})(?:-(es|en))?$/, (_, a, n, l) => `e${a}${n}${l ? l[0] : ""}`);
+const expandirChave = (k: string) => k.replace(/^e(\d\d)(\d{3})([se])?$/, (_, a, n, l) => `enem-20${a}-${n}${l ? (l === "s" ? "-es" : "-en") : ""}`);
 const vazio = (): Omit<Progresso, "fonte"> => ({ respostas: {}, aulas: [], simulados: [], certificados: [], revisar: [] });
 
 // Formato compacto do cookie (limite de ~4 KB por cookie)
@@ -37,17 +43,17 @@ type Compacto = { r?: Record<string, string>; a?: string[]; s?: [string, string,
 
 function compactar(p: Omit<Progresso, "fonte">): Compacto {
   return {
-    r: Object.fromEntries(Object.entries(p.respostas).map(([k, v]) => [k, `${v.l}${v.c ? 1 : 0}`])),
     a: p.aulas,
-    s: p.simulados.slice(0, 3).map((x) => [x.id, x.titulo.slice(0, 60), x.regra, x.data, x.detalhes.questoes, x.detalhes.questoes.map((q) => { const r = x.detalhes.respostas[q]; return r?.l ? `${r.l}${r.c ? 1 : 0}` : "-"; }).join(",")]),
+    s: p.simulados.slice(0, 3).map((x) => [x.id, x.titulo.slice(0, 60), x.regra, x.data, x.detalhes.questoes.map(encurtar), x.detalhes.questoes.map((q) => { const r = x.detalhes.respostas[q]; return r?.l ? `${r.l}${r.c ? 1 : 0}` : "-"; }).join(",")]),
     c: p.certificados.map((x) => [x.codigo, x.curso, x.titulo, x.horas, x.nome, x.emitido]),
   };
 }
 
 function expandir(c: Compacto): Omit<Progresso, "fonte"> {
   const respostas: Record<string, Resposta> = {};
-  for (const [k, v] of Object.entries(c.r ?? {})) respostas[k] = { l: v.slice(0, -1), c: v.endsWith("1"), t: 0 };
-  const simulados: SimuladoFeito[] = (c.s ?? []).map(([id, titulo, regra, data, questoes, marcas]) => {
+  for (const [k, v] of Object.entries(c.r ?? {})) respostas[expandirChave(k)] = { l: v.slice(0, -1), c: v.endsWith("1"), t: 0 };
+  const simulados: SimuladoFeito[] = (c.s ?? []).map(([id, titulo, regra, data, curtas, marcas]) => {
+    const questoes = curtas.map(expandirChave);
     const lista = marcas.split(",");
     const rs: SimuladoFeito["detalhes"]["respostas"] = {};
     let acertos = 0, erros = 0, brancos = 0;
@@ -65,22 +71,35 @@ function expandir(c: Compacto): Omit<Progresso, "fonte"> {
 
 async function lerCookie(): Promise<Omit<Progresso, "fonte">> {
   try {
-    const raw = (await cookies()).get(COOKIE)?.value;
-    if (!raw) return vazio();
-    return expandir(JSON.parse(Buffer.from(raw, "base64url").toString("utf8")) as Compacto);
+    const jar = await cookies();
+    const ler = (nome: string) => { const v = jar.get(nome)?.value; return v ? JSON.parse(Buffer.from(v, "base64url").toString("utf8")) : null; };
+    const base = (ler(COOKIE) ?? {}) as Compacto;
+    const r = (ler(COOKIE_RESP) as Record<string, string> | null) ?? base.r ?? {};
+    return expandir({ ...base, r });
   } catch {
     return vazio();
   }
 }
 
 async function gravarCookie(p: Omit<Progresso, "fonte">) {
+  const b64 = (x: unknown) => Buffer.from(JSON.stringify(x)).toString("base64url");
   let comp = compactar(p);
-  let valor = Buffer.from(JSON.stringify(comp)).toString("base64url");
-  for (let n = 2; valor.length > 3800 && n >= 0; n--) {
+  let valor = b64(comp);
+  for (let n = 2; valor.length > LIMITE && n >= 0; n--) {
     comp = { ...comp, s: (comp.s ?? []).slice(0, n) };
-    valor = Buffer.from(JSON.stringify(comp)).toString("base64url");
+    valor = b64(comp);
   }
-  (await cookies()).set(COOKIE, valor, { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production", path: "/", maxAge: 60 * 60 * 24 * 180 });
+  // Respostas em cookie próprio; se passar do limite, descarta as mais antigas
+  let resp = Object.entries(p.respostas).map(([k, v]) => [encurtar(k), `${v.l}${v.c ? 1 : 0}`] as const);
+  let valorResp = b64(Object.fromEntries(resp));
+  while (valorResp.length > LIMITE && resp.length) {
+    resp = resp.slice(Math.max(1, Math.ceil(resp.length * 0.1)));
+    valorResp = b64(Object.fromEntries(resp));
+  }
+  const jar = await cookies();
+  const op = { httpOnly: true, sameSite: "lax" as const, secure: process.env.NODE_ENV === "production", path: "/", maxAge: 60 * 60 * 24 * 180 };
+  jar.set(COOKIE, valor, op);
+  jar.set(COOKIE_RESP, valorResp, op);
 }
 
 /** true quando a fase 2 está instalada no banco e há usuário logado. */
@@ -95,7 +114,13 @@ export async function getProgresso(): Promise<Progresso> {
   const b = await banco();
   if (b) {
     const { data, error } = await b.supabase.rpc("meu_progresso");
-    if (!error && data) return { fonte: "banco", ...vazio(), ...(data as object) } as Progresso;
+    if (!error && data) {
+      const db = { fonte: "banco", ...vazio(), ...(data as object) } as Progresso;
+      // Respostas guardadas localmente (ex.: antes de rodar a fase 3) continuam valendo
+      const local = await lerCookie();
+      db.respostas = { ...local.respostas, ...db.respostas };
+      return db;
+    }
     if (error) console.warn("[progresso] fase 2 indisponível, usando armazenamento local:", error.code, error.message);
   }
   return { fonte: "local", ...(await lerCookie()) };
@@ -110,6 +135,7 @@ export async function salvarResposta(codigo: string, letra: string, correta: boo
   }
   const p = await lerCookie();
   const ant = p.respostas[codigo];
+  delete p.respostas[codigo];
   p.respostas[codigo] = { l: letra, c: correta, t: Date.now(), n: (ant?.n ?? 0) + 1 };
   await gravarCookie(p);
 }

@@ -57,6 +57,10 @@ export const disciplinas: Record<string, string> = {
   "direito-penal": "#3A9A4A",
   atualidades: "#C2558F",
   "legislacao-especifica": "#5B6B82",
+  "enem-linguagens": "#C0622F",
+  "enem-humanas": "#8C5BA8",
+  "enem-natureza": "#2A8C72",
+  "enem-matematica": "#3657B0",
 };
 
 /** Mesmas matérias, passos para o fundo escuro (validados contra #131C2B). */
@@ -69,6 +73,10 @@ export const disciplinasEscuro: Record<string, string> = {
   "direito-penal": "#3E9C4E",
   atualidades: "#D46FA4",
   "legislacao-especifica": "#7C8BA3",
+  "enem-linguagens": "#D9783F",
+  "enem-humanas": "#A57BC0",
+  "enem-natureza": "#34A585",
+  "enem-matematica": "#5F7FD1",
 };
 
 /** Modo escuro "Biblioteca noturna" — tinta como fundo, pergaminho como texto. */

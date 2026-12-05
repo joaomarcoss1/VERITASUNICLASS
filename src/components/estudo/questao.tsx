@@ -6,6 +6,7 @@ import { ROTULO_DIFICULDADE } from "@/conteudo/rotulos";
 import { responderQuestao, type Correcao } from "@/app/actions/estudo";
 import { nomeDisciplina } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
+import { TextoRico } from "./texto-rico";
 
 type Origem = "banco" | "aula" | "revisao";
 
@@ -66,7 +67,13 @@ export function QuestaoCartao({ q, numero, origem = "banco", anterior }: { q: Qu
         <span aria-hidden>›</span>
         <span className="truncate">{q.assunto}</span>
         <span className="ml-auto flex flex-wrap items-center gap-x-3 gap-y-1">
-          <span>Banca: <strong className="font-semibold text-texto">Inédita Veritas</strong> · estilo {q.banca}</span>
+          {q.orgao ? (
+            <span>Prova: <strong className="font-semibold text-texto">{q.orgao} {q.ano}</strong> · {q.banca}</span>
+          ) : q.banca === "Cebraspe" || q.banca === "FCC" ? (
+            <span>Banca: <strong className="font-semibold text-texto">Inédita Veritas</strong> · estilo {q.banca}</span>
+          ) : (
+            <span>Banca: <strong className="font-semibold text-texto">{q.banca}</strong></span>
+          )}
           <span>Ano: <strong className="num font-semibold text-texto">{q.ano}</strong></span>
           <span className="hidden sm:inline">{ROTULO_DIFICULDADE[q.dificuldade]}</span>
         </span>
@@ -78,7 +85,9 @@ export function QuestaoCartao({ q, numero, origem = "banco", anterior }: { q: Qu
             {anterior.c ? <Check className="h-3 w-3" /> : <X className="h-3 w-3" />} Você {anterior.c ? "acertou" : "errou"} da última vez (marcou {anterior.l})
           </p>
         )}
-        <p id={`enun-${q.id}`} className="text-[0.9375rem] leading-relaxed text-texto">{q.enunciado}</p>
+        <TextoRico texto={q.enunciado} className="text-[0.9375rem] leading-relaxed text-texto" />
+        <span id={`enun-${q.id}`} className="sr-only">Questão {q.id}</span>
+        {q.fonte && <p className="mt-2 text-[0.6875rem] text-texto-suave">Fonte: {q.fonte}</p>}
 
         <ul className="mt-4 space-y-2" role="radiogroup" aria-label="Alternativas">
           {ls.map((l, i) => {
@@ -123,7 +132,7 @@ export function QuestaoCartao({ q, numero, origem = "banco", anterior }: { q: Qu
                   >
                     {ehGabarito ? <Check className="h-3.5 w-3.5" /> : errouAqui ? <X className="h-3.5 w-3.5" /> : l}
                   </span>
-                  <span className={cn("pt-0.5", riscada && "text-texto-suave line-through decoration-erro/70")}>{ce ? q.alternativas[i] : q.alternativas[i]}</span>
+                  <span className={cn("pt-0.5", riscada && "text-texto-suave line-through decoration-erro/70")}><TextoRico texto={q.alternativas[i]} compacto /></span>
                 </button>
               </li>
             );
@@ -163,7 +172,7 @@ export function QuestaoCartao({ q, numero, origem = "banco", anterior }: { q: Qu
           {verComentario && (
             <div className="px-4 pb-4 pt-3 text-sm leading-relaxed text-texto sm:px-5 animate-sobe-fade">
               <p className="sobrelinha mb-1.5">Gabarito {res.gabarito} · comentário</p>
-              <p>{res.comentario}</p>
+              <TextoRico texto={res.comentario} />
             </div>
           )}
           {verEstat && (

@@ -18,9 +18,9 @@ export default async function RealizarPage({ searchParams }: { searchParams: Pro
     u.set("s", String(Math.floor(Math.random() * 1e9)));
     redirect(`/simulados/realizar?${u.toString()}`);
   }
-  const n = Math.min(60, Math.max(5, Number(sp.n) || 10));
+  const n = Math.min(90, Math.max(5, Number(sp.n) || 10));
   const regra = sp.r === "cebraspe" ? "cebraspe" : "sem_penalidade";
-  const minutos = Math.min(300, Math.max(5, Number(sp.t) || n * 3));
+  const minutos = Math.min(330, Math.max(5, Number(sp.t) || n * 3));
   const questoes = montarSimulado(disc, n, Number(sp.s) || 1).map(publica);
   const titulo = (sp.titulo ?? "Simulado personalizado").slice(0, 80);
   return <Prova chave={`${disc.join(",")}-${n}-${sp.s}`} titulo={titulo} regra={regra} minutos={minutos} questoes={questoes} />;

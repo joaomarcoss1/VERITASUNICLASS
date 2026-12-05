@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { redirect } from "next/navigation";
 import { ShieldAlert } from "lucide-react";
 import { LogoUniClass } from "@/components/brand/logo";
@@ -22,7 +23,8 @@ export default async function AdminLayout({ children }: { children: React.ReactN
             <ShieldAlert className="h-5 w-5 shrink-0" />
             <div>
               <p className="font-semibold">Verificação em duas etapas obrigatória</p>
-              <p className="mt-1 text-sm">Perfis administrativos precisam de 2FA ativo. Configure um app autenticador e entre novamente.</p>
+              <p className="mt-1 text-sm">Perfis administrativos precisam de 2FA ativo. Configure um app autenticador (Google Authenticator, Authy, 1Password…) e volte aqui.</p>
+              <Link href="/configuracoes/seguranca?voltar=/admin" className="mt-3 inline-block rounded-lg bg-revisar px-3 py-2 text-sm font-semibold text-white">Ativar verificação em duas etapas</Link>
             </div>
           </div>
         )}

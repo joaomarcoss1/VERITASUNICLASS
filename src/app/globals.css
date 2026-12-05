@@ -54,6 +54,10 @@
   --disc-direito-penal: #3A9A4A;
   --disc-atualidades: #C2558F;
   --disc-legislacao-especifica: #5B6B82;
+  --disc-enem-linguagens: #C0622F;
+  --disc-enem-humanas: #8C5BA8;
+  --disc-enem-natureza: #2A8C72;
+  --disc-enem-matematica: #3657B0;
   color-scheme: light;
 }
 
@@ -88,6 +92,10 @@
   --disc-direito-penal: #3E9C4E;
   --disc-atualidades: #D46FA4;
   --disc-legislacao-especifica: #7C8BA3;
+  --disc-enem-linguagens: #D9783F;
+  --disc-enem-humanas: #A57BC0;
+  --disc-enem-natureza: #34A585;
+  --disc-enem-matematica: #5F7FD1;
   color-scheme: dark;
 }
 
