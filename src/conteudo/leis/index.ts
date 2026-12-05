@@ -16,10 +16,12 @@ export const LEIS = indiceJson as ResumoLei[];
 
 export const GRUPOS_LEI: Record<string, string> = {
   constitucional: "Direito Constitucional",
+  advocacia: "Advocacia e Ética (OAB)",
   administrativo: "Direito Administrativo",
   penal: "Direito Penal e Processual Penal",
-  civil: "Direito Civil, Processo Civil e Consumidor",
-  previdenciario: "Direito Previdenciário",
+  civil: "Direito Civil, Empresarial, Processo Civil e Consumidor",
+  trabalho: "Direito do Trabalho e Processo do Trabalho",
+  previdenciario: "Direito Previdenciário e Assistência Social",
   tributario: "Direito Tributário",
   especial: "Legislação Especial",
 };
@@ -52,6 +54,12 @@ const CARREGAR: Record<string, () => Promise<Lei>> = {
   "codigo-tributario-nacional": () => import("./dados/codigo-tributario-nacional.json").then((m) => m.default as unknown as Lei),
   "lei-10406-codigo-civil": () => import("./dados/lei-10406-codigo-civil.json").then((m) => m.default as unknown as Lei),
   "lei-13105-codigo-processo-civil": () => import("./dados/lei-13105-codigo-processo-civil.json").then((m) => m.default as unknown as Lei),
+  "lindb": () => import("./dados/lindb.json").then((m) => m.default as unknown as Lei),
+  "lei-11101-falencia": () => import("./dados/lei-11101-falencia.json").then((m) => m.default as unknown as Lei),
+  "lei-8906-estatuto-oab": () => import("./dados/lei-8906-estatuto-oab.json").then((m) => m.default as unknown as Lei),
+  "clt": () => import("./dados/clt.json").then((m) => m.default as unknown as Lei),
+  "lei-8742-loas": () => import("./dados/lei-8742-loas.json").then((m) => m.default as unknown as Lei),
+  "decreto-1171-etica-servidor": () => import("./dados/decreto-1171-etica-servidor.json").then((m) => m.default as unknown as Lei),
 };
 
 export const resumoLei = (slug: string) => LEIS.find((l) => l.slug === slug);

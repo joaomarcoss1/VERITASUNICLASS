@@ -9,6 +9,8 @@
 import questoesJson from "./dados/questoes.json";
 import cursosJson from "./dados/cursos.json";
 import enemJson from "./dados/enem.json";
+import oabJson from "./dados/oab.json";
+import inssJson from "./dados/inss.json";
 
 export type Letra = string;
 export type Questao = {
@@ -30,12 +32,12 @@ export type Questao = {
 };
 export type QuestaoPublica = Omit<Questao, "correta" | "comentario">;
 
-export type Aula = { id: string; titulo: string; assunto: string; disciplina: string; min: number; apostila: string; mapa: string; video: string };
+export type Aula = { id: string; titulo: string; assunto: string; disciplina: string; min: number; apostila: string; mapa: string; video: string; /** Lei da seção Lei Seca relacionada (slug). */ lei?: string };
 export type Modulo = { id: string; titulo: string; aulas: Aula[] };
 export type Curso = { slug: string; titulo: string; descricao: string; area: string; horas: number; modulos: Modulo[] };
 
-/** Questões inéditas Veritas (comentadas) + provas oficiais do ENEM (INEP, 2009–2023). */
-export const QUESTOES_VERITAS = questoesJson as Questao[];
+/** Questões inéditas Veritas (comentadas, inclusive as trilhas OAB e INSS) + provas oficiais do ENEM (INEP, 2009–2023). */
+export const QUESTOES_VERITAS = [...(questoesJson as Questao[]), ...(oabJson as Questao[]), ...(inssJson as Questao[])];
 export const QUESTOES_ENEM = enemJson as Questao[];
 export const QUESTOES: Questao[] = [...QUESTOES_VERITAS, ...QUESTOES_ENEM];
 const POR_ID = new Map(QUESTOES.map((q) => [q.id, q]));

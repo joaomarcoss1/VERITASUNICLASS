@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ChevronLeft, ChevronRight, Download, PlayCircle } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Download, PlayCircle, Scale } from "lucide-react";
+import { resumoLei } from "@/conteudo/leis";
 import { aulasDoCurso, cursoPorSlug, parseMapa, publica, questoesDoAssunto } from "@/conteudo";
 import { getProgresso } from "@/lib/progresso";
 import { videosDasAulas } from "@/lib/questoes";
@@ -43,6 +44,7 @@ export default async function AulaPage({ params }: P) {
   const base = `/cursos/${c.slug}/aula`;
   const proxima = aulas[i + 1] ? `${base}/${i + 2}` : undefined;
   const yt = (await videosDasAulas())[a.id];
+  const lei = a.lei ? resumoLei(a.lei) : undefined;
   const src = yt ? `https://www.youtube-nocookie.com/embed/${yt}?rel=0&modestbranding=1` : a.video;
 
   const video = src ? (
@@ -82,7 +84,10 @@ export default async function AulaPage({ params }: P) {
                 <article className="rounded-2xl border border-borda bg-superficie p-6 sm:p-8">
                   <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-borda pb-4">
                     <p className="text-sm text-texto-suave">Apostila Veritas · {a.titulo}</p>
-                    <a href={`/imprimir/aula/${c.slug}/${i + 1}`} target="_blank" rel="noopener" className={botaoClasses("secundaria", "h-9 px-3")}><Download className="h-4 w-4" /> Baixar PDF</a>
+                    <div className="flex flex-wrap gap-2">
+                      {lei && <Link href={`/lei-seca/${lei.slug}`} className={botaoClasses("secundaria", "h-9 px-3")}><Scale className="h-4 w-4" /> Ler {lei.apelido}</Link>}
+                      <a href={`/imprimir/aula/${c.slug}/${i + 1}`} target="_blank" rel="noopener" className={botaoClasses("secundaria", "h-9 px-3")}><Download className="h-4 w-4" /> Baixar PDF</a>
+                    </div>
                   </div>
                   <Apostila md={a.apostila} className="max-w-[68ch] text-[0.9375rem] text-texto/90" />
                 </article>

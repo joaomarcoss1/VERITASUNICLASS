@@ -40,7 +40,7 @@ out += "insert into public.question_comments (question_id, body, status)\nselect
 out += q.map((x) => `(${lit(x.id)}, ${lit(x.comentario)})`).join(",\n");
 out += "\n) as v(code, body) join public.questions q on q.content_hash = v.code\non conflict (question_id) do update set body = excluded.body, status = 'publicado';\n\n";
 
-for (const cu of c) {
+for (const cu of c.filter((x) => x.area !== "oab" && x.area !== "inss")) {
   out += `insert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
   cu.modulos.forEach((m, mi) => {
     out += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
@@ -66,3 +66,62 @@ writeFileSync(
   `-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão (edite supabase/fase-3-funcoes.sql).\n${fase3}`,
 );
 console.log(`fase-3.sql: ${enem.length} questões do ENEM no índice (${(fase3.length / 1024).toFixed(0)} KB)`);
+
+// ---------------------------------------------------------------------
+// FASE 4: trilhas OAB e INSS (disciplinas, questões e cursos) → supabase/fase-4.sql
+// Requer a fase 3 (usa public._gravar_questao e public._topico).
+// ---------------------------------------------------------------------
+{
+  const oab = JSON.parse(readFileSync("src/conteudo/dados/oab.json", "utf8"));
+  const inss = JSON.parse(readFileSync("src/conteudo/dados/inss.json", "utf8"));
+  const cat = readFileSync("src/lib/catalog.ts", "utf8");
+  const css = readFileSync("src/app/globals.css", "utf8");
+  const novas = ["etica-oab", "filosofia-direito", "direitos-humanos", "direito-internacional", "direito-tributario", "direito-ambiental", "direito-civil", "direito-eca", "direito-consumidor", "direito-empresarial", "processo-civil", "processo-penal", "direito-trabalho", "processo-trabalho", "direito-previdenciario", "etica-servico-publico"];
+  const subj = novas.map((id) => {
+    const m = cat.match(new RegExp(`id: "${id}", nome: "([^"]+)", curto: "([^"]+)"`));
+    const cor = css.match(new RegExp(`--disc-${id}: (#[0-9A-Fa-f]{6})`));
+    if (!m || !cor) throw new Error(`disciplina sem catálogo/cor: ${id}`);
+    return `  (${lit(id)}, ${lit(m[1])}, ${lit(m[2])}, ${lit(cor[1])})`;
+  });
+  const itens = [...oab, ...inss].map((x) => ({ codigo: x.id, disciplina: x.disciplina, assunto: x.assunto, tipo: x.tipo, banca: x.banca, orgao: x.orgao, ano: x.ano, dificuldade: x.dificuldade, enunciado: x.enunciado, alternativas: x.alternativas, correta: x.correta, comentario: x.comentario, inedita: true }));
+  const DELIM = "$" + "ACERVO" + "$";
+  const js = JSON.stringify(itens);
+  if (js.includes(DELIM)) throw new Error("delimitador em conflito");
+  let f4 = `-- =====================================================================
+-- Academia Veritas UniClass — FASE 4: trilhas OAB (1ª fase) e INSS (Técnico)
+-- Rode DEPOIS das fases 2 e 3. Pode rodar mais de uma vez (atualiza sem apagar histórico).
+-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão.
+-- =====================================================================
+
+insert into public.areas (id, name) values ('oab', 'OAB / Exame de Ordem'), ('inss', 'INSS e Previdência') on conflict do nothing;
+
+insert into public.subjects (id, name, short_name, color) values
+${subj.join(",\n")}
+on conflict (id) do update set name = excluded.name, short_name = excluded.short_name, color = excluded.color;
+
+-- ${itens.length} questões inéditas comentadas (${oab.length} OAB + ${inss.length} INSS)
+do $f4$
+declare r jsonb;
+begin
+  for r in select * from jsonb_array_elements(${DELIM}${js}${DELIM}::jsonb) loop
+    perform public._gravar_questao(r);
+  end loop;
+end $f4$;
+
+`;
+  for (const cu of c.filter((x) => x.area === "oab" || x.area === "inss")) {
+    f4 += `insert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
+    cu.modulos.forEach((m, mi) => {
+      f4 += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
+      m.aulas.forEach((a, ai) => {
+        f4 += `insert into public.lessons (module_id, topic_id, title, position, duration_minutes, status, code) select m.id, public._topico(${lit(a.disciplina)}, ${lit(a.assunto)}), ${lit(a.titulo)}, ${ai + 1}, ${a.min}, 'publicado', ${lit(a.id)} from public.modules m where m.code = ${lit(m.id)}\non conflict (code) do update set title = excluded.title, position = excluded.position, duration_minutes = excluded.duration_minutes, topic_id = excluded.topic_id, status = 'publicado';\n`;
+      });
+    });
+    f4 += "\n";
+  }
+  f4 += `select 'Fase 4 instalada' as status,
+  (select count(*) from public.questions where content_hash ~ '^(oab|inss)-') as questoes_oab_inss,
+  (select count(*) from public.lessons where code ~ '^(oab|inss)-') as aulas;\n`;
+  writeFileSync("supabase/fase-4.sql", f4);
+  console.log(`fase-4.sql: ${itens.length} questões, ${(f4.length / 1024).toFixed(0)} KB`);
+}

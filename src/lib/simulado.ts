@@ -8,3 +8,16 @@ export function montarSimulado(disciplinas: string[], n: number, semente: number
     for (const p of pools) if (p[r] && out.length < n) out.push(p[r]);
   return out;
 }
+
+/**
+ * Prova no formato do edital: respeita o número de questões de cada disciplina
+ * (pesos) e prefere o tipo de item da banca (certo/errado no Cebraspe, múltipla
+ * escolha nas demais). Se faltar questão em uma disciplina, a prova sai menor.
+ */
+export function montarProvaEdital(pesos: Record<string, number>, semente: number, tipo: Questao["tipo"]): Questao[] {
+  return Object.entries(pesos).flatMap(([d, qtd], i) => {
+    const pool = embaralhar(QUESTOES.filter((q) => q.disciplina === d), semente + i * 7919);
+    const ordenado = [...pool.filter((q) => q.tipo === tipo), ...pool.filter((q) => q.tipo !== tipo)];
+    return ordenado.slice(0, qtd);
+  });
+}

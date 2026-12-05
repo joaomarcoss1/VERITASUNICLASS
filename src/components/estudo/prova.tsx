@@ -8,6 +8,7 @@ import { nomeDisciplina } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
 import { TextoRico } from "./texto-rico";
 import { ResultadoSimulado, type ItemCorrigido } from "./resultado-simulado";
+import { textoAlternativa } from "@/conteudo/rotulos";
 
 type Props = { chave: string; titulo: string; regra: "sem_penalidade" | "cebraspe"; minutos: number; questoes: QuestaoPublica[] };
 
@@ -96,7 +97,7 @@ export function Prova({ chave, titulo, regra, minutos, questoes }: Props) {
                   onClick={() => setResp((r) => (r[q.id] === l ? Object.fromEntries(Object.entries(r).filter(([k]) => k !== q.id)) : { ...r, [q.id]: l }))}
                   className={cn("flex w-full items-start gap-3 rounded-xl border px-3 py-2.5 text-left text-sm transition", resp[q.id] === l ? "border-info/50 bg-info/[.06]" : "border-transparent hover:border-borda hover:bg-superficie-alta/70")}>
                   <span className={cn("grid h-7 w-7 shrink-0 place-items-center rounded-full border text-[0.75rem] font-bold", resp[q.id] === l ? "border-info bg-info text-white" : "border-borda-forte")}>{l}</span>
-                  <span className="min-w-0 pt-0.5 leading-relaxed"><TextoRico texto={q.alternativas[i]} compacto /></span>
+                  <span className="min-w-0 pt-0.5 leading-relaxed"><TextoRico texto={textoAlternativa(q.alternativas, i, l)} compacto /></span>
                 </button>
               </li>
             ))}

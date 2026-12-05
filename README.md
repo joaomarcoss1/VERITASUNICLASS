@@ -70,3 +70,12 @@ Sem esse passo a plataforma funciona do mesmo jeito, guardando o progresso num c
 - **`supabase/fase-3.sql`** (rode depois da fase 2): disciplinas do ENEM, índice das provas com gabarito (para registrar respostas, estatísticas e simulados no banco), importador `importar_questoes`, vídeos das aulas (`definir_video_aula` / `videos_das_aulas`). Gerado por `node scripts/gerar-sql-conteudo.mjs` a partir de `supabase/fase-3-funcoes.sql`.
 - **Painel `/admin`** (papéis professor/revisor/admin + 2FA em `/configuracoes/seguranca`): importar questões em JSON/CSV, vincular vídeos do YouTube por aula ou playlist inteira por curso.
 - **YouTube**: funciona sem chave (oEmbed para validar vídeos e feed RSS para os 15 últimos vídeos de uma playlist). Opcional: `YOUTUBE_API_KEY` na Vercel para playlists com até 200 vídeos.
+
+## Lei Seca
+`/lei-seca` reúne o texto vigente de 33 normas (CF/88, códigos, CLT, Estatuto da OAB, leis previdenciárias e outras), com sumário, busca e marcação de partes lidas. Fonte: Congresso Nacional / Câmara dos Deputados — portal normas.leg.br (licença CC BY 4.0); texto compilado sem valor oficial. Para atualizar: `scripts/lei-seca/baixar.py` e `scripts/lei-seca/normalizar.py`.
+
+## Fase 4 — trilhas OAB e INSS
+- **OAB 1ª fase**: curso com as 17 disciplinas da prova (28 aulas com apostila e mapa mental), 148 questões inéditas comentadas no estilo FGV e **simulado completo de 80 questões em 5h**, distribuídas como no exame.
+- **INSS — Técnico do Seguro Social**: curso de seguridade, custeio, benefícios, ética e Lei 8.112 (11 aulas), 153 itens certo/errado inéditos no estilo Cebraspe e **simulado de 120 itens em 3h30** com a regra "um erro anula um acerto".
+- As questões são inéditas, escritas para treino (não são de provas oficiais). Distribuição de questões por disciplina em `src/lib/catalog.ts` (`EDITAIS`) — confira o edital vigente.
+- Banco: rode `supabase/fase-4.sql` no SQL Editor (depois das fases 2 e 3) para registrar as novas disciplinas, questões e aulas e o progresso dos alunos.

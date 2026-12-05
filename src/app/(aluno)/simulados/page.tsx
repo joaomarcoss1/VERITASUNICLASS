@@ -16,6 +16,12 @@ export default async function SimuladosPage() {
     sub: `${e.banca} · ${Object.keys(e.pesos).length} disciplinas · nota de corte ${e.notaCorte}%`,
     href: `/simulados/realizar?d=${Object.keys(e.pesos).join(",")}&n=20&r=${e.banca === "Cebraspe" ? "cebraspe" : "sem_penalidade"}&t=40&titulo=${encodeURIComponent(`Simulado ${e.nome.split("—")[0].trim()}`)}`,
   }));
+  const completos = EDITAIS.filter((e) => e.prova).map((e) => ({
+    titulo: e.nome,
+    sub: `${e.prova!.questoes} ${e.banca === "Cebraspe" ? "itens certo/errado" : "questões"} · ${Math.floor(e.prova!.minutos / 60)}h${e.prova!.minutos % 60 ? String(e.prova!.minutos % 60).padStart(2, "0") : ""} · ${e.banca} · ${e.prova!.regra === "cebraspe" ? "um erro anula um acerto" : `aprovação com ${e.notaCorte}%`}`,
+    href: `/simulados/realizar?e=${e.id}`,
+    cor: Object.keys(e.pesos)[0],
+  }));
   const enem = [
     { titulo: "ENEM · 1º dia (Linguagens + Humanas)", d: "enem-linguagens,enem-humanas", n: 90, t: 330 },
     { titulo: "ENEM · 2º dia (Natureza + Matemática)", d: "enem-natureza,enem-matematica", n: 90, t: 300 },
@@ -49,6 +55,21 @@ export default async function SimuladosPage() {
           </ul>
         </Card>
       </div>
+
+      <Card>
+        <CardTitulo icone={<GraduationCap />} subtitulo="Prova inteira, no número de questões de cada disciplina do edital, sorteada a cada tentativa">Provas completas</CardTitulo>
+        <ul className="grid gap-2.5 sm:grid-cols-2">
+          {completos.map((p) => (
+            <li key={p.href}>
+              <Link href={p.href} className="group flex h-full items-center gap-3 rounded-xl border border-borda p-3.5 transition hover:border-borda-forte hover:bg-superficie-alta/60">
+                <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg text-white" style={{ background: `var(--disc-${p.cor})` }}><GraduationCap className="h-4 w-4" /></span>
+                <span className="min-w-0 flex-1"><span className="block text-sm font-semibold">{p.titulo}</span><span className="block text-[0.75rem] text-texto-suave">{p.sub}</span></span>
+                <span className="text-[0.8125rem] font-semibold text-info">Iniciar →</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </Card>
 
       <Card>
         <CardTitulo icone={<GraduationCap />} subtitulo="Questões oficiais do INEP (2009–2023), sorteadas a cada tentativa">Simulados ENEM</CardTitulo>

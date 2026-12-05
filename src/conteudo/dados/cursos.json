@@ -312,5 +312,587 @@
     "id": "penal-essencial/m1"
    }
   ]
+ },
+ {
+  "slug": "oab-primeira-fase",
+  "titulo": "OAB 1ª Fase — Exame de Ordem completo",
+  "descricao": "As 17 disciplinas da prova objetiva, na ordem de peso, com apostilas, mapas mentais, questões comentadas no estilo FGV e simulado de 80 questões.",
+  "area": "oab",
+  "horas": 30,
+  "modulos": [
+   {
+    "id": "oab-primeira-fase/m1",
+    "titulo": "Ética Profissional (8 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a1",
+      "titulo": "Inscrição, incompatibilidades e impedimentos",
+      "assunto": "Inscrição e Exame de Ordem",
+      "disciplina": "etica-oab",
+      "min": 22,
+      "apostila": "## Por que começar por aqui\nÉtica vale **8 das 80 questões** e é a disciplina com melhor custo-benefício da 1ª fase: as questões cobram a letra do **Estatuto (Lei 8.906/1994)**, do **Regulamento Geral** e do **Código de Ética e Disciplina (2015)**.\n\n## Requisitos de inscrição (art. 8º)\nCapacidade civil · diploma · título de eleitor e quitação militar (se brasileiro) · **aprovação no Exame de Ordem** · não exercer atividade incompatível · idoneidade moral · compromisso.\n> Não há exigência de tempo de prática jurídica.\n\n## Estagiário\nInscreve-se no quadro de estagiários e pratica atos **em conjunto com advogado**. **Sozinho** pode apenas: retirar e devolver autos (assinando a carga), obter certidões e assinar petições de juntada (RG, art. 29).\n\n## Incompatibilidade × impedimento\n- **Incompatibilidade (art. 28)** = proibição **total**, inclusive em causa própria. Ex.: chefes do Executivo e membros da Mesa do Legislativo; magistrados, MP, tribunais de contas; **policiais de qualquer natureza**; militares da ativa; cargos de direção; ligados à arrecadação de tributos.\n- **Impedimento (art. 30)** = proibição **parcial**. Ex.: servidor público **contra a Fazenda que o remunera**; parlamentares contra ou a favor de pessoas jurídicas de direito público.\n- Docentes de cursos jurídicos **não** sofrem impedimento.\n\n## Pegadinha\nA FGV troca \"incompatível\" por \"impedido\". Pergunte-se: **pode advogar em algum caso?** Se não, é incompatibilidade.",
+      "mapa": "Inscrição na OAB\n  Requisitos (art. 8º)\n    Capacidade civil e diploma\n    Exame de Ordem\n    Idoneidade moral\n    Não exercer atividade incompatível\n  Estagiário\n    Atos em conjunto com advogado\n    Sozinho: carga, certidões, juntada\n  Incompatibilidade (art. 28)\n    Proibição total\n    Policiais, magistrados, MP, militares\n  Impedimento (art. 30)\n    Proibição parcial\n    Servidor contra a Fazenda que o remunera",
+      "video": "",
+      "lei": "lei-8906-estatuto-oab"
+     },
+     {
+      "id": "oab-primeira-fase/a2",
+      "titulo": "Prerrogativas e sanções disciplinares",
+      "assunto": "Sanções disciplinares",
+      "disciplina": "etica-oab",
+      "min": 22,
+      "apostila": "## Prerrogativas essenciais (art. 7º)\n- **Inviolabilidade** do escritório e dos instrumentos de trabalho (busca só com ordem judicial fundamentada e presença de representante da OAB).\n- Comunicar-se com cliente **preso**, mesmo sem procuração e mesmo incomunicável.\n- Examinar autos de **flagrante e inquérito** mesmo sem procuração (com procuração se houver sigilo — Lei 13.245/2016; SV 14).\n- **Prisão em flagrante** por motivo ligado à profissão: só em crime **inafiançável**, com **presença de representante da OAB**, sob pena de nulidade.\n- Recusar-se a depor sobre fato coberto pelo sigilo profissional.\n\n## Sanções (art. 35)\n| Sanção | Quando |\n|---|---|\n| Censura | infrações do art. 34, I a XVI e XXIX; pode virar **advertência reservada** se houver atenuante |\n| Suspensão | 30 dias a 12 meses (art. 37) |\n| Exclusão | 3 suspensões, falsa prova de requisito, inidoneidade, crime infamante — exige **2/3 do Conselho Seccional** |\n| Multa | 1 a 10 anuidades, cumulada com censura ou suspensão |\n\n## Prazos\n- Prescrição da pretensão punitiva: **5 anos** da **constatação oficial** do fato.\n- Prescrição intercorrente: processo parado **mais de 3 anos**.\n- Reabilitação: após **1 ano** do cumprimento da sanção, com provas de bom comportamento.\n\n## Competência\nProcesso disciplinar: **Conselho Seccional** do local da infração (TED julga), salvo infração perante o Conselho Federal. O processo é **sigiloso** até o fim.",
+      "mapa": "Prerrogativas e sanções\n  Prerrogativas (art. 7º)\n    Inviolabilidade do escritório\n    Cliente preso sem procuração\n    Flagrante só em crime inafiançável\n    Representante da OAB presente\n  Sanções (art. 35)\n    Censura ou advertência reservada\n    Suspensão de 30 dias a 12 meses\n    Exclusão com 2/3 do Conselho\n    Multa de 1 a 10 anuidades\n  Prazos\n    Prescrição de 5 anos\n    Intercorrente de 3 anos\n    Reabilitação após 1 ano",
+      "video": "",
+      "lei": "lei-8906-estatuto-oab"
+     },
+     {
+      "id": "oab-primeira-fase/a3",
+      "titulo": "Honorários, mandato e sociedade de advogados",
+      "assunto": "Honorários advocatícios",
+      "disciplina": "etica-oab",
+      "min": 20,
+      "apostila": "## Honorários\nTrês espécies: **contratuais**, **sucumbenciais** e **por arbitramento**.\n- Sucumbência **pertence ao advogado** (art. 23), que pode executá-la em nome próprio; natureza **alimentar**; vedada compensação (CPC, art. 85, §14).\n- Ação de cobrança prescreve em **5 anos** (art. 25).\n- **Quota litis** (CED, art. 50): admitida, em **pecúnia**, e somada à sucumbência não pode superar a vantagem do cliente.\n- Advocacia **pro bono** é permitida para pessoas jurídicas sem fins econômicos e pessoas físicas sem recursos (CED, art. 30) — eventual, gratuita e voluntária.\n\n## Mandato\n- **Renúncia**: o advogado continua representando por **10 dias** após a notificação, salvo substituição antes; sem mencionar o motivo (CED, art. 16).\n- **Substabelecimento com reserva**: ato pessoal do advogado. **Sem reserva**: exige **prévio e inequívoco conhecimento do cliente** (CED, art. 26).\n- Concluída a causa, presume-se o cumprimento e a cessação do mandato (CED, art. 13).\n\n## Sociedade de advogados\n- Personalidade jurídica com o **registro no Conselho Seccional** (nunca Junta Comercial ou cartório).\n- Pode ser **unipessoal** (Lei 13.247/2016).\n- Advogado não pode integrar mais de uma sociedade com sede ou filial na mesma área do Conselho Seccional.\n- Procurações são outorgadas **individualmente** aos advogados, indicando a sociedade.",
+      "mapa": "Honorários e mandato\n  Honorários\n    Contratuais, sucumbenciais, arbitramento\n    Sucumbência é do advogado\n    Prescrição de 5 anos\n    Quota litis em pecúnia\n  Mandato\n    Renúncia: 10 dias\n    Substabelecer sem reserva: avisar cliente\n  Sociedade\n    Registro no Conselho Seccional\n    Unipessoal permitida\n    Uma sociedade por seccional",
+      "video": "",
+      "lei": "lei-8906-estatuto-oab"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m2",
+    "titulo": "Filosofia do Direito (2 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a4",
+      "titulo": "Positivismo jurídico: Kelsen, Hart e Dworkin",
+      "assunto": "Teorias do Direito",
+      "disciplina": "filosofia-direito",
+      "min": 15,
+      "apostila": "## Kelsen — Teoria Pura do Direito\n- Separa o Direito da moral, da política e da sociologia.\n- Ordenamento **escalonado**: cada norma vale porque foi produzida conforme norma superior, até a **norma fundamental (Grundnorm)**, pressuposta.\n- Eficácia é **condição** da validade, não seu fundamento.\n- Interpretação: a norma é uma **moldura**; o juiz escolhe uma das possibilidades (ato de vontade).\n\n## Hart — O Conceito de Direito\n- Direito = **regras primárias** (de conduta) + **secundárias** (reconhecimento, alteração, julgamento).\n- **Regra de reconhecimento**: critério último de validade, aceito pelos funcionários do sistema.\n- Textura aberta da linguagem: nos casos difíceis, o juiz tem **discricionariedade**.\n\n## Dworkin — crítica ao positivismo\n- Distingue **regras** (tudo ou nada) de **princípios** (dimensão de peso).\n- Nega a discricionariedade forte: há uma **resposta correta**, buscada pelo juiz **Hércules** à luz da **integridade** (romance em cadeia).\n\n## Outros nomes cobrados\n- **Bobbio**: teoria do ordenamento (completude, coerência, unidade); antinomias resolvidas por hierarquia, especialidade e cronologia.\n- **Alexy**: princípios como **mandamentos de otimização**; ponderação e proporcionalidade.",
+      "mapa": "Teorias do Direito\n  Kelsen\n    Pureza metodológica\n    Pirâmide normativa\n    Norma fundamental\n  Hart\n    Regras primárias e secundárias\n    Regra de reconhecimento\n    Discricionariedade\n  Dworkin\n    Regras e princípios\n    Juiz Hércules\n    Direito como integridade\n  Alexy\n    Mandamentos de otimização\n    Ponderação",
+      "video": ""
+     },
+     {
+      "id": "oab-primeira-fase/a5",
+      "titulo": "Teorias da justiça: Aristóteles e Rawls",
+      "assunto": "Teorias da Justiça",
+      "disciplina": "filosofia-direito",
+      "min": 12,
+      "apostila": "## Aristóteles (Ética a Nicômaco)\n- Justiça como **virtude** e **meio-termo**.\n- **Distributiva**: reparte bens e honras segundo o mérito — igualdade **proporcional** (geométrica).\n- **Corretiva/comutativa**: relações entre particulares (contratos, danos) — igualdade **aritmética**.\n- **Equidade (epieikeia)**: corrige a lei quando sua generalidade gera injustiça no caso concreto (régua de Lesbos).\n\n## John Rawls (Uma Teoria da Justiça, 1971)\n- Justiça como **equidade**, em tradição contratualista.\n- **Posição original** sob o **véu da ignorância**: ninguém sabe que lugar ocupará na sociedade.\n- Princípios escolhidos: (1) **igual liberdade** para todos; (2) desigualdades só se justificam se (a) beneficiarem os **menos favorecidos** (princípio da diferença) e (b) houver **igualdade equitativa de oportunidades**.\n\n## Outros\n- **Utilitarismo** (Bentham, Mill): maior felicidade para o maior número.\n- **Kant**: imperativo categórico — agir segundo máxima universalizável; tratar a humanidade sempre como fim.\n- **Habermas**: legitimidade pelo **agir comunicativo** e pela democracia deliberativa.",
+      "mapa": "Teorias da justiça\n  Aristóteles\n    Distributiva: proporcional\n    Corretiva: aritmética\n    Equidade\n  Rawls\n    Posição original\n    Véu da ignorância\n    Princípio da diferença\n  Utilitarismo\n    Maior felicidade\n  Kant\n    Imperativo categórico",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m3",
+    "titulo": "Direito Constitucional (7 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a6",
+      "titulo": "Controle de constitucionalidade",
+      "assunto": "Controle de constitucionalidade",
+      "disciplina": "direito-constitucional",
+      "min": 25,
+      "apostila": "## Difuso × concentrado\n- **Difuso**: qualquer juiz, no caso concreto, efeitos **entre as partes**. Nos tribunais, observa a **cláusula de reserva de plenário** (art. 97; SV 10).\n- **Concentrado**: STF (ADI, ADC, ADO, ADPF), efeitos **erga omnes** e **vinculantes**.\n\n## Ações\n| Ação | Objeto |\n|---|---|\n| ADI | lei/ato normativo **federal ou estadual** × CF |\n| ADC | lei/ato **federal** × CF (exige controvérsia judicial relevante) |\n| ADO | omissão inconstitucional |\n| ADPF | subsidiária; alcança lei **municipal** e **anterior à CF** |\n\n## Legitimados (art. 103)\nPresidente, Mesas do Senado e da Câmara, **Mesa de Assembleia/Câmara Legislativa¹**, **Governador¹**, PGR, **Conselho Federal da OAB**, partido com representação no Congresso, **confederação sindical¹** ou **entidade de classe nacional¹**.\n> ¹ Legitimados **especiais**: precisam demonstrar **pertinência temática**.\n\n## Pontos de prova\n- Modulação de efeitos: **2/3** dos ministros (Lei 9.868, art. 27).\n- Não cabe ADI contra lei **revogada** ou **anterior** à CF (use ADPF).\n- O STF não está vinculado aos fundamentos do pedido (causa de pedir aberta).",
+      "mapa": "Controle de constitucionalidade\n  Difuso\n    Qualquer juiz\n    Efeitos inter partes\n    Reserva de plenário\n  Concentrado\n    ADI: federal ou estadual\n    ADC: federal\n    ADO: omissão\n    ADPF: municipal e pré-1988\n  Legitimados\n    Universais\n    Especiais com pertinência temática\n  Modulação\n    2/3 dos ministros",
+      "video": "",
+      "lei": "constituicao-federal"
+     },
+     {
+      "id": "oab-primeira-fase/a7",
+      "titulo": "Processo legislativo e medidas provisórias",
+      "assunto": "Processo legislativo",
+      "disciplina": "direito-constitucional",
+      "min": 20,
+      "apostila": "## Emenda constitucional (art. 60)\n- Iniciativa: **1/3** da Câmara ou do Senado; **Presidente**; **mais da metade das Assembleias** (maioria relativa em cada).\n- Aprovação: **2 turnos** em cada Casa, **3/5** dos votos. Promulgação pelas **Mesas** da Câmara e do Senado (sem sanção).\n- Não pode ser emendada na vigência de **intervenção federal, estado de defesa ou de sítio**.\n- **Cláusulas pétreas**: forma federativa; voto direto, secreto, universal e periódico; separação dos Poderes; direitos e garantias individuais.\n- Matéria rejeitada não pode ser reapresentada na **mesma sessão legislativa**.\n\n## Leis\n- Lei complementar: **maioria absoluta**. Lei ordinária: **maioria simples**.\n- Sanção ou veto em **15 dias úteis**; silêncio = sanção tácita. Veto é apreciado em sessão conjunta e derrubado por **maioria absoluta**.\n\n## Medida provisória (art. 62)\n- Relevância e urgência; força de lei; vigência de **60 + 60 dias**; não corre no recesso.\n- Trancamento de pauta após **45 dias**.\n- **Vedadas**: nacionalidade, cidadania, direitos políticos, partidos, eleitoral; **penal, processo penal e processo civil**; organização do Judiciário e MP; orçamento (salvo crédito extraordinário); matéria de **lei complementar**; detenção de ativos financeiros.\n- Proibida a **reedição** na mesma sessão legislativa de MP rejeitada ou caducada.",
+      "mapa": "Processo legislativo\n  Emenda constitucional\n    Iniciativa: 1/3, Presidente, Assembleias\n    2 turnos, 3/5\n    Cláusulas pétreas\n  Leis\n    Complementar: maioria absoluta\n    Ordinária: maioria simples\n    Veto: maioria absoluta derruba\n  Medida provisória\n    60 + 60 dias\n    Pauta trancada em 45 dias\n    Vedada em penal e processo",
+      "video": "",
+      "lei": "constituicao-federal"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m4",
+    "titulo": "Direitos Humanos (3 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a8",
+      "titulo": "Sistemas global e interamericano",
+      "assunto": "Sistema interamericano",
+      "disciplina": "direitos-humanos",
+      "min": 18,
+      "apostila": "## Sistema global (ONU)\n- **DUDH (1948)**: resolução da Assembleia Geral (não é tratado), mas tida como costume internacional.\n- Pactos de 1966: **Direitos Civis e Políticos** e **Direitos Econômicos, Sociais e Culturais**.\n- Convenções temáticas: tortura, racismo, mulher (CEDAW), criança, **pessoas com deficiência** (aprovada com status de **emenda constitucional** no Brasil).\n\n## Sistema interamericano\n- **Convenção Americana (Pacto de São José da Costa Rica, 1969)**.\n- **Comissão IDH**: recebe **petições individuais** (de qualquer pessoa, grupo ou ONG). Requisitos: **esgotamento dos recursos internos** e **6 meses** da decisão definitiva.\n- **Corte IDH**: só **Estados-partes e a Comissão** submetem casos. Sentenças obrigatórias para o Brasil, que reconheceu a jurisdição em 1998.\n\n## Tratados no Brasil\n- Rito do art. 5º, §3º (2 turnos, 3/5) → status de **emenda constitucional**.\n- Demais tratados de direitos humanos → **supralegais** (STF, RE 466.343).\n- **SV 25**: ilícita a prisão civil do **depositário infiel**.\n- **IDC** (art. 109, §5º): PGR suscita no **STJ** o deslocamento para a Justiça Federal em grave violação de direitos humanos.",
+      "mapa": "Direitos humanos\n  Sistema global\n    DUDH 1948\n    Pactos de 1966\n    Convenções temáticas\n  Interamericano\n    Pacto de São José\n    Comissão: petições individuais\n    Corte: Estados e Comissão\n  Tratados no Brasil\n    Rito 3/5: emenda\n    Demais: supralegais\n    SV 25",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m5",
+    "titulo": "Direito Internacional (2 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a9",
+      "titulo": "Tratados, sentença estrangeira e LINDB",
+      "assunto": "Tratados e Direito Internacional Público",
+      "disciplina": "direito-internacional",
+      "min": 15,
+      "apostila": "## Tratados\n1. **Negociação e assinatura** (Presidente ou plenipotenciário).\n2. **Referendo** do Congresso por **decreto legislativo** (art. 49, I).\n3. **Ratificação** pelo Presidente (ato internacional).\n4. **Promulgação** por **decreto** presidencial e publicação.\n- **Jus cogens** (Convenção de Viena, art. 53): norma imperativa; tratado em conflito é **nulo**.\n\n## Cooperação jurídica\n- **Homologação de sentença estrangeira** e **exequatur** de carta rogatória: **STJ** (art. 105, I, i).\n- Execução posterior: **Justiça Federal** (art. 109, X).\n\n## LINDB — Direito Internacional Privado\n| Matéria | Lei aplicável |\n|---|---|\n| Personalidade, nome, capacidade, família | **domicílio** da pessoa (art. 7º) |\n| Bens | lugar da **situação** (art. 8º) |\n| Obrigações | lugar da **constituição** (art. 9º) |\n| Sucessão | **domicílio do falecido**, mas lei brasileira se mais favorável ao cônjuge/filhos brasileiros (art. 10) |\n\n- Casamento realizado no Brasil: lei brasileira quanto aos impedimentos e formalidades (art. 7º, §1º).\n- Não se aplica lei estrangeira que ofenda a **soberania nacional, a ordem pública e os bons costumes** (art. 17).",
+      "mapa": "Direito internacional\n  Tratados\n    Assinatura\n    Decreto legislativo\n    Ratificação\n    Decreto de promulgação\n  Cooperação\n    STJ homologa\n    Justiça Federal executa\n  LINDB\n    Capacidade: domicílio\n    Bens: situação\n    Obrigações: constituição\n    Sucessão: domicílio do falecido",
+      "video": "",
+      "lei": "lindb"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m6",
+    "titulo": "Direito Tributário (5 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a10",
+      "titulo": "Limitações ao poder de tributar",
+      "assunto": "Limitações ao poder de tributar",
+      "disciplina": "direito-tributario",
+      "min": 25,
+      "apostila": "## Princípios (art. 150)\n- **Legalidade**: tributo só se institui ou majora por **lei**. Exceções para alteração de alíquotas por ato do Executivo: II, IE, IPI, IOF, CIDE-combustíveis e ICMS-combustíveis.\n- **Irretroatividade**: não se cobra sobre fatos anteriores à lei.\n- **Anterioridade do exercício** (III, b) e **nonagesimal** (III, c) — em regra, aplicam-se as duas.\n\n| Tributo | Exercício | 90 dias |\n|---|---|---|\n| II, IE, IOF, empréstimo compulsório de guerra/calamidade, imposto extraordinário | não | não |\n| **IR** | sim | **não** |\n| **IPI** | **não** | sim |\n| Contribuições sociais (seguridade) | **não** | sim |\n| Base de cálculo do IPTU e do IPVA | sim | **não** |\n\n## Imunidades (art. 150, VI) — só para **impostos**\n- **Recíproca** entre os entes (estende-se a autarquias e fundações; ECT pelo STF).\n- **Templos** de qualquer culto.\n- **Partidos, sindicatos de trabalhadores, entidades de educação e assistência sem fins lucrativos**.\n- **Livros, jornais, periódicos e o papel** (inclui e-books — Súmula Vinculante 57).\n- Fonogramas e videofonogramas musicais produzidos no Brasil.\n\n## Outras limitações\n- **Vedação ao confisco** (inclusive multas — STF).\n- **Uniformidade geográfica** da tributação federal.\n- Não limitação ao tráfego de pessoas e bens (ressalvado o pedágio).",
+      "mapa": "Limitações ao poder de tributar\n  Legalidade\n    Exceções: II, IE, IPI, IOF\n  Anterioridade\n    Exercício e 90 dias\n    IR: só exercício\n    IPI: só 90 dias\n  Imunidades\n    Só impostos\n    Recíproca\n    Templos\n    Livros e papel\n  Vedação ao confisco",
+      "video": "",
+      "lei": "constituicao-federal"
+     },
+     {
+      "id": "oab-primeira-fase/a11",
+      "titulo": "Obrigação, crédito e responsabilidade tributária",
+      "assunto": "Obrigação e crédito tributário",
+      "disciplina": "direito-tributario",
+      "min": 25,
+      "apostila": "## Obrigação tributária (CTN)\n- **Principal**: pagar tributo ou multa. **Acessória**: fazer ou não fazer (declarações); descumprida, converte-se em principal quanto à multa.\n- **Fato gerador** → obrigação; **lançamento** → crédito (art. 142).\n\n## Lançamento\n- **De ofício**, **por declaração** e **por homologação**.\n- Rege-se pela lei vigente na data do fato gerador (art. 144).\n\n## Suspensão, extinção e exclusão\n| Suspensão (art. 151) | Extinção (art. 156) | Exclusão (art. 175) |\n|---|---|---|\n| **MO**ratória | Pagamento, compensação, transação | Isenção |\n| **DE**pósito integral | Remissão | Anistia |\n| **RE**clamações e recursos | Prescrição e decadência | |\n| **LI**minar em MS e **TU**tela | Conversão do depósito em renda | |\n| **PA**rcelamento | Decisão administrativa/judicial definitiva | |\n\n> Mnemônico da suspensão: **MO-DE-RE-LI-TU-PA**.\n\n## Prazos\n- **Decadência** (lançar): 5 anos.\n- **Prescrição** (cobrar): 5 anos da **constituição definitiva** (art. 174).\n\n## Responsabilidade\n- Sócio-gerente responde por atos com **excesso de poderes ou infração de lei** (art. 135, III).\n- Mero inadimplemento **não** gera responsabilidade (Súmula 430 STJ); **dissolução irregular** autoriza redirecionamento (Súmula 435 STJ).\n- Adquirente de fundo de comércio: responde **integralmente** se o alienante cessar a atividade; **subsidiariamente** se prosseguir (art. 133).",
+      "mapa": "Crédito tributário\n  Obrigação\n    Principal\n    Acessória\n  Lançamento\n    De ofício\n    Declaração\n    Homologação\n  Suspensão\n    MO-DE-RE-LI-TU-PA\n  Extinção\n    Pagamento, prescrição, decadência\n  Exclusão\n    Isenção e anistia\n  Responsabilidade\n    Art. 135 do CTN\n    Súmulas 430 e 435 do STJ",
+      "video": "",
+      "lei": "codigo-tributario-nacional"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m7",
+    "titulo": "Direito Administrativo (6 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a12",
+      "titulo": "Responsabilidade civil do Estado e serviços públicos",
+      "assunto": "Responsabilidade civil do Estado",
+      "disciplina": "direito-administrativo",
+      "min": 22,
+      "apostila": "## Regra (art. 37, §6º, CF)\nPessoas jurídicas de **direito público** e de **direito privado prestadoras de serviço público** respondem **objetivamente** pelos danos que seus agentes, **nessa qualidade**, causarem a terceiros.\n- Teoria do **risco administrativo**: admite excludentes — **culpa exclusiva da vítima**, caso fortuito/força maior, fato de terceiro.\n- Culpa concorrente **atenua**.\n- **Risco integral** (sem excludentes): dano nuclear, ambiental, atentados terroristas em aeronaves.\n\n## Omissão\nDoutrina majoritária: responsabilidade **subjetiva** (culpa do serviço / faute du service). O STF aplica a responsabilidade objetiva quando há **dever específico** de agir (ex.: morte de detento — Tema 592).\n\n## Ação regressiva\n- Contra o agente, só com **dolo ou culpa**.\n- **Dupla garantia** (STF, Tema 940): a vítima aciona o Estado, não o agente.\n\n## Concessões (Lei 8.987/1995)\n| Forma de extinção | Motivo |\n|---|---|\n| Advento do termo | fim do prazo |\n| **Encampação** | interesse público, **lei autorizativa** e **indenização prévia** |\n| **Caducidade** | inexecução pela concessionária |\n| Rescisão | iniciativa da concessionária, por ação judicial |\n| Anulação | ilegalidade |",
+      "mapa": "Responsabilidade do Estado\n  Objetiva\n    Risco administrativo\n    Excludentes\n  Risco integral\n    Nuclear e ambiental\n  Omissão\n    Subjetiva, em regra\n    Dever específico: objetiva\n  Regresso\n    Dolo ou culpa\n    Dupla garantia\n  Concessões\n    Encampação\n    Caducidade",
+      "video": "",
+      "lei": "constituicao-federal"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m8",
+    "titulo": "Direito Ambiental (2 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a13",
+      "titulo": "Princípios, responsabilidade e licenciamento",
+      "assunto": "Responsabilidade ambiental",
+      "disciplina": "direito-ambiental",
+      "min": 18,
+      "apostila": "## Princípios\n- **Prevenção**: risco conhecido. **Precaução**: incerteza científica (in dubio pro natura).\n- **Poluidor-pagador** e **usuário-pagador**.\n- **Desenvolvimento sustentável** e **vedação ao retrocesso**.\n\n## Tríplice responsabilidade (art. 225, §3º, CF)\n- **Civil**: objetiva, **risco integral** (sem excludentes), **imprescritível** (STF, Tema 999), obrigação **propter rem** (Súmula 623 STJ). Admite inversão do ônus da prova (Súmula 618 STJ).\n- **Administrativa**: segundo o STJ, **subjetiva** (exige culpa do infrator).\n- **Penal**: pessoa jurídica pode ser condenada **sem** a dupla imputação obrigatória (STF, RE 548.181).\n\n## Licenciamento\n- **EIA/RIMA**: obras com **significativa degradação**, com publicidade (art. 225, §1º, IV).\n- Licenças: **prévia**, **de instalação** e **de operação**.\n- **LC 140/2011**: licenciamento por **um único ente**; os demais podem se manifestar sem vincular.\n\n## Competências\n- Legislar sobre meio ambiente: **concorrente** (art. 24, VI).\n- Proteger o meio ambiente: **comum** (art. 23, VI).",
+      "mapa": "Direito ambiental\n  Princípios\n    Prevenção\n    Precaução\n    Poluidor-pagador\n  Responsabilidade\n    Civil: risco integral\n    Imprescritível\n    Propter rem\n    Penal da pessoa jurídica\n  Licenciamento\n    EIA/RIMA\n    Prévia, instalação, operação\n    Único ente (LC 140)",
+      "video": "",
+      "lei": "constituicao-federal"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m9",
+    "titulo": "Direito Civil (7 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a14",
+      "titulo": "Parte geral: capacidade, negócio jurídico e prescrição",
+      "assunto": "Parte geral: pessoas e capacidade",
+      "disciplina": "direito-civil",
+      "min": 25,
+      "apostila": "## Capacidade (após a Lei 13.146/2015)\n- **Absolutamente incapazes**: só os **menores de 16 anos**.\n- **Relativamente incapazes**: 16 a 18 anos; ébrios habituais e viciados em tóxico; quem não pode exprimir vontade; **pródigos**.\n- A deficiência, por si só, **não** gera incapacidade.\n\n## Emancipação\n- **Voluntária**: pais, por **instrumento público**, sem homologação, com **16 anos**.\n- **Judicial**: tutor, ouvido o tutor.\n- **Legal**: casamento, emprego público efetivo, colação de grau, economia própria com 16 anos.\n\n## Invalidade do negócio jurídico\n| Nulo (art. 166/167) | Anulável (art. 171) |\n|---|---|\n| Agente absolutamente incapaz | Relativamente incapaz |\n| Objeto ilícito ou impossível | Erro, dolo, **coação**, estado de perigo, lesão |\n| Forma não prescrita | Fraude contra credores |\n| **Simulação** | Prazo: **4 anos** (decadência) |\n| Não convalesce | Pode ser confirmado |\n\n## Prescrição\n- Geral: **10 anos** (art. 205).\n- **Reparação civil**: **3 anos** (art. 206, §3º, V).\n- Não corre contra **absolutamente incapazes**, entre cônjuges na constância da sociedade conjugal, entre ascendentes e descendentes durante o poder familiar.",
+      "mapa": "Parte geral do CC\n  Capacidade\n    Absolutos: menores de 16\n    Relativos: 16 a 18, pródigos\n  Emancipação\n    Voluntária\n    Judicial\n    Legal\n  Negócio jurídico\n    Nulo: simulação\n    Anulável: vícios, 4 anos\n  Prescrição\n    Geral: 10 anos\n    Reparação civil: 3 anos",
+      "video": "",
+      "lei": "lei-10406-codigo-civil"
+     },
+     {
+      "id": "oab-primeira-fase/a15",
+      "titulo": "Obrigações, contratos e responsabilidade civil",
+      "assunto": "Responsabilidade civil",
+      "disciplina": "direito-civil",
+      "min": 25,
+      "apostila": "## Contratos — pontos de prova\n- Propriedade de **móvel** se transfere pela **tradição**; de **imóvel**, pelo **registro**.\n- **Fiança**: benefício de ordem, salvo renúncia, solidariedade ou insolvência do devedor (arts. 827-828). Prazo indeterminado: fiador se exonera notificando o credor (fica obrigado por 60 dias).\n- **Evicção**, **vícios redibitórios** (móveis: 30 dias; imóveis: 1 ano) e **exceção do contrato não cumprido**.\n- **Onerosidade excessiva** (art. 478): resolução por fato extraordinário e imprevisível.\n\n## Responsabilidade civil\n- Regra: **subjetiva** (arts. 186 e 927): conduta + culpa + dano + nexo.\n- **Objetiva**: casos legais ou **atividade de risco** (art. 927, parágrafo único).\n- Responsabilidade **objetiva por fato de terceiro** (arts. 932-933): pais pelos filhos menores; tutor/curador; **empregador** pelos empregados; donos de hotéis; quem participou gratuitamente do produto do crime.\n- O **incapaz** responde **subsidiária e equitativamente** (art. 928).\n- Dano moral da pessoa jurídica: admitido (Súmula 227 STJ).\n- Abuso de direito é ato ilícito (art. 187).\n\n## Bem de família\nLei 8.009/1990: impenhorável, salvo exceções — inclusive **fiança em locação** (STF, Tema 1.127). Protege também solteiros (Súmula 364 STJ).",
+      "mapa": "Contratos e responsabilidade\n  Transferência\n    Móvel: tradição\n    Imóvel: registro\n  Fiança\n    Benefício de ordem\n  Responsabilidade civil\n    Subjetiva: regra\n    Objetiva: risco da atividade\n    Pais, empregador, tutor\n    Incapaz: subsidiária\n  Bem de família\n    Exceção: fiança locatícia",
+      "video": "",
+      "lei": "lei-10406-codigo-civil"
+     },
+     {
+      "id": "oab-primeira-fase/a16",
+      "titulo": "Família e sucessões",
+      "assunto": "Família",
+      "disciplina": "direito-civil",
+      "min": 22,
+      "apostila": "## Regimes de bens\n| Regime | Comunica |\n|---|---|\n| **Comunhão parcial** (supletivo) | bens adquiridos **onerosamente** na constância; frutos |\n| Comunhão universal | bens presentes e futuros (com exceções) |\n| Separação convencional | nada |\n| **Separação obrigatória** | maior de **70 anos**, quem depende de suprimento judicial etc. (Súmula 377 STF: comunicam-se os aquestos com prova do esforço comum) |\n| Participação final nos aquestos | separação durante; meação do acréscimo ao final |\n\n- O STF (Tema 1.236) passou a permitir que maiores de 70 anos afastem a separação obrigatória por escritura pública.\n- **Divórcio** direto, sem prazo (EC 66/2010); extrajudicial se consensual e sem filhos incapazes/nascituro (ou com questões já resolvidas).\n\n## Sucessões\n- **Herdeiros necessários**: descendentes, ascendentes e **cônjuge** (art. 1.845) — têm direito à **legítima** (50%).\n- **Ordem de vocação** (art. 1.829): descendentes (com cônjuge, conforme o regime) → ascendentes (com cônjuge) → cônjuge → colaterais até 4º grau.\n- **Companheiro = cônjuge** para fins sucessórios (STF, Tema 809).\n- Testamentos ordinários: **público, cerrado, particular**. Cerrado aberto pelo testador = **revogado**.\n- **Indignidade** depende de sentença; **deserdação**, de testamento com causa expressa.",
+      "mapa": "Família e sucessões\n  Regimes de bens\n    Comunhão parcial: supletivo\n    Separação obrigatória: 70 anos\n    Súmula 377 do STF\n  Divórcio\n    Direto, sem prazo\n    Extrajudicial\n  Sucessões\n    Herdeiros necessários\n    Legítima: 50%\n    Companheiro = cônjuge\n    Testamentos",
+      "video": "",
+      "lei": "lei-10406-codigo-civil"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m10",
+    "titulo": "ECA (2 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a17",
+      "titulo": "Medidas protetivas, socioeducativas e adoção",
+      "assunto": "Medidas socioeducativas",
+      "disciplina": "direito-eca",
+      "min": 18,
+      "apostila": "## Conceitos\n- **Criança**: até **12 anos incompletos**. **Adolescente**: 12 a 18.\n- Criança que pratica ato infracional recebe **medidas de proteção** (art. 101), aplicáveis também pelo **Conselho Tutelar**.\n\n## Medidas socioeducativas (art. 112) — só para adolescentes, por decisão **judicial**\nAdvertência · obrigação de reparar o dano · prestação de serviços à comunidade (até **6 meses**, 8h semanais) · liberdade assistida (mínimo **6 meses**) · semiliberdade · **internação**.\n\n## Internação\n- Cabe só em: ato com **violência ou grave ameaça**; **reiteração** de infrações graves; descumprimento reiterado e injustificável de medida anterior (internação-sanção: até **3 meses**).\n- Sem prazo determinado; reavaliação a cada **6 meses**; máximo de **3 anos**; liberação compulsória aos **21 anos**.\n- **Provisória** (antes da sentença): até **45 dias**.\n\n## Adoção\n- Adotante: **maior de 18 anos**, qualquer estado civil, **16 anos mais velho** que o adotando.\n- **Não** podem adotar ascendentes e irmãos.\n- Irrevogável; desliga de vínculos com a família biológica (salvo impedimentos matrimoniais).\n- Estágio de convivência: até **90 dias** (nacional); internacional, 30 a 45 dias.",
+      "mapa": "ECA\n  Conceitos\n    Criança: até 12 incompletos\n    Adolescente: 12 a 18\n  Medidas socioeducativas\n    Advertência\n    Prestação de serviços\n    Liberdade assistida\n    Internação\n  Internação\n    Máximo de 3 anos\n    Provisória: 45 dias\n    Liberação aos 21\n  Adoção\n    16 anos de diferença\n    Irrevogável",
+      "video": "",
+      "lei": "lei-8069-eca"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m11",
+    "titulo": "Direito do Consumidor (2 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a18",
+      "titulo": "Responsabilidade do fornecedor e prazos",
+      "assunto": "Responsabilidade do fornecedor",
+      "disciplina": "direito-consumidor",
+      "min": 18,
+      "apostila": "## Fato × vício\n| | **Fato do produto/serviço** (acidente) | **Vício** |\n|---|---|---|\n| O quê | defeito que causa **dano à segurança** | inadequação, quantidade, qualidade |\n| Quem responde | fabricante, produtor, construtor, importador; **comerciante só subsidiariamente** (art. 13) | **todos solidariamente**, inclusive o comerciante |\n| Prazo | **prescrição de 5 anos** (art. 27) | **decadência**: 30 dias (não duráveis) / **90 dias** (duráveis) |\n\n- Responsabilidade **objetiva**; **profissional liberal** responde mediante **culpa** (art. 14, §4º).\n- Vício: fornecedor tem **30 dias** para sanar; depois, consumidor escolhe substituição, restituição ou abatimento (art. 18).\n\n## Direitos e práticas\n- **Arrependimento**: 7 dias em compras **fora do estabelecimento** (internet, telefone).\n- Cobrança indevida paga: devolução **em dobro**, salvo engano justificável (art. 42).\n- **Inversão do ônus da prova**: verossimilhança **ou** hipossuficiência, a critério do juiz.\n- **Desconsideração** pela teoria **menor** (art. 28, §5º).\n- Teoria **finalista mitigada**: PJ é consumidora se **vulnerável**.",
+      "mapa": "Consumidor\n  Fato do produto\n    Acidente de consumo\n    Comerciante subsidiário\n    Prescrição de 5 anos\n  Vício\n    Solidariedade\n    30 ou 90 dias\n  Direitos\n    Arrependimento: 7 dias\n    Repetição em dobro\n    Inversão do ônus\n  Desconsideração\n    Teoria menor",
+      "video": "",
+      "lei": "lei-8078-consumidor"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m12",
+    "titulo": "Direito Empresarial (5 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a19",
+      "titulo": "Empresário, sociedades e títulos de crédito",
+      "assunto": "Empresário e sociedades",
+      "disciplina": "direito-empresarial",
+      "min": 22,
+      "apostila": "## Empresário (art. 966 CC)\nAtividade econômica **organizada** e **profissional** para produção ou circulação de bens ou serviços.\n- **Não** é empresário quem exerce profissão **intelectual** (científica, literária, artística), salvo se for **elemento de empresa**.\n- Registro na **Junta Comercial** antes de iniciar a atividade. Rural: registro **facultativo**.\n- S/A é **sempre** empresária; cooperativa é **sempre** simples.\n\n## Sociedade limitada\n- Pode ser **unipessoal** (Lei 13.874/2019).\n- Responsabilidade limitada ao valor das quotas, mas **solidária pela integralização** do capital.\n- Vedada contribuição em **serviços**.\n\n## Desconsideração (art. 50 CC)\n**Teoria maior**: abuso = **desvio de finalidade** ou **confusão patrimonial**. Grupo econômico, por si, não basta. Processo: incidente (CPC, arts. 133-137).\n\n## Títulos de crédito\n- **Aval**: garantia autônoma; CC veda aval parcial, mas a LUG e a Lei do Cheque permitem (prevalece a lei especial). Casado: outorga conjugal, salvo separação absoluta.\n- **Cheque**: ordem de pagamento **à vista**; pós-datado pode ser pago antes (mas gera dano moral — Súmula 370 STJ).\n- Prazos de apresentação do cheque: **30 dias** (mesma praça) / **60 dias** (praça diversa).",
+      "mapa": "Direito empresarial\n  Empresário\n    Atividade organizada\n    Intelectual não é\n    Registro na Junta\n  Limitada\n    Unipessoal\n    Integralização solidária\n  Desconsideração\n    Desvio de finalidade\n    Confusão patrimonial\n  Títulos de crédito\n    Aval\n    Cheque à vista",
+      "video": "",
+      "lei": "lei-10406-codigo-civil"
+     },
+     {
+      "id": "oab-primeira-fase/a20",
+      "titulo": "Falência e recuperação judicial",
+      "assunto": "Falência e recuperação",
+      "disciplina": "direito-empresarial",
+      "min": 18,
+      "apostila": "## Recuperação judicial (Lei 11.101/2005)\n- Requisitos: exercício regular há **mais de 2 anos**; não ser falido; não ter obtido RJ há menos de **5 anos**; sem condenação por crime falimentar.\n- Deferido o processamento: **stay period de 180 dias**, prorrogável **uma vez** por igual período.\n- Plano apresentado em **60 dias**; aprovado pela assembleia de credores ou por **cram down**.\n- Créditos trabalhistas: pagamento em até **1 ano** (prazo que pode ser ampliado nas hipóteses legais).\n\n## Falência — classificação dos créditos (art. 83)\n1. **Trabalhistas** (até **150 salários mínimos** por credor) e **acidentários**.\n2. **Garantia real** (até o valor do bem).\n3. **Tributários** (exceto multas).\n4. **Quirografários** (inclui o excedente trabalhista).\n5. **Multas**.\n6. **Subordinados**.\n7. Juros posteriores à decretação.\n> Antes de todos: os **extraconcursais** (art. 84).\n\n## Pontos de prova\n- Juízo competente: **principal estabelecimento** do devedor.\n- Não se sujeitam à Lei 11.101: empresas públicas, sociedades de economia mista, instituições financeiras, seguradoras, operadoras de plano de saúde, entre outras.",
+      "mapa": "Falência e recuperação\n  Recuperação judicial\n    2 anos de atividade\n    Stay: 180 dias\n    Plano em 60 dias\n  Falência\n    1º trabalhistas até 150 SM\n    2º garantia real\n    3º tributários\n    4º quirografários\n  Extraconcursais\n    Pagos antes",
+      "video": "",
+      "lei": "lei-11101-falencia"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m13",
+    "titulo": "Processo Civil (6 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a21",
+      "titulo": "Normas fundamentais, prazos e resposta do réu",
+      "assunto": "Normas fundamentais e prazos",
+      "disciplina": "processo-civil",
+      "min": 25,
+      "apostila": "## Normas fundamentais\n- **Contraditório substancial** e vedação à **decisão surpresa** (arts. 9º e 10), inclusive em matérias que o juiz pode conhecer de ofício.\n- Ordem cronológica preferencial de julgamento (art. 12).\n- Primazia do julgamento de mérito e cooperação.\n\n## Prazos\n- Contados em **dias úteis** (art. 219).\n- Suspensão de **20/12 a 20/1** (art. 220).\n- **Prazo em dobro**: Fazenda Pública, MP, Defensoria e litisconsortes com advogados diferentes de escritórios distintos em **autos físicos**.\n\n## Procedimento comum\n1. Petição inicial (art. 319) → emenda em **15 dias** se houver vício.\n2. Improcedência liminar (art. 332), se o pedido contrariar precedentes.\n3. Audiência de conciliação/mediação (designada com **30 dias** de antecedência; ausência injustificada = multa de até **2%**).\n4. **Contestação em 15 dias** úteis (art. 335), com toda a matéria de defesa e **reconvenção**.\n5. Revelia: presunção de veracidade, salvo as exceções do **art. 345**.\n\n## Competência\n- **Absoluta**: alegável a qualquer tempo; declarável de ofício.\n- **Relativa**: preliminar de contestação, sob pena de **prorrogação**; o juiz não declara de ofício (Súmula 33 STJ).",
+      "mapa": "Processo civil\n  Normas fundamentais\n    Contraditório\n    Vedação à decisão surpresa\n  Prazos\n    Dias úteis\n    Recesso 20/12 a 20/1\n    Prazo em dobro\n  Procedimento comum\n    Inicial e emenda\n    Audiência de conciliação\n    Contestação em 15 dias\n  Competência\n    Absoluta\n    Relativa",
+      "video": "",
+      "lei": "lei-13105-codigo-processo-civil"
+     },
+     {
+      "id": "oab-primeira-fase/a22",
+      "titulo": "Tutela provisória, recursos e cumprimento de sentença",
+      "assunto": "Recursos",
+      "disciplina": "processo-civil",
+      "min": 25,
+      "apostila": "## Tutela provisória\n- **Urgência** (art. 300): probabilidade do direito + perigo de dano/risco ao resultado útil. Pode ser antecedente ou incidental.\n- **Estabilização** (art. 304): tutela antecipada antecedente se estabiliza se o réu não recorrer; revisão em **2 anos**.\n- **Evidência** (art. 311): dispensa urgência.\n\n## Recursos (art. 994)\n| Recurso | Cabimento | Prazo |\n|---|---|---|\n| Apelação | sentença | 15 dias |\n| **Agravo de instrumento** | interlocutórias do **art. 1.015** (taxatividade mitigada — Tema 988 STJ) | 15 dias |\n| Agravo interno | decisão monocrática do relator | 15 dias |\n| **Embargos de declaração** | obscuridade, contradição, omissão, erro material | **5 dias** |\n| Recurso especial / extraordinário | STJ / STF | 15 dias |\n\n- Interlocutórias não agraváveis: impugnadas em **preliminar de apelação** ou contrarrazões.\n- Apelação tem efeito suspensivo, salvo as hipóteses do art. 1.012, §1º.\n\n## Cumprimento de sentença (quantia)\n- Intimação para pagar em **15 dias**; não pagando: **multa de 10% + honorários de 10%** (art. 523).\n- Impugnação em **15 dias**, sem necessidade de penhora (art. 525).\n\n## Execução de título extrajudicial\n- Citação para pagar em **3 dias**; **embargos em 15 dias** da juntada do mandado, independentemente de penhora.",
+      "mapa": "Recursos e execução\n  Tutela provisória\n    Urgência\n    Evidência\n    Estabilização\n  Recursos\n    Apelação\n    Agravo de instrumento\n    Embargos de declaração: 5 dias\n  Cumprimento de sentença\n    15 dias\n    Multa 10% e honorários 10%\n  Execução\n    Embargos em 15 dias",
+      "video": "",
+      "lei": "lei-13105-codigo-processo-civil"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m14",
+    "titulo": "Direito Penal (6 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a23",
+      "titulo": "Erro, tentativa, concurso de crimes e pena",
+      "assunto": "Aplicação da pena",
+      "disciplina": "direito-penal",
+      "min": 25,
+      "apostila": "## Iter criminis\n- **Tentativa**: pena do consumado reduzida de **1/3 a 2/3**.\n- **Desistência voluntária** e **arrependimento eficaz** (art. 15): responde só pelos atos já praticados.\n- **Arrependimento posterior** (art. 16): crime sem violência/grave ameaça, reparação até o **recebimento da denúncia** → redução de 1/3 a 2/3.\n- **Crime impossível** (art. 17): ineficácia absoluta do meio ou impropriedade absoluta do objeto.\n\n## Erros\n- **Erro sobre a pessoa** (art. 20, §3º) e **aberratio ictus** (art. 73): consideram-se as qualidades da **vítima visada**.\n- **Aberratio criminis** (art. 74): resultado diverso → responde por culpa, se previsto.\n\n## Concurso de crimes\n| Espécie | Regra |\n|---|---|\n| Material (art. 69) | **soma** das penas |\n| Formal próprio (art. 70) | **exasperação**: 1/6 até 1/2 |\n| Formal impróprio | desígnios autônomos → **soma** |\n| Crime continuado (art. 71) | exasperação de 1/6 a 2/3 (até o triplo, se violento contra vítimas diferentes) |\n\n## Regime inicial (art. 33)\n- Mais de **8 anos**: fechado.\n- Mais de 4 até 8 (não reincidente): semiaberto.\n- Até 4 (não reincidente): aberto.\n- Gravidade abstrata não justifica regime mais severo (Súmulas 718 e 719 STF; 440 STJ).\n\n## Prescrição\nReduzida **pela metade** se menor de 21 na data do fato ou maior de 70 na data da sentença (art. 115).",
+      "mapa": "Direito penal\n  Iter criminis\n    Tentativa\n    Desistência e arrependimento eficaz\n    Arrependimento posterior\n  Erros\n    Sobre a pessoa\n    Aberratio ictus\n  Concurso de crimes\n    Material: soma\n    Formal: exasperação\n    Continuado\n  Regime inicial\n    Mais de 8: fechado",
+      "video": "",
+      "lei": "codigo-penal"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m15",
+    "titulo": "Processo Penal (5 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a24",
+      "titulo": "Inquérito, ação penal e acordo de não persecução",
+      "assunto": "Inquérito e ação penal",
+      "disciplina": "processo-penal",
+      "min": 22,
+      "apostila": "## Inquérito policial\n- Procedimento **administrativo**, inquisitivo, **dispensável**, sigiloso.\n- Delegado **não** arquiva (art. 17). Arquivamento: o **MP** ordena e comunica ao juiz; vítima pode pedir revisão em **30 dias** (art. 28, conforme STF).\n- Prazo: **10 dias** (preso) / **30 dias** (solto), na regra do CPP.\n\n## Ação penal\n- **Pública incondicionada** (regra); **condicionada** à representação (6 meses — decadência) ou requisição do Ministro da Justiça.\n- **Privada**: queixa em **6 meses** do conhecimento da autoria. Institutos: perdão, perempção, renúncia.\n- **Privada subsidiária da pública**: inércia do MP.\n\n## ANPP (art. 28-A)\n- Crime **sem violência ou grave ameaça**, pena mínima **inferior a 4 anos**, **confissão** formal e circunstanciada.\n- **Não cabe**: se cabível transação penal; reincidente ou criminoso habitual; beneficiado nos últimos 5 anos; **violência doméstica** ou contra a mulher.\n- Homologação judicial; cumprido o acordo, **extingue-se a punibilidade**.\n\n## Juiz das garantias\nPrevisto pela Lei 13.964/2019 e validado pelo STF (com ajustes): atua na fase de investigação e não julga o processo.",
+      "mapa": "Inquérito e ação penal\n  Inquérito\n    Dispensável\n    Delegado não arquiva\n    MP arquiva\n  Ação penal\n    Incondicionada\n    Condicionada\n    Privada: 6 meses\n  ANPP\n    Pena mínima menor que 4\n    Sem violência\n    Confissão",
+      "video": "",
+      "lei": "codigo-processo-penal"
+     },
+     {
+      "id": "oab-primeira-fase/a25",
+      "titulo": "Prisões, cautelares, provas e Júri",
+      "assunto": "Prisão e medidas cautelares",
+      "disciplina": "processo-penal",
+      "min": 22,
+      "apostila": "## Prisões\n- **Flagrante** → **audiência de custódia em 24 horas** (art. 310): relaxar, converter em preventiva ou conceder liberdade provisória.\n- **Preventiva** (arts. 311-316): **não** pode ser decretada **de ofício**; requisitos: prova da existência do crime + indícios de autoria + perigo gerado pela liberdade; fundamentos: ordem pública/econômica, conveniência da instrução, aplicação da lei penal. Revisão a cada **90 dias**.\n- **Temporária** (Lei 7.960/1989): só na investigação; 5 + 5 dias (30 + 30 em hediondos).\n\n## Medidas cautelares diversas (art. 319)\nComparecimento periódico, proibição de frequentar lugares, recolhimento noturno, monitoração eletrônica, fiança, entre outras.\n\n## Provas\n- Ilícitas e **derivadas** são inadmissíveis, salvo **fonte independente** ou **descoberta inevitável** (art. 157).\n- Cadeia de custódia (arts. 158-A e ss.).\n\n## Tribunal do Júri\n- Crimes **dolosos contra a vida** (e conexos). **Latrocínio** é do juiz singular (Súmula 603 STF).\n- Decisões da 1ª fase: **pronúncia** (RESE), **impronúncia** (apelação), **absolvição sumária** (apelação), **desclassificação** (RESE).\n- Apelação e recursos: prazo de **5 dias**.",
+      "mapa": "Prisões e provas\n  Flagrante\n    Custódia em 24 horas\n  Preventiva\n    Não de ofício\n    Revisão em 90 dias\n  Temporária\n    Só no inquérito\n  Provas\n    Ilícitas e derivadas\n    Fonte independente\n  Júri\n    Pronúncia: RESE\n    Impronúncia: apelação\n    Latrocínio: juiz singular",
+      "video": "",
+      "lei": "codigo-processo-penal"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m16",
+    "titulo": "Direito do Trabalho (6 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a26",
+      "titulo": "Contrato, jornada, remuneração e férias",
+      "assunto": "Jornada e descansos",
+      "disciplina": "direito-trabalho",
+      "min": 25,
+      "apostila": "## Relação de emprego (arts. 2º e 3º CLT)\n**Pessoa física + pessoalidade + não eventualidade + onerosidade + subordinação.** Exclusividade não é requisito.\n\n## Contratos\n- Experiência: até **90 dias**, **uma** prorrogação dentro do limite.\n- Prazo determinado: até **2 anos**.\n- **Intermitente**: alternância de períodos de prestação e inatividade; convocação com 3 dias de antecedência.\n\n## Jornada\n- **8h/dia e 44h/semana**; horas extras com adicional mínimo de **50%**.\n- Intervalo **intrajornada**: mínimo 1h (jornada > 6h), redutível a 30 min por negociação coletiva; supressão → paga **só o período suprimido**, com 50%, natureza **indenizatória** (pós-reforma).\n- **Interjornada**: **11 horas**. DSR: 24 horas.\n- Banco de horas: acordo individual escrito (compensação em até **6 meses**); coletivo (até 1 ano).\n\n## Remuneração (art. 457)\nIntegram: importância fixa, **gratificações legais e comissões**. **Não integram**: ajuda de custo, auxílio-alimentação (não em dinheiro), diárias, **prêmios e abonos**.\n\n## Férias\n- 30 dias após 12 meses; fracionáveis em **3 períodos** (um ≥ 14 dias; outros ≥ 5 dias).\n- Concedidas fora do período concessivo: **pagamento em dobro** (art. 137).\n- Abono pecuniário: converter **1/3** em dinheiro.",
+      "mapa": "Direito do trabalho\n  Relação de emprego\n    Pessoalidade\n    Não eventualidade\n    Onerosidade\n    Subordinação\n  Jornada\n    8h e 44h\n    Intrajornada\n    Interjornada: 11h\n  Remuneração\n    Integram: comissões\n    Não integram: prêmios\n  Férias\n    3 períodos\n    Dobra fora do prazo",
+      "video": "",
+      "lei": "clt"
+     },
+     {
+      "id": "oab-primeira-fase/a27",
+      "titulo": "Extinção do contrato, estabilidades e direito coletivo",
+      "assunto": "Extinção do contrato",
+      "disciplina": "direito-trabalho",
+      "min": 22,
+      "apostila": "## Modalidades de extinção\n| Modalidade | Aviso prévio | Multa FGTS | Saque FGTS | Seguro-desemprego |\n|---|---|---|---|---|\n| Sem justa causa | sim | 40% | sim | sim |\n| Pedido de demissão | empregado concede | não | não | não |\n| Justa causa (art. 482) | não | não | não | não |\n| **Acordo (art. 484-A)** | **metade** | **20%** | **até 80%** | **não** |\n| Rescisão indireta (art. 483) | sim | 40% | sim | sim |\n\n- Aviso prévio proporcional: **30 dias + 3 por ano**, até **90 dias**.\n- Verbas rescisórias: pagamento em **10 dias** do término (art. 477, §6º).\n\n## Estabilidades\n- **Gestante**: da confirmação da gravidez até **5 meses após o parto**, mesmo que o empregador desconheça.\n- **Acidente de trabalho**: **12 meses** após a cessação do auxílio acidentário (Súmula 378 TST).\n- **Dirigente sindical**: do registro da candidatura até 1 ano após o mandato.\n- **Cipeiro** (eleito): do registro da candidatura até 1 ano após o mandato.\n\n## Direito coletivo\n- Negociado **prevalece** sobre o legislado nas matérias do **art. 611-A**; o art. 611-B lista o que não pode ser negociado (FGTS, salário mínimo, 13º, normas de saúde e segurança...).\n- Contribuição sindical **facultativa** (depende de autorização prévia e expressa).",
+      "mapa": "Extinção e estabilidades\n  Extinção\n    Sem justa causa\n    Pedido de demissão\n    Justa causa\n    Acordo: metade e 80%\n  Aviso prévio\n    30 + 3 por ano\n    Máximo de 90\n  Estabilidades\n    Gestante\n    Acidentado: 12 meses\n    Dirigente sindical\n  Coletivo\n    Art. 611-A\n    Art. 611-B",
+      "video": "",
+      "lei": "clt"
+     }
+    ]
+   },
+   {
+    "id": "oab-primeira-fase/m17",
+    "titulo": "Processo do Trabalho (6 questões)",
+    "aulas": [
+     {
+      "id": "oab-primeira-fase/a28",
+      "titulo": "Reclamação, audiência, recursos e execução",
+      "assunto": "Recursos trabalhistas",
+      "disciplina": "processo-trabalho",
+      "min": 25,
+      "apostila": "## Competência (art. 114 CF)\nRelações de trabalho, inclusive **dano moral** decorrente. **Não**: servidores estatutários (ADI 3.395), ações acidentárias contra o INSS (Justiça Estadual), crimes.\n\n## Prescrição\n**5 anos**, até o limite de **2 anos** após a extinção do contrato. Prescrição **intercorrente**: 2 anos (art. 11-A).\n\n## Procedimentos\n| | Sumário | **Sumaríssimo** | Ordinário |\n|---|---|---|---|\n| Valor | até 2 SM | até **40 SM** | acima |\n| Testemunhas | 3 | **2** | **3** |\n| Citação por edital | — | **não** | sim |\n\n- Pedido **certo, determinado e com valor** (art. 840, §1º).\n- Ausência do **reclamante** à audiência: **arquivamento** + custas (salvo justificativa em 15 dias). Ausência do **reclamado**: **revelia e confissão**.\n\n## Recursos — prazo de **8 dias** (salvo embargos de declaração: 5)\n- **Recurso ordinário**: das decisões definitivas das Varas e dos TRTs em competência originária.\n- **Recurso de revista**: ao TST; exige **transcendência**.\n- **Agravo de petição**: decisões na **execução**; delimitar matérias e valores.\n- **Agravo de instrumento**: só para destrancar recurso.\n- Interlocutórias: **irrecorríveis de imediato** (art. 893, §1º).\n- **Depósito recursal**: só do empregador; pela **metade** para ME/EPP, doméstico, MEI e entidades sem fins lucrativos; **isento** para beneficiário da justiça gratuita, filantrópicas e empresas em RJ.\n\n## Execução\nDe ofício **só** se a parte não tiver advogado (art. 878). **Embargos à execução**: 5 dias após a garantia do juízo.",
+      "mapa": "Processo do trabalho\n  Competência\n    Relação de trabalho\n    Dano moral\n  Prescrição\n    5 anos, limite de 2\n  Procedimentos\n    Sumaríssimo: 40 SM\n    2 testemunhas\n  Audiência\n    Reclamante ausente: arquivamento\n    Reclamado ausente: revelia\n  Recursos\n    Prazo de 8 dias\n    Ordinário\n    Revista\n    Agravo de petição\n    Depósito recursal",
+      "video": "",
+      "lei": "clt"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "inss-tecnico-seguro-social",
+  "titulo": "INSS — Técnico do Seguro Social",
+  "descricao": "Seguridade social, custeio, benefícios do RGPS, ética e Lei 8.112, com itens certo/errado no estilo Cebraspe e simulado de 120 itens.",
+  "area": "inss",
+  "horas": 13,
+  "modulos": [
+   {
+    "id": "inss-tecnico-seguro-social/m1",
+    "titulo": "Seguridade Social na Constituição",
+    "aulas": [
+     {
+      "id": "inss-tecnico-seguro-social/a1",
+      "titulo": "Seguridade social: conceito, objetivos e financiamento",
+      "assunto": "Seguridade social na Constituição",
+      "disciplina": "direito-previdenciario",
+      "min": 25,
+      "apostila": "## Tripé (art. 194 CF)\n| Área | Contribuição? | Destinatário |\n|---|---|---|\n| **Saúde** | não | **todos** (universal) |\n| **Previdência** | **sim** (contributiva e de filiação obrigatória) | segurados e dependentes |\n| **Assistência** | não | **quem dela necessitar** |\n\n## Objetivos (art. 194, parágrafo único) — mnemônico **U-U-S-I-E-D-D**\n1. **U**niversalidade da cobertura e do atendimento.\n2. **U**niformidade e equivalência dos benefícios urbanos e rurais.\n3. **S**eletividade e distributividade.\n4. **I**rredutibilidade do valor dos benefícios (valor **nominal**).\n5. **E**quidade na forma de participação no custeio.\n6. **D**iversidade da base de financiamento, com rubricas contábeis específicas por área.\n7. **D**emocracia: gestão **quadripartite** (trabalhadores, empregadores, aposentados e Governo).\n\n## Financiamento (art. 195)\nToda a sociedade, de forma **direta e indireta**: orçamentos dos entes + contribuições do **empregador/empresa**, do **trabalhador**, sobre **concursos de prognósticos** e do **importador**.\n- **Precedência do custeio** (§5º): nenhum benefício criado, majorado ou estendido sem fonte de custeio total.\n- **Noventena** (§6º): contribuições só são exigidas **90 dias** após a lei — **não** se aplica a anterioridade do exercício.\n- Entidades beneficentes: \"isentas\" (na verdade, **imunes** — LC 187/2021).\n\n## Assistência social\n- **BPC/LOAS**: 1 salário mínimo à **pessoa com deficiência** e ao **idoso (65+)** sem meios de subsistência. Não gera pensão nem 13º.\n\n> Pegadinha Cebraspe: irredutibilidade **não** garante reajuste pelo salário mínimo. O reajuste preserva o valor real pelo **INPC**.",
+      "mapa": "Seguridade social\n  Saúde\n    Universal\n    Sem contribuição\n  Previdência\n    Contributiva\n    Filiação obrigatória\n  Assistência\n    A quem necessitar\n    BPC: PcD e idoso 65+\n  Objetivos\n    Universalidade\n    Irredutibilidade nominal\n    Gestão quadripartite\n  Custeio\n    Precedência do custeio\n    Noventena",
+      "video": "",
+      "lei": "constituicao-federal"
+     }
+    ]
+   },
+   {
+    "id": "inss-tecnico-seguro-social/m2",
+    "titulo": "Segurados e dependentes",
+    "aulas": [
+     {
+      "id": "inss-tecnico-seguro-social/a2",
+      "titulo": "Segurados obrigatórios e facultativos",
+      "assunto": "Segurados e dependentes",
+      "disciplina": "direito-previdenciario",
+      "min": 30,
+      "apostila": "## Segurados obrigatórios (Lei 8.213, art. 11)\n| Categoria | Exemplos que caem em prova |\n|---|---|\n| **Empregado** | celetista; **cargo em comissão** sem vínculo efetivo; **mandato eletivo** sem RPPS; brasileiro contratado aqui para filial no exterior; trabalhador temporário |\n| **Empregado doméstico** | serviço contínuo, mais de 2 dias por semana, a pessoa ou família, sem fins lucrativos |\n| **Contribuinte individual** | autônomo; empresário; **MEI**; **ministro de confissão religiosa**; síndico remunerado; diarista (até 2 dias/semana) |\n| **Trabalhador avulso** | sem vínculo, com intermediação do **OGMO** ou **sindicato** |\n| **Segurado especial** | produtor rural, pescador artesanal, em **economia familiar**, área até **4 módulos fiscais**; cônjuge e filhos maiores de 16 que trabalhem com o grupo |\n\n- Idade mínima: **16 anos** (aprendiz a partir de **14**).\n- Mais de uma atividade = filiação obrigatória em **cada uma**.\n- Filiação do obrigatório: **automática** com o exercício da atividade.\n\n## Segurado facultativo\n- Maior de **16 anos**, sem atividade que o torne obrigatório (dona de casa, estudante, síndico não remunerado).\n- Filiação: inscrição + **primeiro pagamento** (não retroage).\n- **Vedado** a participante de **regime próprio** (art. 201, §5º, CF).\n- Baixa renda (dedicado ao lar, CadÚnico): alíquota de **5%**.",
+      "mapa": "Segurados do RGPS\n  Obrigatórios\n    Empregado\n      Cargo em comissão\n      Mandato eletivo\n    Doméstico\n    Contribuinte individual\n      MEI\n      Ministro religioso\n    Avulso\n      OGMO ou sindicato\n    Segurado especial\n      Economia familiar\n      4 módulos fiscais\n  Facultativo\n    16 anos\n    Vedado a quem tem RPPS",
+      "video": "",
+      "lei": "lei-8213-beneficios-previdencia"
+     },
+     {
+      "id": "inss-tecnico-seguro-social/a3",
+      "titulo": "Dependentes e manutenção da qualidade de segurado",
+      "assunto": "Segurados e dependentes",
+      "disciplina": "direito-previdenciario",
+      "min": 25,
+      "apostila": "## Dependentes (art. 16)\n| Classe | Quem | Dependência |\n|---|---|---|\n| **1ª** | cônjuge, companheiro(a), filho menor de 21 ou inválido/com deficiência intelectual, mental ou grave | **presumida** |\n| **2ª** | pais | **comprovada** |\n| **3ª** | irmão menor de 21 ou inválido/com deficiência | **comprovada** |\n\n- A existência de dependente de uma classe **exclui** as seguintes.\n- **Enteado e menor tutelado** equiparam-se a filho com **declaração** do segurado e **comprovação** de dependência.\n- Cônjuge divorciado com pensão alimentícia concorre em igualdade com os da 1ª classe.\n\n## Período de graça (art. 15) — mantém a qualidade sem contribuir\n| Situação | Prazo |\n|---|---|\n| Em gozo de benefício (exceto auxílio-acidente) | **sem limite** |\n| Deixou de exercer atividade | **12 meses** (+12 se tiver **mais de 120 contribuições**; +12 se **desempregado** comprovado) — até 36 |\n| Doença de segregação compulsória | 12 meses após cessar a segregação |\n| Recluso | 12 meses após o livramento |\n| Incorporado às Forças Armadas | 3 meses após o licenciamento |\n| **Facultativo** | **6 meses** |\n\n- A perda da qualidade **não prejudica** direito adquirido à aposentadoria (art. 102).\n- Ao refiliar-se, cumpre **metade** da carência para incapacidade, salário-maternidade e auxílio-reclusão (art. 27-A).",
+      "mapa": "Dependentes e qualidade de segurado\n  Dependentes\n    1ª classe: presumida\n    2ª classe: pais\n    3ª classe: irmãos\n    Classe anterior exclui a seguinte\n  Período de graça\n    Em benefício: sem limite\n    Regra: 12 meses\n    Prorrogações: até 36\n    Facultativo: 6 meses\n  Refiliação\n    Metade da carência",
+      "video": "",
+      "lei": "lei-8213-beneficios-previdencia"
+     }
+    ]
+   },
+   {
+    "id": "inss-tecnico-seguro-social/m3",
+    "titulo": "Custeio da Seguridade Social",
+    "aulas": [
+     {
+      "id": "inss-tecnico-seguro-social/a4",
+      "titulo": "Contribuições do segurado e da empresa",
+      "assunto": "Custeio e contribuições",
+      "disciplina": "direito-previdenciario",
+      "min": 25,
+      "apostila": "## Segurado empregado, doméstico e avulso (EC 103/2019)\nAlíquotas **progressivas e fatiadas** sobre o salário de contribuição:\n| Faixa | Alíquota |\n|---|---|\n| até 1 salário mínimo | **7,5%** |\n| 2ª faixa | **9%** |\n| 3ª faixa | **12%** |\n| até o teto | **14%** |\n\n## Contribuinte individual e facultativo\n- **20%** sobre o salário de contribuição.\n- **11%** sobre o mínimo: plano simplificado (sem aposentadoria por tempo/CTC) — também o CI que presta serviço a empresa (que retém e recolhe).\n- **5%**: **MEI** e **facultativo baixa renda**.\n\n## Empresa (Lei 8.212, art. 22)\n- **20%** sobre remunerações de empregados e avulsos **+ RAT/SAT de 1%, 2% ou 3%** (ajustável pelo FAP).\n- 20% sobre o que paga a contribuintes individuais.\n- **Empregador doméstico**: **8%** + **0,8%** (acidente).\n\n## Salário de contribuição — não integram (art. 28, §9º)\nFérias **indenizadas** e seu terço; benefícios previdenciários (exceto salário-maternidade); ajuda de custo; vale-transporte; diárias; participação nos lucros (conforme lei).\n\n## Segurado especial\nContribui sobre a **receita bruta da comercialização** da produção; pode contribuir facultativamente como CI.\n\n## Prazos\nDecadência e prescrição de **5 anos** (SV 8 do STF afastou os 10 anos da Lei 8.212).",
+      "mapa": "Custeio\n  Empregado\n    7,5% a 14%\n    Progressivo e fatiado\n  Contribuinte individual\n    20%\n    11% plano simplificado\n    5% MEI\n  Empresa\n    20% + RAT 1 a 3%\n  Doméstico\n    8% + 0,8%\n  Segurado especial\n    Receita da produção\n  Prazos\n    5 anos (SV 8)",
+      "video": "",
+      "lei": "lei-8212-custeio-previdencia"
+     }
+    ]
+   },
+   {
+    "id": "inss-tecnico-seguro-social/m4",
+    "titulo": "Benefícios do RGPS",
+    "aulas": [
+     {
+      "id": "inss-tecnico-seguro-social/a5",
+      "titulo": "Carência e salário de benefício",
+      "assunto": "Carência e salário de benefício",
+      "disciplina": "direito-previdenciario",
+      "min": 25,
+      "apostila": "## Carências (arts. 25 e 26)\n| Benefício | Carência |\n|---|---|\n| Auxílio por incapacidade temporária / aposentadoria por incapacidade permanente | **12** |\n| Aposentadoria programada / por idade / especial | **180** |\n| Salário-maternidade (CI, facultativa, segurada especial) | **10** |\n| **Auxílio-reclusão** | **24** |\n| Pensão por morte, auxílio-acidente, salário-família, salário-maternidade da **empregada, doméstica e avulsa** | **isentos** |\n| Incapacidade por **acidente de qualquer natureza**, doença do trabalho ou doença grave da lista | **isenta** |\n\n- Empregado e avulso: recolhimento **presumido** (falha da empresa não prejudica o segurado).\n\n## Salário de benefício (EC 103/2019)\nMédia de **100%** dos salários de contribuição desde **julho/1994**.\n\n## Coeficientes\n| Benefício | Valor |\n|---|---|\n| Aposentadoria programada | **60% + 2%** por ano acima de **20** (H) / **15** (M) |\n| Incapacidade permanente comum | 60% + 2% |\n| Incapacidade permanente **acidentária** | **100%** |\n| Incapacidade temporária | **91%** (limitado à média dos últimos 12 SC) |\n| Auxílio-acidente | **50%** |\n| Pensão por morte | **50% + 10%** por dependente |\n\n- Piso: **salário mínimo** (para benefícios que substituem a renda). Teto: limite do RGPS.",
+      "mapa": "Carência e cálculo\n  Carências\n    12: incapacidade\n    180: aposentadoria\n    10: maternidade de CI\n    24: auxílio-reclusão\n    Isentos: pensão, auxílio-acidente\n  Salário de benefício\n    100% desde 07/1994\n  Coeficientes\n    Programada: 60 + 2\n    Acidentária: 100%\n    Temporária: 91%\n    Auxílio-acidente: 50%",
+      "video": "",
+      "lei": "lei-8213-beneficios-previdencia"
+     },
+     {
+      "id": "inss-tecnico-seguro-social/a6",
+      "titulo": "Aposentadorias",
+      "assunto": "Benefícios previdenciários",
+      "disciplina": "direito-previdenciario",
+      "min": 25,
+      "apostila": "## Aposentadoria programada (regra permanente — EC 103/2019)\n| | Homem | Mulher |\n|---|---|---|\n| Idade | **65** | **62** |\n| Tempo de contribuição | **20** anos (15 para filiados antes da EC) | **15** anos |\n\n## Trabalhador rural / segurado especial\n**60** anos (H) e **55** (M), com 15 anos de atividade rural.\n\n## Aposentadoria especial\nExposição efetiva a agentes nocivos por 15, 20 ou 25 anos **e** idade mínima de **55, 58 ou 60** anos. Vedado o enquadramento por categoria profissional.\n\n## Aposentadoria da pessoa com deficiência (LC 142/2013)\nPor idade: **60 (H) / 55 (M)** com 15 anos de contribuição como PcD; por tempo, conforme o grau da deficiência.\n\n## Aposentadoria por incapacidade permanente\n- Incapacidade **total e permanente** para qualquer atividade, insuscetível de reabilitação.\n- Doença **preexistente** à filiação não dá direito, salvo **agravamento**.\n- **+25%** se precisar de assistência permanente (mesmo acima do teto); não se estende a outras aposentadorias.\n- Revisões periódicas; dispensa em regra após os **60 anos**.\n\n## Regras gerais\n- Vedado acumular **duas aposentadorias** do RGPS.\n- Aposentado que volta a trabalhar só tem **salário-família** e **reabilitação** (STF rejeitou a desaposentação).\n- Revisão do ato de concessão: decadência de **10 anos**; parcelas: prescrição de **5 anos**.",
+      "mapa": "Aposentadorias\n  Programada\n    65 H / 62 M\n    20 H / 15 M de contribuição\n  Rural\n    60 H / 55 M\n  Especial\n    Exposição + idade mínima\n  PcD\n    LC 142/2013\n  Incapacidade permanente\n    Total e permanente\n    Adicional de 25%\n  Regras gerais\n    Não acumula duas\n    Decadência de 10 anos",
+      "video": "",
+      "lei": "constituicao-federal"
+     },
+     {
+      "id": "inss-tecnico-seguro-social/a7",
+      "titulo": "Incapacidade temporária, auxílio-acidente, maternidade e salário-família",
+      "assunto": "Benefícios previdenciários",
+      "disciplina": "direito-previdenciario",
+      "min": 25,
+      "apostila": "## Auxílio por incapacidade temporária (antigo auxílio-doença)\n- Incapacidade para o trabalho habitual por **mais de 15 dias**.\n- **Empregado**: empresa paga os **15 primeiros dias**; INSS a partir do **16º**. Demais segurados: desde o início da incapacidade.\n- **91%** do SB, limitado à média dos 12 últimos salários de contribuição.\n- Retorno a atividade que garanta subsistência → pode ser **cancelado**.\n\n## Auxílio-acidente\n- **Indenização** por sequela que **reduz** a capacidade para o trabalho habitual, após consolidação das lesões.\n- **50%** do SB; pode ser **inferior** ao mínimo; **sem carência**.\n- Só para **empregado, doméstico, avulso e segurado especial** (não para CI e facultativo).\n- Cumula com salário; **cessa** com qualquer aposentadoria.\n\n## Salário-maternidade\n- **120 dias**, início entre **28 dias antes do parto** e o parto. Também na **adoção/guarda** (pago pelo INSS).\n- Empregada: paga pela **empresa**, que compensa; doméstica, avulsa e empregada do MEI: pelo INSS.\n- Sem carência para empregada, doméstica e avulsa; **10** para as demais.\n\n## Salário-família\n- Empregado (inclusive doméstico) e avulso de **baixa renda**, por filho até **14 anos** ou inválido.\n- Sem carência; não incorpora ao salário.\n\n## Abono anual (13º)\nPara quem recebeu, no ano, auxílios, aposentadoria, pensão ou auxílio-reclusão. **Não** há 13º no BPC nem no salário-família.",
+      "mapa": "Benefícios por incapacidade e família\n  Incapacidade temporária\n    Empresa paga 15 dias\n    INSS a partir do 16º\n    91%\n  Auxílio-acidente\n    Indenizatório\n    50%\n    Não para CI e facultativo\n  Salário-maternidade\n    120 dias\n    28 dias antes do parto\n  Salário-família\n    Baixa renda\n    Filho até 14\n  Abono anual",
+      "video": "",
+      "lei": "lei-8213-beneficios-previdencia"
+     },
+     {
+      "id": "inss-tecnico-seguro-social/a8",
+      "titulo": "Pensão por morte e auxílio-reclusão",
+      "assunto": "Benefícios previdenciários",
+      "disciplina": "direito-previdenciario",
+      "min": 22,
+      "apostila": "## Pensão por morte\n- **Sem carência**; devida aos dependentes do segurado que falecer (aposentado ou não).\n- **Valor** (EC 103/2019): cota familiar de **50%** + **10%** por dependente, até 100% — base é a aposentadoria recebida ou a de incapacidade permanente a que teria direito. Cotas **não se revertem** aos demais. Dependente inválido ou com deficiência grave: 100% (até o teto).\n- **Data de início**: do **óbito**, se requerida em **90 dias** (ou **180 dias** para filhos menores de 16); depois, do requerimento.\n\n## Duração para cônjuge/companheiro\n- Menos de **18 contribuições** ou menos de **2 anos** de casamento/união: **4 meses** (salvo morte por acidente ou doença do trabalho).\n- Cumpridos os requisitos, conforme a idade do beneficiário na data do óbito — **vitalícia a partir de 45 anos** (tabela atualizada em 2021; menos de 22 anos: 3 anos).\n- Filho: até **21 anos**, salvo invalidez ou deficiência.\n\n## Auxílio-reclusão\n- Dependentes do segurado de **baixa renda** preso em **regime fechado**.\n- Carência de **24** contribuições.\n- Valor: **não pode exceder 1 salário mínimo**.\n- Não cabe se o segurado recebe remuneração, aposentadoria, auxílio por incapacidade, salário-maternidade, pensão ou abono de permanência.",
+      "mapa": "Pensão e auxílio-reclusão\n  Pensão por morte\n    Sem carência\n    50% + 10% por dependente\n    90 ou 180 dias para retroagir\n  Duração ao cônjuge\n    4 meses sem requisitos\n    Vitalícia a partir de 45\n  Auxílio-reclusão\n    Baixa renda\n    Regime fechado\n    24 contribuições\n    Até 1 salário mínimo",
+      "video": "",
+      "lei": "lei-8213-beneficios-previdencia"
+     }
+    ]
+   },
+   {
+    "id": "inss-tecnico-seguro-social/m5",
+    "titulo": "Ética no Serviço Público",
+    "aulas": [
+     {
+      "id": "inss-tecnico-seguro-social/a9",
+      "titulo": "Código de Ética do Servidor (Decreto 1.171/1994)",
+      "assunto": "Código de Ética do servidor (Decreto 1.171/1994)",
+      "disciplina": "etica-servico-publico",
+      "min": 20,
+      "apostila": "## Regras deontológicas — frases que a banca copia\n- A **dignidade, o decoro, o zelo, a eficácia e a consciência dos princípios morais** são primados maiores.\n- A moralidade **não se limita** à distinção entre o bem e o mal: o **fim é sempre o bem comum**. O equilíbrio entre **legalidade e finalidade** consolida a moralidade.\n- A **publicidade** é requisito de **eficácia e moralidade** (exceto segurança nacional, investigações e interesse superior, em processo declarado sigiloso).\n- **Toda pessoa tem direito à verdade** — o servidor não pode omiti-la, ainda que contrária aos interesses da Administração.\n- Deixar o cidadão à espera, formando **longas filas**, é conduta antiética e **dano moral** ao usuário.\n\n## Deveres (inciso XIV) — exemplos\nSer assíduo e frequente; tratar cuidadosamente os usuários; ter consciência de que seu trabalho é regido por princípios éticos; resistir a pressões de superiores e contratantes que visem a vantagens indevidas; comunicar imediatamente ao superior atos contrários ao interesse público.\n\n## Vedações (inciso XV) — exemplos\nUsar o cargo para obter **favorecimento**; prejudicar a reputação de colegas ou cidadãos; ser **conivente** com erro ou infração; **pleitear ou receber** qualquer ajuda, presente ou vantagem; alterar ou deturpar documentos; desviar servidor para atendimento particular; retirar documentos da repartição sem autorização.\n\n## Comissão de Ética\n- Em **todos** os órgãos e entidades da Administração Federal.\n- **3 membros** titulares (cargo efetivo/emprego permanente) e suplentes.\n- Pena aplicável: **censura**, com parecer fundamentado, assinado por todos e com ciência do faltoso.\n- Conceito de servidor para fins éticos: **amplíssimo** — qualquer vínculo, permanente, temporário ou excepcional, **até sem remuneração**.",
+      "mapa": "Código de Ética\n  Regras deontológicas\n    Bem comum\n    Publicidade\n    Direito à verdade\n    Longas filas: dano moral\n  Deveres\n    Assiduidade\n    Cortesia\n  Vedações\n    Favorecimento\n    Presentes\n    Conivência\n  Comissão de Ética\n    3 membros\n    Censura",
+      "video": "",
+      "lei": "decreto-1171-etica-servidor"
+     }
+    ]
+   },
+   {
+    "id": "inss-tecnico-seguro-social/m6",
+    "titulo": "Regime Jurídico dos Servidores (Lei 8.112/1990)",
+    "aulas": [
+     {
+      "id": "inss-tecnico-seguro-social/a10",
+      "titulo": "Provimento, posse, exercício e vacância",
+      "assunto": "Lei 8.112/1990",
+      "disciplina": "direito-administrativo",
+      "min": 22,
+      "apostila": "## Prazos que mais caem\n| Ato | Prazo |\n|---|---|\n| **Posse** | **30 dias** da publicação do ato de provimento (sem posse: ato **tornado sem efeito**) |\n| **Exercício** | **15 dias** da posse (sem exercício: **exoneração**) |\n| Estágio probatório | 24 meses no texto da lei; estabilidade em **3 anos** (CF, art. 41) |\n| Validade do concurso | até 2 anos, prorrogável uma vez |\n\n## Formas de provimento (art. 8º) — **N-P-R-R-A-R-R**\n**N**omeação · **P**romoção · **R**eadaptação · **R**eversão · **A**proveitamento · **R**eintegração · **R**econdução.\n- **Reintegração**: volta do **estável** cuja demissão foi **invalidada**, com ressarcimento.\n- **Recondução**: volta ao cargo anterior por **inabilitação em estágio probatório** de outro cargo ou reintegração do anterior ocupante.\n- **Reversão**: retorno do **aposentado**.\n- **Aproveitamento**: retorno do servidor em **disponibilidade**.\n- **Readaptação**: cargo compatível com **limitação** física ou mental.\n\n## Vacância (art. 33)\nExoneração · demissão · promoção · readaptação · aposentadoria · posse em cargo inacumulável · falecimento.\n\n## Deslocamentos\n- **Remoção**: do **servidor**, no mesmo quadro, com ou sem mudança de sede.\n- **Redistribuição**: do **cargo**, para outro órgão do mesmo Poder.\n\n## Férias e licenças\n- Férias: 30 dias; acumula até **2 períodos**; primeiro exige **12 meses**; parcelamento em até 3 etapas.\n- Interesses particulares: até **3 anos**, **sem remuneração**, para quem **não** está em estágio probatório.\n- Capacitação: até **3 meses** a cada **5 anos** de exercício.",
+      "mapa": "Lei 8.112: provimento\n  Prazos\n    Posse: 30 dias\n    Exercício: 15 dias\n  Provimento\n    Nomeação\n    Promoção\n    Readaptação\n    Reversão\n    Aproveitamento\n    Reintegração\n    Recondução\n  Deslocamentos\n    Remoção: servidor\n    Redistribuição: cargo\n  Licenças\n    Interesses particulares: 3 anos",
+      "video": "",
+      "lei": "lei-8112-servidores"
+     },
+     {
+      "id": "inss-tecnico-seguro-social/a11",
+      "titulo": "Regime disciplinar e processo administrativo",
+      "assunto": "Lei 8.112/1990",
+      "disciplina": "direito-administrativo",
+      "min": 22,
+      "apostila": "## Penalidades (art. 127)\nAdvertência · **suspensão (até 90 dias)** · demissão · cassação de aposentadoria ou disponibilidade · destituição de cargo em comissão · destituição de função comissionada.\n- Suspensão pode virar **multa de 50%** por dia, com o servidor em serviço.\n- Cancelamento do registro: advertência após **3 anos**; suspensão após **5 anos**, sem nova infração.\n\n## Demissão (art. 132) — exemplos\nCrime contra a Administração · **abandono de cargo** (mais de **30 dias consecutivos**) · **inassiduidade habitual** (**60 dias** interpolados em 12 meses) · improbidade · insubordinação grave · ofensa física em serviço · aplicação irregular de dinheiro público · revelação de segredo · lesão aos cofres públicos · corrupção · **acumulação ilegal** de cargos · valer-se do cargo para proveito pessoal.\n\n## Prescrição (art. 142)\n| Penalidade | Prazo |\n|---|---|\n| Demissão, cassação, destituição | **5 anos** |\n| Suspensão | **2 anos** |\n| Advertência | **180 dias** |\nConta-se da data em que o fato se tornou **conhecido**; sindicância ou PAD **interrompem**.\n\n## Sindicância × PAD\n- **Sindicância**: 30 dias (+30). Resultado: arquivamento, **advertência** ou **suspensão até 30 dias**, ou instauração de PAD.\n- **PAD**: comissão de **3 servidores estáveis**; **60 dias** (+60). Fases: instauração, inquérito (instrução, defesa, relatório) e julgamento (**20 dias**).\n- **Afastamento preventivo**: até **60 dias** (+60), **com remuneração**.\n- **Rito sumário** (acumulação ilegal, abandono, inassiduidade): opção até o fim do prazo de defesa = boa-fé e exoneração do outro cargo.",
+      "mapa": "Regime disciplinar\n  Penalidades\n    Advertência\n    Suspensão até 90 dias\n    Demissão\n    Cassação\n    Destituição\n  Demissão\n    Abandono: 30 dias\n    Inassiduidade: 60 dias\n  Prescrição\n    5 anos, 2 anos, 180 dias\n  Processo\n    Sindicância: 30 dias\n    PAD: 60 dias\n    Afastamento preventivo",
+      "video": "",
+      "lei": "lei-8112-servidores"
+     }
+    ]
+   }
+  ]
  }
 ]

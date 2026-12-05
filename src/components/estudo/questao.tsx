@@ -2,7 +2,7 @@
 import { useRef, useState, useTransition } from "react";
 import { BarChart3, Check, MessageSquareText, Scissors, X } from "lucide-react";
 import type { QuestaoPublica } from "@/conteudo";
-import { ROTULO_DIFICULDADE } from "@/conteudo/rotulos";
+import { ROTULO_DIFICULDADE, textoAlternativa } from "@/conteudo/rotulos";
 import { responderQuestao, type Correcao } from "@/app/actions/estudo";
 import { nomeDisciplina } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
@@ -132,7 +132,7 @@ export function QuestaoCartao({ q, numero, origem = "banco", anterior }: { q: Qu
                   >
                     {ehGabarito ? <Check className="h-3.5 w-3.5" /> : errouAqui ? <X className="h-3.5 w-3.5" /> : l}
                   </span>
-                  <span className={cn("pt-0.5", riscada && "text-texto-suave line-through decoration-erro/70")}><TextoRico texto={q.alternativas[i]} compacto /></span>
+                  <span className={cn("pt-0.5", riscada && "text-texto-suave line-through decoration-erro/70")}><TextoRico texto={textoAlternativa(q.alternativas, i, l)} compacto /></span>
                 </button>
               </li>
             );

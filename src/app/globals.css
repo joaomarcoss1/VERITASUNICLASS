@@ -58,6 +58,22 @@
   --disc-enem-humanas: #8C5BA8;
   --disc-enem-natureza: #2A8C72;
   --disc-enem-matematica: #3657B0;
+  --disc-etica-oab: #9A6B1F;
+  --disc-filosofia-direito: #6D5BA6;
+  --disc-direitos-humanos: #C24E6E;
+  --disc-direito-internacional: #2E7FA3;
+  --disc-direito-tributario: #B8642A;
+  --disc-direito-ambiental: #3E8E41;
+  --disc-direito-civil: #2F5FAE;
+  --disc-direito-eca: #D07A2C;
+  --disc-direito-consumidor: #A04CA8;
+  --disc-direito-empresarial: #4F6B2E;
+  --disc-processo-civil: #2C7D8C;
+  --disc-processo-penal: #8E3B3B;
+  --disc-direito-trabalho: #B5482F;
+  --disc-processo-trabalho: #7A5A2E;
+  --disc-direito-previdenciario: #1F7A5C;
+  --disc-etica-servico-publico: #8A6A12;
   color-scheme: light;
 }
 
@@ -96,6 +112,22 @@
   --disc-enem-humanas: #A57BC0;
   --disc-enem-natureza: #34A585;
   --disc-enem-matematica: #5F7FD1;
+  --disc-etica-oab: #D99528;
+  --disc-filosofia-direito: #9688C0;
+  --disc-direitos-humanos: #D68199;
+  --disc-direito-internacional: #49A6D0;
+  --disc-direito-tributario: #DB884F;
+  --disc-direito-ambiental: #59BA5D;
+  --disc-direito-civil: #5182D4;
+  --disc-direito-eca: #E19F62;
+  --disc-direito-consumidor: #BE77C4;
+  --disc-direito-empresarial: #749F41;
+  --disc-processo-civil: #3AB0C5;
+  --disc-processo-penal: #BC5555;
+  --disc-direito-trabalho: #D76D55;
+  --disc-processo-trabalho: #B1813F;
+  --disc-direito-previdenciario: #2AB688;
+  --disc-etica-servico-publico: #CE9D16;
   color-scheme: dark;
 }
 

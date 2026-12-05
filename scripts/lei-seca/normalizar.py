@@ -41,6 +41,12 @@ META = {
     "codigo-tributario-nacional": ("Código Tributário Nacional (Lei 5.172/1966)", "CTN", "tributario"),
     "lei-10406-codigo-civil": ("Código Civil (Lei 10.406/2002)", "CC", "civil"),
     "lei-13105-codigo-processo-civil": ("Código de Processo Civil (Lei 13.105/2015)", "CPC", "civil"),
+    "lindb": ("LINDB (Decreto-Lei 4.657/1942)", "LINDB", "civil"),
+    "lei-11101-falencia": ("Lei 11.101/2005 — Recuperação Judicial e Falência", "Falência e Recuperação", "civil"),
+    "lei-8906-estatuto-oab": ("Lei 8.906/1994 — Estatuto da Advocacia e da OAB", "Estatuto da OAB", "advocacia"),
+    "clt": ("CLT — Consolidação das Leis do Trabalho (Decreto-Lei 5.452/1943)", "CLT", "trabalho"),
+    "lei-8742-loas": ("Lei 8.742/1993 — Lei Orgânica da Assistência Social (LOAS)", "LOAS", "previdenciario"),
+    "decreto-1171-etica-servidor": ("Decreto 1.171/1994 — Código de Ética do Servidor Público Federal", "Código de Ética do Servidor", "administrativo"),
 }
 
 NIVEL_TITULO = {"parte": 0, "livro": 1, "titulo": 2, "capitulo": 3, "secao": 4, "subsecao": 5}
@@ -244,7 +250,13 @@ def rotulo_dispositivo(t):
     return r, t[m.end():], n
 
 
-def de_html(s):
+# Onde começa o texto que interessa (pula o decreto de aprovação) e leis cujos
+# itens principais são incisos romanos (anexo do Código de Ética do servidor).
+INICIO = {"clt": "CONSOLIDAÇÃO DAS LEIS DO TRABALHO", "decreto-1171-etica-servidor": "ANEXO"}
+ROMANOS_COMO_ARTIGO = {"decreto-1171-etica-servidor"}
+
+
+def de_html(s, slug=""):
     p = Paragrafos()
     p.feed(s)
     linhas = [x for x in (l for l in p.ps)]
@@ -257,12 +269,22 @@ def de_html(s):
         i += 1
         if not texto and not nota:
             continue
+        if slug in INICIO and INICIO[slug] is not None:
+            if texto.strip().upper() == INICIO[slug]:
+                INICIO[slug] = None
+                iniciou = True
+            continue
+        if slug in ROMANOS_COMO_ARTIGO:
+            mr = re.match(r"^([IVXL]+)\s*[-–—]\s*(.*)$", texto)
+            if mr and not re.match(r"^[IVXL]+\s*[-–—]\s*$", texto):
+                itens.append({"k": "a", "id": "item-" + mr.group(1).lower(), "r": mr.group(1) + " –", "x": mr.group(2).strip(), "o": nota, "v": False})
+                continue
         if not iniciou:
             if RE_ART.match(texto) or RE_ROTULO_TITULO.match(texto):
                 iniciou = True
             else:
                 continue
-        if re.match(r"^Bras[íi]lia,? ", texto) or re.match(r"^Rio de Janeiro,? ", texto):
+        if (re.match(r"^Bras[íi]lia,? ", texto) or re.match(r"^Rio de Janeiro,? ", texto)) and slug not in INICIO:
             break
         if RE_ROTULO_TITULO.match(texto) and len(texto) < 160 and not RE_ART.match(texto):
             k = tipo_titulo(texto)
@@ -356,7 +378,7 @@ for slug, (titulo, apelido, grupo) in META.items():
     if "hasPart" in bj:
         itens, origem = de_json(bj), "estruturada"
     elif os.path.exists(hp):
-        itens, origem = de_html(open(hp, encoding="utf-8", errors="replace").read()), "compilada"
+        itens, origem = de_html(open(hp, encoding="utf-8", errors="replace").read(), slug), "compilada"
     else:
         print("SEM TEXTO", slug)
         continue

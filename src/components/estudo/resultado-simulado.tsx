@@ -3,6 +3,7 @@ import type { QuestaoPublica } from "@/conteudo";
 import { nomeDisciplina } from "@/lib/catalog";
 import { TextoRico } from "./texto-rico";
 import { cn } from "@/lib/utils";
+import { textoAlternativa } from "@/conteudo/rotulos";
 
 export type ItemCorrigido = { q: QuestaoPublica; gabarito: string; comentario: string; marcada: string | null; correta: boolean | null };
 
@@ -60,7 +61,7 @@ export function ResultadoSimulado({ titulo, regra, itens }: { titulo: string; re
               <ul className="mt-3 space-y-1">
                 {letrasDe(i.q).map((l, j) => (
                   <li key={l} className={cn("flex gap-2 rounded-lg px-2 py-1 text-[0.8125rem]", l === i.gabarito && "bg-acerto/10 font-medium", l === i.marcada && l !== i.gabarito && "bg-erro/10")}>
-                    <span className="font-bold">{l})</span> <TextoRico texto={i.q.alternativas[j]} compacto />
+                    <span className="font-bold">{l})</span> <TextoRico texto={textoAlternativa(i.q.alternativas, j, l)} compacto />
                     {l === i.marcada && <span className="ml-auto shrink-0 text-[0.6875rem] text-texto-suave">sua resposta</span>}
                   </li>
                 ))}

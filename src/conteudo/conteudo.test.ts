@@ -27,8 +27,26 @@ describe("acervo", () => {
       }
   });
   it("mapa disciplina → curso está em dia", () => {
-    for (const [d, slug] of Object.entries(CURSO_POR_DISCIPLINA)) expect(CURSOS.find((c) => c.slug === slug)?.modulos[0].aulas[0].disciplina).toBe(d);
-    expect(Object.keys(CURSO_POR_DISCIPLINA)).toHaveLength(CURSOS.length);
+    for (const [d, slug] of Object.entries(CURSO_POR_DISCIPLINA)) {
+      const c = CURSOS.find((x) => x.slug === slug);
+      expect(c, slug).toBeDefined();
+      expect(aulasDoCurso(c!).some((a) => a.disciplina === d), `${slug} tem aula de ${d}`).toBe(true);
+    }
+    for (const c of CURSOS) expect(Object.values(CURSO_POR_DISCIPLINA)).toContain(c.slug);
+  });
+  it("trilhas OAB e INSS: provas completas e links da Lei Seca", async () => {
+    const { EDITAIS } = await import("@/lib/catalog");
+    const { montarProvaEdital } = await import("@/lib/simulado");
+    const LEIS = (await import("./leis/dados/indice.json")).default as { slug: string }[];
+    for (const e of EDITAIS.filter((x) => x.prova)) {
+      const soma = Object.values(e.pesos).reduce((a, b) => a + b, 0);
+      expect(soma, e.id).toBe(e.prova!.questoes);
+      const prova = montarProvaEdital(e.pesos, 42, e.banca === "Cebraspe" ? "certo_errado" : "multipla_escolha");
+      expect(prova, e.id).toHaveLength(e.prova!.questoes);
+      expect(new Set(prova.map((q) => q.id)).size).toBe(prova.length);
+    }
+    const slugs = new Set(LEIS.map((l) => l.slug));
+    for (const c of CURSOS) for (const a of aulasDoCurso(c)) if (a.lei) expect(slugs.has(a.lei), a.lei).toBe(true);
   });
   it("embaralhamento é determinístico", () => {
     expect(embaralhar([1, 2, 3, 4, 5], 7)).toEqual(embaralhar([1, 2, 3, 4, 5], 7));

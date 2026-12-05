@@ -14,6 +14,8 @@ export type Edital = {
   /** disciplina → peso (nº de questões na prova). */
   pesos: Record<string, number>;
   notaCorte: number;
+  /** Prova completa: nº de questões, minutos e regra de correção. */
+  prova?: { questoes: number; minutos: number; regra: "cebraspe" | "sem_penalidade" };
 };
 
 export const AREAS: Area[] = [
@@ -23,6 +25,8 @@ export const AREAS: Area[] = [
   { id: "saude", nome: "Saúde", descricao: "EBSERH, secretarias e hospitais" },
   { id: "educacao", nome: "Educação", descricao: "Professores e técnicos" },
   { id: "enem", nome: "ENEM / Vestibular", descricao: "Ensino médio e acesso à universidade" },
+  { id: "oab", nome: "OAB / Exame de Ordem", descricao: "1ª fase do Exame da Ordem dos Advogados" },
+  { id: "inss", nome: "INSS e Previdência", descricao: "Técnico e Analista do Seguro Social" },
 ];
 
 export const DISCIPLINAS = [
@@ -32,6 +36,22 @@ export const DISCIPLINAS = [
   { id: "raciocinio-logico", nome: "Raciocínio Lógico", curto: "Rac. Lógico" },
   { id: "informatica", nome: "Informática", curto: "Informática" },
   { id: "direito-penal", nome: "Direito Penal", curto: "Penal" },
+  { id: "etica-oab", nome: "Ética Profissional (OAB)", curto: "Ética OAB" },
+  { id: "filosofia-direito", nome: "Filosofia do Direito", curto: "Filosofia" },
+  { id: "direitos-humanos", nome: "Direitos Humanos", curto: "Dir. Humanos" },
+  { id: "direito-internacional", nome: "Direito Internacional", curto: "Internacional" },
+  { id: "direito-tributario", nome: "Direito Tributário", curto: "Tributário" },
+  { id: "direito-ambiental", nome: "Direito Ambiental", curto: "Ambiental" },
+  { id: "direito-civil", nome: "Direito Civil", curto: "Civil" },
+  { id: "direito-eca", nome: "Estatuto da Criança e do Adolescente", curto: "ECA" },
+  { id: "direito-consumidor", nome: "Direito do Consumidor", curto: "Consumidor" },
+  { id: "direito-empresarial", nome: "Direito Empresarial", curto: "Empresarial" },
+  { id: "processo-civil", nome: "Direito Processual Civil", curto: "Proc. Civil" },
+  { id: "processo-penal", nome: "Direito Processual Penal", curto: "Proc. Penal" },
+  { id: "direito-trabalho", nome: "Direito do Trabalho", curto: "Trabalho" },
+  { id: "processo-trabalho", nome: "Direito Processual do Trabalho", curto: "Proc. Trabalho" },
+  { id: "direito-previdenciario", nome: "Direito Previdenciário", curto: "Previdenciário" },
+  { id: "etica-servico-publico", nome: "Ética no Serviço Público", curto: "Ética" },
   { id: "enem-linguagens", nome: "ENEM · Linguagens e Códigos", curto: "Linguagens" },
   { id: "enem-humanas", nome: "ENEM · Ciências Humanas", curto: "Humanas" },
   { id: "enem-natureza", nome: "ENEM · Ciências da Natureza", curto: "Natureza" },
@@ -43,15 +63,31 @@ export const DISCIPLINAS_ENEM = ["enem-linguagens", "enem-humanas", "enem-nature
 
 export const CONTEUDOS: Record<string, string[]> = {
   portugues: ["Interpretação de texto", "Concordância verbal e nominal", "Regência e crase", "Pontuação", "Classes de palavras", "Coesão e coerência"],
-  "direito-constitucional": ["Princípios fundamentais", "Direitos e garantias fundamentais", "Remédios constitucionais", "Organização do Estado", "Poder Judiciário", "Administração Pública na CF"],
-  "direito-administrativo": ["Princípios da Administração", "Atos administrativos", "Poderes administrativos", "Licitações (Lei 14.133/2021)", "Agentes públicos", "Improbidade administrativa"],
+  "direito-constitucional": ["Princípios fundamentais", "Direitos e garantias fundamentais", "Remédios constitucionais", "Organização do Estado", "Poder Judiciário", "Administração Pública na CF", "Controle de constitucionalidade", "Processo legislativo", "Nacionalidade e direitos políticos"],
+  "direito-administrativo": ["Princípios da Administração", "Atos administrativos", "Poderes administrativos", "Licitações (Lei 14.133/2021)", "Agentes públicos", "Improbidade administrativa", "Responsabilidade civil do Estado", "Serviços públicos e concessões", "Lei 8.112/1990"],
   "raciocinio-logico": ["Proposições e conectivos", "Equivalências lógicas", "Porcentagem", "Análise combinatória", "Probabilidade"],
   informatica: ["Segurança da informação", "Redes e internet", "Planilhas eletrônicas", "Sistemas operacionais", "Computação em nuvem"],
-  "direito-penal": ["Aplicação da lei penal", "Teoria do crime", "Excludentes de ilicitude", "Crimes contra a Administração Pública"],
+  "direito-penal": ["Aplicação da lei penal", "Teoria do crime", "Excludentes de ilicitude", "Crimes contra a Administração Pública", "Aplicação da pena", "Extinção da punibilidade", "Crimes contra o patrimônio", "Crimes contra a pessoa"],
   "enem-linguagens": ["Linguagens e Códigos", "Língua inglesa", "Língua espanhola"],
   "enem-humanas": ["Ciências Humanas"],
   "enem-natureza": ["Ciências da Natureza"],
   "enem-matematica": ["Matemática"],
+  "etica-oab": ["Inscrição e Exame de Ordem", "Incompatibilidades e impedimentos", "Direitos e prerrogativas do advogado", "Sanções disciplinares", "Honorários advocatícios", "Sociedade de advogados e mandato", "Sigilo profissional e publicidade"],
+  "filosofia-direito": ["Teorias do Direito", "Teorias da Justiça"],
+  "direitos-humanos": ["Sistema interamericano", "Tratados de direitos humanos no Brasil", "Sistema global (ONU)"],
+  "direito-internacional": ["Tratados e Direito Internacional Público", "Direito Internacional Privado (LINDB)"],
+  "direito-tributario": ["Limitações ao poder de tributar", "Espécies tributárias", "Obrigação e crédito tributário", "Responsabilidade tributária", "Impostos em espécie"],
+  "direito-ambiental": ["Responsabilidade ambiental", "Licenciamento e competências", "Princípios do Direito Ambiental"],
+  "direito-eca": ["Medidas socioeducativas", "Família substituta e adoção", "Direitos fundamentais da criança e do adolescente"],
+  "direito-consumidor": ["Responsabilidade do fornecedor", "Práticas e cláusulas abusivas", "Conceitos e princípios"],
+  "direito-civil": ["Parte geral: pessoas e capacidade", "Negócio jurídico e prescrição", "Obrigações e contratos", "Responsabilidade civil", "Direitos reais", "Família", "Sucessões"],
+  "direito-empresarial": ["Empresário e sociedades", "Títulos de crédito", "Falência e recuperação"],
+  "processo-civil": ["Normas fundamentais e prazos", "Petição inicial e resposta do réu", "Tutela provisória", "Recursos", "Cumprimento de sentença e execução", "Competência e intervenção de terceiros", "Procedimentos especiais"],
+  "processo-penal": ["Inquérito e ação penal", "Prisão e medidas cautelares", "Provas", "Procedimentos e Júri", "Recursos e ações autônomas"],
+  "direito-trabalho": ["Relação de emprego", "Jornada e descansos", "Remuneração e férias", "Extinção do contrato", "Estabilidades", "Direito coletivo"],
+  "processo-trabalho": ["Competência e reclamação", "Audiência e provas", "Recursos trabalhistas", "Execução trabalhista"],
+  "direito-previdenciario": ["Seguridade social na Constituição", "Segurados e dependentes", "Custeio e contribuições", "Carência e salário de benefício", "Benefícios previdenciários"],
+  "etica-servico-publico": ["Código de Ética do servidor (Decreto 1.171/1994)"],
 };
 
 export type DisciplinaId = (typeof DISCIPLINAS)[number]["id"];
@@ -89,11 +125,28 @@ export const EDITAIS: Edital[] = [
     nome: "INSS — Técnico do Seguro Social",
     orgao: "INSS",
     banca: "Cebraspe",
-    areaId: "tribunais",
+    areaId: "inss",
     nivel: "médio",
     status: "previsto",
-    pesos: { portugues: 20, "direito-constitucional": 10, "direito-administrativo": 10, "raciocinio-logico": 10, informatica: 10 },
-    notaCorte: 70,
+    pesos: { portugues: 12, "etica-servico-publico": 5, "direito-administrativo": 10, "direito-constitucional": 8, "raciocinio-logico": 5, informatica: 10, "direito-previdenciario": 70 },
+    notaCorte: 60,
+    prova: { questoes: 120, minutos: 210, regra: "cebraspe" },
+  },
+  {
+    id: "oab-1-fase",
+    nome: "OAB — Exame de Ordem (1ª fase)",
+    orgao: "Ordem dos Advogados do Brasil",
+    banca: "FGV",
+    areaId: "oab",
+    nivel: "superior",
+    status: "publicado",
+    pesos: {
+      "etica-oab": 8, "filosofia-direito": 2, "direito-constitucional": 7, "direitos-humanos": 3, "direito-internacional": 2, "direito-tributario": 5,
+      "direito-administrativo": 6, "direito-ambiental": 2, "direito-civil": 7, "direito-eca": 2, "direito-consumidor": 2, "direito-empresarial": 5,
+      "processo-civil": 6, "direito-penal": 6, "processo-penal": 5, "direito-trabalho": 6, "processo-trabalho": 6,
+    },
+    notaCorte: 50,
+    prova: { questoes: 80, minutos: 300, regra: "sem_penalidade" },
   },
 ];
 

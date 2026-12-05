@@ -38,7 +38,8 @@ function linha(txt: string, chave: string, compacto: boolean): ReactNode[] {
   return out;
 }
 
-export function TextoRico({ texto, className, compacto = false }: { texto: string; className?: string; compacto?: boolean }) {
+export function TextoRico({ texto: bruto, className, compacto = false }: { texto: string | null | undefined; className?: string; compacto?: boolean }) {
+  const texto = bruto ?? "";
   const blocos = texto.split(/\n{2,}/).map((b) => b.trim()).filter(Boolean);
   if (compacto && blocos.length <= 1 && !texto.includes("![")) return <span className={className}>{inline(texto, "c")}</span>;
   return (
