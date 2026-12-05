@@ -52,6 +52,14 @@ export async function concluirOnboarding(input: OnboardingInput) {
     p_self_levels: d.niveis,
     p_plan: plano,
   });
-  if (error) return { erro: "Não foi possível salvar seu plano. Tente novamente." };
+  if (error) {
+    console.error("[onboarding] complete_onboarding falhou:", error.code, error.message);
+    return { erro: `Não foi possível salvar seu plano (${error.code ?? "erro"}: ${error.message}).` };
+  }
+  // Confere se o perfil ficou marcado; sem isso o painel mandaria de volta aos primeiros passos
+  const { data: perfil } = await supabase.from("profiles").select("onboarding_completed_at").eq("id", auth.user.id).maybeSingle();
+  if (!perfil?.onboarding_completed_at) {
+    return { erro: "Seu plano foi salvo, mas o perfil da conta não foi encontrado. Rode a correção 02 no Supabase (supabase/correcao-02-perfis.sql) e tente de novo." };
+  }
   redirect("/inicio?bem-vindo=1");
 }

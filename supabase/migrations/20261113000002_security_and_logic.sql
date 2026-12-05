@@ -298,6 +298,14 @@ begin
   if p_exam_date is not null and p_exam_date < current_date then raise exception 'data da prova no passado' using errcode = '22023'; end if;
   if jsonb_typeof(p_plan) <> 'array' or jsonb_array_length(p_plan) > 7 then raise exception 'plano inválido' using errcode = '22023'; end if;
 
+  -- Garante perfil, papel e sequência (contas criadas antes da instalação do banco)
+  insert into public.profiles (id, full_name)
+  select u.id, coalesce(nullif(trim(u.raw_user_meta_data->>'full_name'), ''), split_part(u.email, '@', 1))
+  from auth.users u where u.id = v_user
+  on conflict (id) do nothing;
+  insert into public.user_roles (user_id, role) values (v_user, 'aluno') on conflict do nothing;
+  insert into public.streaks (user_id) values (v_user) on conflict do nothing;
+
   update public.goals set active = false where user_id = v_user and active;
   insert into public.goals (user_id, exam_id, area_id, exam_date, weekdays, minutes_per_day, self_levels)
   values (v_user, p_exam_id, p_area_id, p_exam_date, p_weekdays, p_minutes_per_day, coalesce(p_self_levels, '{}'))
@@ -311,9 +319,6 @@ begin
   return v_goal;
 end $$;
 
--- ---------------------------------------------------------------------
--- Validação pública de certificado (/validar/{codigo})
--- ---------------------------------------------------------------------
 create or replace function public.validate_certificate(p_code text) returns table (
   student_name text, course_title text, workload_hours int, period_start date, period_end date, issued_at timestamptz, content_hash text, valid boolean
 )
