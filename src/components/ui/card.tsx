@@ -4,7 +4,7 @@ import { cn } from "@/lib/utils";
 /** Card: superfície branca, borda fina, cantos de 12px. */
 export function Card({ className, children, ...props }: HTMLAttributes<HTMLElement>) {
   return (
-    <section className={cn("cartao-premium min-w-0 rounded-xl border border-borda p-5 sm:p-6", className)} {...props}>
+    <section className={cn("cartao-premium min-w-0 rounded-2xl border border-borda p-5 sm:p-6", className)} {...props}>
       {children}
     </section>
   );
@@ -14,8 +14,8 @@ export function Card({ className, children, ...props }: HTMLAttributes<HTMLEleme
 export function CardTitulo({ icone, children, subtitulo, acao }: { numero?: string; icone?: ReactNode; children: ReactNode; subtitulo?: ReactNode; acao?: ReactNode }) {
   return (
     <header className="mb-5 flex items-start justify-between gap-4">
-      <div className="flex min-w-0 items-start gap-2.5">
-        {icone && <span className="mt-0.5 text-texto-suave [&_svg]:h-4 [&_svg]:w-4" aria-hidden>{icone}</span>}
+      <div className="flex min-w-0 items-center gap-3">
+        {icone && <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-superficie-alta text-texto ring-1 ring-borda [&_svg]:h-4 [&_svg]:w-4" aria-hidden>{icone}</span>}
         <div className="min-w-0">
           <h2 className="truncate text-[0.9375rem] font-semibold leading-snug tracking-[-0.01em] text-texto">{children}</h2>
           {subtitulo && <p className="mt-0.5 truncate text-[0.8125rem] text-texto-suave">{subtitulo}</p>}

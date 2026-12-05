@@ -23,13 +23,16 @@
   --font-marca: "Montserrat", system-ui, sans-serif;
   --font-texto: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
-  --fundo: 255 255 255;
+  --fundo: 251 250 247;            /* papel: branco quente, quase imperceptível */
   --superficie: 255 255 255;
-  --superficie-alta: 246 247 249;   /* faixas, hover, campos */
-  --texto: 16 24 40;                /* tinta neutralizada para leitura */
-  --texto-suave: 87 99 118;         /* #576376 — 6,1:1 no branco */
-  --borda: 228 231 236;             /* #E4E7EC */
-  --borda-forte: 208 213 221;
+  --superficie-alta: 246 244 239;   /* faixas, hover, campos — papel um tom abaixo */
+  --texto: 19 27 41;                /* tinta neutralizada para leitura */
+  --texto-suave: 92 99 112;         /* #5C6370 */
+  --borda: 233 229 220;             /* #E9E5DC — fio de papel */
+  --borda-forte: 214 208 196;
+  --grade: 14 27 46;                /* pontos da grade do caderno */
+  --salvia: 74 151 122;             /* progresso / foco (#4A977A) */
+  --salvia-suave: 229 242 236;
   --primaria: 14 27 46;             /* azul tinta Veritas */
   --primaria-texto: 255 255 255;
   --destaque: 184 147 90;           /* ouro Veritas — preenchimentos e ícones */
@@ -62,6 +65,9 @@
   --texto-suave: 160 170 186;
   --borda: 36 48 68;
   --borda-forte: 52 66 90;
+  --grade: 216 180 120;
+  --salvia: 104 190 156;
+  --salvia-suave: 22 48 40;
   --primaria: 216 180 120;          /* no escuro a ação principal é ouro */
   --primaria-texto: 14 27 46;
   --destaque: 216 180 120;
@@ -99,6 +105,15 @@
   }
 }
 
+/* Papel de caderno: grade pontilhada fina, como um planner de estudos. */
+.papel-pontilhado {
+  background-color: rgb(var(--fundo));
+  background-image: radial-gradient(rgb(var(--grade) / .11) 1px, transparent 1.2px);
+  background-size: 22px 22px;
+  background-position: -11px -11px;
+}
+.dark .papel-pontilhado { background-image: radial-gradient(rgb(var(--grade) / .08) 1px, transparent 1.2px); }
+
 @layer components {
   .num { font-variant-numeric: tabular-nums; font-feature-settings: "tnum", "cv11"; }
 
@@ -108,14 +123,15 @@
 
   .filete { height: 1px; background: linear-gradient(90deg, transparent, rgb(var(--destaque)), transparent); }
 
-  /* Card: superfície branca, borda fina e sombra curta; sem enfeites. */
+  /* Card "folha": branco, cantos de 16px, fio de papel e sombra de folha
+     apoiada na mesa. Ao passar o mouse a folha "levanta" levemente. */
   .cartao-premium {
     position: relative;
     background: rgb(var(--superficie));
-    box-shadow: 0 1px 2px rgba(16, 24, 40, .04);
-    transition: border-color .2s ease, box-shadow .2s ease;
+    box-shadow: 0 1px 0 rgb(var(--borda)), 0 10px 30px -22px rgba(19, 27, 41, .28);
+    transition: transform .35s cubic-bezier(.2,.7,.2,1), box-shadow .35s cubic-bezier(.2,.7,.2,1), border-color .25s ease;
   }
-  .cartao-premium:hover { border-color: rgb(var(--borda-forte)); box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px -16px rgba(16, 24, 40, .18); }
+  .cartao-premium:hover { transform: translateY(-2px); box-shadow: 0 1px 0 rgb(var(--borda)), 0 22px 40px -24px rgba(19, 27, 41, .35); }
 
   /* Reflexo discreto em chamadas principais */
   .reflexo { position: relative; overflow: hidden; }
@@ -129,11 +145,12 @@
   .texto-ouro { color: rgb(var(--destaque-texto)); }
   .sobre-tinta .texto-ouro { color: #D8B478; }
 
-  .escalonado > * { animation: sobe-fade .45s cubic-bezier(.2,.7,.2,1) both; }
-  .escalonado > *:nth-child(2) { animation-delay: .04s; }
-  .escalonado > *:nth-child(3) { animation-delay: .08s; }
-  .escalonado > *:nth-child(4) { animation-delay: .12s; }
-  .escalonado > *:nth-child(n+5) { animation-delay: .16s; }
+  .escalonado > * { animation: sobe-fade .6s cubic-bezier(.2,.7,.2,1) both; }
+  .escalonado > *:nth-child(2) { animation-delay: .06s; }
+  .escalonado > *:nth-child(3) { animation-delay: .12s; }
+  .escalonado > *:nth-child(4) { animation-delay: .18s; }
+  .escalonado > *:nth-child(5) { animation-delay: .24s; }
+  .escalonado > *:nth-child(n+6) { animation-delay: .3s; }
 
   .vidro-tinta { background: #0E1B2E; }
 
@@ -145,4 +162,7 @@
 
   /* Rótulo de seção (sobrelinha) */
   .sobrelinha { font-size: .6875rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: rgb(var(--texto-suave)); }
+
+  /* Esqueleto de carregamento */
+  .esqueleto { background: linear-gradient(90deg, rgb(var(--superficie-alta)) 0%, rgb(var(--borda)) 50%, rgb(var(--superficie-alta)) 100%); background-size: 200% 100%; animation: brilho-texto 1.4s linear infinite; border-radius: 10px; }
 }

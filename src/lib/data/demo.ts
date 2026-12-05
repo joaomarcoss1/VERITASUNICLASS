@@ -3,7 +3,7 @@
  * Usado quando o Supabase não está configurado (e como referência do formato
  * que os agregados `daily_stats` / `topic_mastery` devem ter).
  */
-import { DISCIPLINAS, EDITAIS, nomeDisciplina } from "@/lib/catalog";
+import { CONTEUDOS, DISCIPLINAS, EDITAIS, nomeDisciplina } from "@/lib/catalog";
 import { calcularStreak, montarMissao, XP } from "@/lib/services/habit";
 import { gerarPlanoSemanal } from "@/lib/services/study-plan";
 import { diaLocal } from "@/lib/utils";
@@ -128,9 +128,17 @@ export function getPainelDemo(): PainelData {
         porDisciplina[id] = Math.max(0, Math.min(resto, m));
         resto -= porDisciplina[id];
       });
-      return { data: d.data, minutos: d.minutos, porDisciplina };
+      return { data: d.data, minutos: d.minutos, porDisciplina, questoes: d.questoes, acertos: d.acertos };
     }),
     metaDiariaMinutos: 100,
+    metaSemanalQuestoes: 300,
+    edital: Object.keys(edital.pesos).flatMap((id, k) =>
+      (CONTEUDOS[id] ?? []).map((topico, j) => {
+        const base = DOMINIO_DEMO[id]?.dominio ?? 40;
+        const dominio = Math.max(0, Math.min(100, base + (((j * 37 + k * 11) % 41) - 20)));
+        return { disciplinaId: id, topico, dominio: (j + k) % 6 === 5 ? 0 : dominio, estudado: (j + k) % 6 !== 5 };
+      }),
+    ),
     atividades: [
       { id: "a1", quando: `${hoje}T09:40:00-03:00`, disciplinaId: "portugues", tipo: "questoes", minutos: 25, questoes: 12, acertos: 10 },
       { id: "a2", quando: `${hoje}T08:55:00-03:00`, disciplinaId: null, tipo: "revisao", minutos: 10 },

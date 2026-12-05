@@ -6,7 +6,7 @@ export function Kpi({ rotulo, valor, unidade, variacao, nota, icone, children, c
   rotulo: string; valor: ReactNode; unidade?: string; variacao?: { texto: string; tom: "bom" | "ruim" | "neutro" }; nota?: ReactNode; icone?: ReactNode; children?: ReactNode; className?: string;
 }) {
   return (
-    <div className={cn("cartao-premium flex min-w-0 flex-col rounded-xl border border-borda p-4 sm:p-5", className)}>
+    <div className={cn("cartao-premium flex min-w-0 flex-col rounded-2xl border border-borda p-4 sm:p-5", className)}>
       <div className="flex items-center justify-between gap-2">
         <p className="text-[0.8125rem] font-medium text-texto-suave">{rotulo}</p>
         {icone && <span className="text-texto-suave/80 [&_svg]:h-4 [&_svg]:w-4" aria-hidden>{icone}</span>}

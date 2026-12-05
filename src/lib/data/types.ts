@@ -13,7 +13,10 @@ export type DesempenhoDisciplina = {
 };
 
 /** Minutos estudados num dia, no total e por disciplina (de daily_subject_stats). */
-export type DiaEstudo = { data: string; minutos: number; porDisciplina: Record<string, number> };
+export type DiaEstudo = { data: string; minutos: number; porDisciplina: Record<string, number>; questoes?: number; acertos?: number };
+
+/** Um assunto do edital-alvo com o domínio atual do aluno (para o mapa do edital). */
+export type TopicoEdital = { disciplinaId: string; topico: string; dominio: number; estudado: boolean };
 
 export type Atividade = {
   id: string;
@@ -50,6 +53,8 @@ export type PainelData = {
   /** Últimos 60 dias, do mais antigo ao mais novo (hoje por último). */
   estudo: DiaEstudo[];
   metaDiariaMinutos: number;
+  metaSemanalQuestoes: number;
+  edital: TopicoEdital[];
   atividades: Atividade[];
   insights: Noticia[];
 };

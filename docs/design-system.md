@@ -67,3 +67,16 @@ Diagnóstico da versão anterior: metáforas demais (índice de livro, fitas, nu
 **Gráficos** (especificações do skill de dataviz): magnitude em um só tom (cinza; o dia selecionado em tinta), identidade por disciplina só onde há divisão por matéria; colunas com cantos de 4px apenas na ponta, 2px de respiro entre segmentos empilhados, grade e eixos discretos, tooltip ao passar o mouse, legenda sempre presente e destaque da série ao passar o mouse na legenda.
 
 **Movimento**: entradas curtas e escalonadas, contadores, preenchimento de barras e colunas, controle segmentado deslizante. Desligado com `prefers-reduced-motion`.
+
+## 6. Caderno de Estudos Veritas (versão atual)
+
+Referências usadas: catálogo com abas (estilo Gran Cursos), planner de estudos (metas, estudo semanal, rosca do dia, contagem regressiva, frase motivacional) e indicadores com ícone circular. Reinterpretadas na identidade Veritas:
+
+- **Fundo**: papel branco-quente com **grade pontilhada de caderno** e o símbolo Veritas colorido, discreto, no canto inferior.
+- **Menu claro e recolhível** (estado salvo no navegador), com **marcador tinta que desliza** até o item ativo e filete dourado.
+- **Barra superior**: caminho de navegação, busca arredondada (Ctrl K), "Iniciar estudo", tema, alertas e "Olá, Marina!".
+- **Cards "folha"**: cantos de 16px, fio de papel, sombra de folha apoiada que **levanta ao passar o mouse**.
+- **Painel**: indicadores com ícone circular · **mapa do edital** (um quadrado por assunto, cor pelo domínio, entrada em onda, assunto ao passar o mouse, "priorize") · contagem regressiva em **odômetro** · frase do dia folheável · faixa de foco · estudo semanal Tempo/Questões com eixo e navegação · metas da semana · missão do dia · **rosca dos estudos do dia** que se desenha e destaca a matéria · atividades e mercado.
+- **Meus cursos**: continuar estudando + **catálogo** com busca, carreira, abas com marcador deslizante e grade de órgãos com **brasão-monograma** próprio (nunca o logotipo oficial da instituição).
+- **Desempenho** virou página real: domínio por disciplina, últimos 7 dias, matérias mais estudadas, linha do tempo e mapa do edital.
+- **Sálvia** (`#4A977A`) é a cor de progresso e foco; ouro continua como acento.

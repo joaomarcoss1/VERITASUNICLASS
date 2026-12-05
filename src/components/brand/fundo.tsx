@@ -80,17 +80,24 @@ type Variante = "estudo" | "institucional";
  */
 export function FundoVeritas({ variante = "estudo", className, fixo = true, gravura = true }: { variante?: Variante; className?: string; fixo?: boolean; gravura?: boolean }) {
   const inst = variante === "institucional";
+  if (inst) {
+    return (
+      <div className={cn("pointer-events-none inset-0 -z-10 overflow-hidden bg-[linear-gradient(180deg,#10203A,#0E1B2E_55%,#0B1626)]", fixo ? "fixed" : "absolute", className)} aria-hidden>
+        {gravura && (
+          <div className="absolute -right-[9rem] -top-[9rem] h-[26rem] w-[26rem] text-veritas-ouro/[.16]">
+            <AneisSelo className="absolute inset-0 h-full w-full" />
+            <SimboloMarcaDagua className="absolute inset-[24%] h-[52%] w-[52%]" />
+          </div>
+        )}
+      </div>
+    );
+  }
+  // Caderno: papel com grade pontilhada e o símbolo Veritas colorido, discreto, no canto inferior.
   return (
-    <div className={cn("pointer-events-none inset-0 -z-10 overflow-hidden", fixo ? "fixed" : "absolute", inst ? "bg-[linear-gradient(180deg,#10203A,#0E1B2E_55%,#0B1626)]" : "bg-fundo", className)} aria-hidden>
-      {gravura && !inst && (
-        <div className="absolute left-1/2 top-1/2 h-[min(78vmin,760px)] w-[min(78vmin,760px)] -translate-x-1/2 -translate-y-[46%] lg:left-[calc(50%+140px)] dark:opacity-60">
-          <SimboloColorido className="absolute inset-[17%] h-[66%] w-[66%]" />
-        </div>
-      )}
-      {gravura && inst && (
-        <div className="absolute -right-[9rem] -top-[9rem] h-[26rem] w-[26rem] text-veritas-ouro/[.16]">
-          <AneisSelo className="absolute inset-0 h-full w-full" />
-          <SimboloMarcaDagua className="absolute inset-[24%] h-[52%] w-[52%]" />
+    <div className={cn("papel-pontilhado pointer-events-none inset-0 -z-10 overflow-hidden", fixo ? "fixed" : "absolute", className)} aria-hidden>
+      {gravura && (
+        <div className="absolute -bottom-[10vmin] -right-[6vmin] h-[58vmin] w-[58vmin] opacity-80 dark:opacity-40">
+          <SimboloColorido className="h-full w-full" />
         </div>
       )}
     </div>
