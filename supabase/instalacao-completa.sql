@@ -727,6 +727,13 @@ end $$;
 
 -- Nada para anônimos, exceto o que for liberado explicitamente
 revoke all on all tables in schema public from anon;
+-- Projetos Supabase recentes não concedem acesso automático: concede o básico (a RLS decide as linhas)
+grant usage on schema public to anon, authenticated, service_role;
+grant select, insert, update, delete on all tables in schema public to authenticated;
+grant all on all tables in schema public to service_role;
+grant usage, select on all sequences in schema public to authenticated, service_role;
+grant select on public.plans, public.plan_prices, public.plan_entitlements to anon;
+
 -- Tabelas append-only / de sistema: sem UPDATE/DELETE para usuários (além dos triggers)
 revoke update, delete, truncate on public.answers, public.study_events, public.xp_ledger, public.audit_logs,
   public.consents, public.study_sessions, public.daily_stats, public.daily_subject_stats, public.topic_mastery,
