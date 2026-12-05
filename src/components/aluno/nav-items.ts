@@ -1,4 +1,4 @@
-import { Award, BarChart3, BookOpen, CalendarClock, ClipboardList, CreditCard, FileCheck2, LayoutDashboard, Layers, Newspaper, Settings, Swords } from "lucide-react";
+import { Award, BarChart3, BookOpen, CalendarClock, ClipboardList, CreditCard, FileCheck2, LayoutDashboard, Layers, Newspaper, Scale, Settings, Swords } from "lucide-react";
 
 type Item = { href: string; label: string; icon: React.ComponentType<{ className?: string }> };
 
@@ -9,6 +9,7 @@ export const NAV_GRUPOS: { titulo: string | null; itens: Item[] }[] = [
     titulo: "Estudar",
     itens: [
       { href: "/cursos", label: "Meus cursos", icon: BookOpen },
+      { href: "/lei-seca", label: "Lei Seca", icon: Scale },
       { href: "/rotina", label: "Rotina", icon: CalendarClock },
     ],
   },

@@ -1,0 +1,63 @@
+import "server-only";
+/**
+ * Lei Seca Veritas — texto vigente das principais leis de concursos.
+ * Fonte: Congresso Nacional / Câmara dos Deputados, portal normas.leg.br
+ * (licença CC BY 4.0). Gerado por scripts/lei-seca/*.py — não edite os JSON à mão.
+ */
+import indiceJson from "./dados/indice.json";
+
+/** h = título/capítulo/seção · a = artigo · d = parágrafo/inciso/alínea · e = epígrafe */
+export type ItemLei = { k: "h" | "a" | "d" | "e"; t?: string; n?: number; id?: string; r?: string; x?: string; o?: string; v?: boolean; c?: boolean };
+export type ParteLei = { titulo: string; contexto: string; itens: ItemLei[] };
+export type Lei = { slug: string; titulo: string; apelido: string; grupo: string; nome: string; ementa: string; urn: string; atualizadoEm: string; origem: string; artigos: number; partes: ParteLei[] };
+export type ResumoLei = Omit<Lei, "partes"> & { partes: { titulo: string; contexto: string; artigos: number }[] };
+
+export const LEIS = indiceJson as ResumoLei[];
+
+export const GRUPOS_LEI: Record<string, string> = {
+  constitucional: "Direito Constitucional",
+  administrativo: "Direito Administrativo",
+  penal: "Direito Penal e Processual Penal",
+  civil: "Direito Civil, Processo Civil e Consumidor",
+  previdenciario: "Direito Previdenciário",
+  tributario: "Direito Tributário",
+  especial: "Legislação Especial",
+};
+
+const CARREGAR: Record<string, () => Promise<Lei>> = {
+  "constituicao-federal": () => import("./dados/constituicao-federal.json").then((m) => m.default as unknown as Lei),
+  "lei-8112-servidores": () => import("./dados/lei-8112-servidores.json").then((m) => m.default as unknown as Lei),
+  "lei-14133-licitacoes": () => import("./dados/lei-14133-licitacoes.json").then((m) => m.default as unknown as Lei),
+  "lei-9784-processo-administrativo": () => import("./dados/lei-9784-processo-administrativo.json").then((m) => m.default as unknown as Lei),
+  "lei-8429-improbidade": () => import("./dados/lei-8429-improbidade.json").then((m) => m.default as unknown as Lei),
+  "lei-12527-acesso-informacao": () => import("./dados/lei-12527-acesso-informacao.json").then((m) => m.default as unknown as Lei),
+  "lei-13460-usuario-servico-publico": () => import("./dados/lei-13460-usuario-servico-publico.json").then((m) => m.default as unknown as Lei),
+  "lei-13709-lgpd": () => import("./dados/lei-13709-lgpd.json").then((m) => m.default as unknown as Lei),
+  "codigo-penal": () => import("./dados/codigo-penal.json").then((m) => m.default as unknown as Lei),
+  "codigo-processo-penal": () => import("./dados/codigo-processo-penal.json").then((m) => m.default as unknown as Lei),
+  "lei-13869-abuso-autoridade": () => import("./dados/lei-13869-abuso-autoridade.json").then((m) => m.default as unknown as Lei),
+  "lei-11343-drogas": () => import("./dados/lei-11343-drogas.json").then((m) => m.default as unknown as Lei),
+  "lei-8072-crimes-hediondos": () => import("./dados/lei-8072-crimes-hediondos.json").then((m) => m.default as unknown as Lei),
+  "lei-9455-tortura": () => import("./dados/lei-9455-tortura.json").then((m) => m.default as unknown as Lei),
+  "lei-12850-organizacoes-criminosas": () => import("./dados/lei-12850-organizacoes-criminosas.json").then((m) => m.default as unknown as Lei),
+  "lei-10826-desarmamento": () => import("./dados/lei-10826-desarmamento.json").then((m) => m.default as unknown as Lei),
+  "lei-11340-maria-da-penha": () => import("./dados/lei-11340-maria-da-penha.json").then((m) => m.default as unknown as Lei),
+  "lei-9099-juizados": () => import("./dados/lei-9099-juizados.json").then((m) => m.default as unknown as Lei),
+  "lei-7210-execucao-penal": () => import("./dados/lei-7210-execucao-penal.json").then((m) => m.default as unknown as Lei),
+  "lei-9503-transito": () => import("./dados/lei-9503-transito.json").then((m) => m.default as unknown as Lei),
+  "lei-8069-eca": () => import("./dados/lei-8069-eca.json").then((m) => m.default as unknown as Lei),
+  "lei-8078-consumidor": () => import("./dados/lei-8078-consumidor.json").then((m) => m.default as unknown as Lei),
+  "lei-8213-beneficios-previdencia": () => import("./dados/lei-8213-beneficios-previdencia.json").then((m) => m.default as unknown as Lei),
+  "lei-8212-custeio-previdencia": () => import("./dados/lei-8212-custeio-previdencia.json").then((m) => m.default as unknown as Lei),
+  "codigo-tributario-nacional": () => import("./dados/codigo-tributario-nacional.json").then((m) => m.default as unknown as Lei),
+  "lei-10406-codigo-civil": () => import("./dados/lei-10406-codigo-civil.json").then((m) => m.default as unknown as Lei),
+  "lei-13105-codigo-processo-civil": () => import("./dados/lei-13105-codigo-processo-civil.json").then((m) => m.default as unknown as Lei),
+};
+
+export const resumoLei = (slug: string) => LEIS.find((l) => l.slug === slug);
+export async function carregarLei(slug: string): Promise<Lei | null> {
+  const f = CARREGAR[slug];
+  return f ? f() : null;
+}
+
+export const linkOficial = (urn: string) => `https://normas.leg.br/?urn=${encodeURIComponent(urn)}`;
