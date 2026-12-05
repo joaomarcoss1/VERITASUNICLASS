@@ -104,11 +104,11 @@ export function AlunoShell({ children, nome, demo }: { children: ReactNode; nome
   }
 
   return (
-    <div className={cn("relative min-h-dvh lg:grid lg:transition-[grid-template-columns] lg:duration-500 lg:ease-premium", recolhido ? "lg:grid-cols-[84px_1fr]" : "lg:grid-cols-[264px_1fr]")}>
+    <div className={cn("relative min-h-dvh print:!block lg:grid lg:transition-[grid-template-columns] lg:duration-500 lg:ease-premium", recolhido ? "lg:grid-cols-[84px_1fr]" : "lg:grid-cols-[264px_1fr]")}>
       <FundoVeritas />
 
       {/* Menu lateral (desktop) */}
-      <aside className="sticky top-0 z-20 hidden h-dvh flex-col border-r border-borda bg-superficie/95 lg:flex">
+      <aside className="print:!hidden sticky top-0 z-20 hidden h-dvh flex-col border-r border-borda bg-superficie/95 lg:flex">
         <div className={cn("flex h-[72px] shrink-0 items-center", recolhido ? "justify-center" : "px-6")}>
           <Link href="/inicio" aria-label="Início">
             {recolhido ? <SimboloVeritas className="h-8 w-8" cor="auto" /> : <LogoUniClass />}
@@ -128,7 +128,7 @@ export function AlunoShell({ children, nome, demo }: { children: ReactNode; nome
 
       <div className="relative min-w-0">
         {/* Barra superior */}
-        <header className="sticky top-0 z-30 border-b border-borda/80 bg-fundo/85 backdrop-blur-md">
+        <header className="print:hidden sticky top-0 z-30 border-b border-borda/80 bg-fundo/85 backdrop-blur-md">
           <div className="mx-auto flex h-[72px] max-w-[1280px] items-center gap-3 px-4 sm:px-6 lg:px-10">
             <button onClick={() => setAberto(true)} className="-ml-1 grid h-10 w-10 place-items-center rounded-lg text-texto hover:bg-superficie-alta lg:hidden" aria-label="Abrir menu">
               <Menu className="h-5 w-5" />
@@ -179,7 +179,7 @@ export function AlunoShell({ children, nome, demo }: { children: ReactNode; nome
       </div>
 
       {/* Barra inferior (mobile) */}
-      <nav aria-label="Atalhos" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-borda bg-superficie/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden">
+      <nav aria-label="Atalhos" className="print:hidden fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t border-borda bg-superficie/95 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden">
         {NAV_TODOS.filter((i) => (NAV_MOBILE as readonly string[]).includes(i.href)).map(({ href, label, icon: Icon }) => {
           const on = ativo(href);
           return (

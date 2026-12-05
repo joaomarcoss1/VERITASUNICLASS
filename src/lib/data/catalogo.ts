@@ -68,3 +68,16 @@ export const COR_CARREIRA: Record<Carreira, string> = {
   saude: "#3A9A4A",
   educacao: "#7357D6",
 };
+
+/** Disciplinas cobradas por carreira (base comum dos editais da área). */
+export const DISCIPLINAS_CARREIRA: Record<Carreira, string[]> = {
+  tribunais: ["portugues", "direito-constitucional", "direito-administrativo", "raciocinio-logico", "informatica"],
+  policial: ["portugues", "direito-constitucional", "direito-administrativo", "direito-penal", "informatica", "raciocinio-logico"],
+  fiscal: ["portugues", "raciocinio-logico", "direito-constitucional", "direito-administrativo", "informatica"],
+  controle: ["portugues", "direito-constitucional", "direito-administrativo", "raciocinio-logico", "informatica"],
+  legislativo: ["portugues", "direito-constitucional", "direito-administrativo", "raciocinio-logico"],
+  saude: ["portugues", "raciocinio-logico", "informatica", "direito-administrativo"],
+  educacao: ["portugues", "raciocinio-logico", "informatica", "direito-constitucional"],
+};
+
+export const preparatorioPorId = (id: string) => PREPARATORIOS.find((p) => p.id === id);

@@ -1,9 +1,16 @@
+import { CURSO_POR_DISCIPLINA } from "@/conteudo/rotulos";
 /**
  * Mecânicas de hábito: sequência (streak) com Escudo Protetor, XP e níveis,
  * índice de domínio por assunto e missão do dia.
  */
 
 // ---------- Streak ----------
+
+/** Curso Veritas da disciplina (ou o catálogo, se não houver). */
+function cursoDaDisciplina(id: string) {
+  const slug = CURSO_POR_DISCIPLINA[id];
+  return slug ? `/cursos/${slug}` : "/cursos";
+}
 
 export type DiaEstudo = { data: string; minutos: number; questoes: number };
 export type MetaMinima = { minutos: number; questoes: number };
@@ -154,8 +161,8 @@ export function montarMissao(opts: {
     if (itens.some((i) => i.id === id)) continue;
     itens.push(
       s.tipo === "aula"
-        ? { id, tipo: "aula", titulo: `Aula de ${s.disciplina}`, detalhe: "Próxima aula da trilha", minutos: s.minutos, disciplinaId: s.disciplinaId, feito: false, href: "/cursos" }
-        : { id, tipo: "questoes", titulo: `${Math.round(s.minutos / 2.5)} questões de ${s.disciplina}`, detalhe: "Caderno do dia", minutos: s.minutos, disciplinaId: s.disciplinaId, feito: false, href: "/questoes" },
+        ? { id, tipo: "aula", titulo: `Aula de ${s.disciplina}`, detalhe: "Próxima aula da trilha", minutos: s.minutos, disciplinaId: s.disciplinaId, feito: false, href: cursoDaDisciplina(s.disciplinaId) }
+        : { id, tipo: "questoes", titulo: `${Math.round(s.minutos / 2.5)} questões de ${s.disciplina}`, detalhe: "Caderno do dia", minutos: s.minutos, disciplinaId: s.disciplinaId, feito: false, href: `/questoes?d=${s.disciplinaId}&s=nao` },
     );
   }
   // Corta pelo tempo disponível, mantendo sempre ao menos 1 item

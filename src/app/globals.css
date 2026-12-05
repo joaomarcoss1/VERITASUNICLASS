@@ -166,3 +166,11 @@
   /* Esqueleto de carregamento */
   .esqueleto { background: linear-gradient(90deg, rgb(var(--superficie-alta)) 0%, rgb(var(--borda)) 50%, rgb(var(--superficie-alta)) 100%); background-size: 200% 100%; animation: brilho-texto 1.4s linear infinite; border-radius: 10px; }
 }
+
+/* Impressão (certificado, apostila): só o conteúdo, em papel branco */
+@media print {
+  @page { size: A4 landscape; margin: 0; }
+  body { background: #fff !important; }
+  .papel-pontilhado, [role="timer"] { display: none !important; }
+  main { padding: 0 !important; max-width: none !important; }
+}

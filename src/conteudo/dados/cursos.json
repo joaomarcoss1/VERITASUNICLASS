@@ -1,0 +1,316 @@
+[
+ {
+  "slug": "constitucional-tribunais",
+  "titulo": "Direito Constitucional para Tribunais",
+  "descricao": "Dos princípios fundamentais aos remédios constitucionais, no padrão FCC e Cebraspe.",
+  "area": "tribunais",
+  "horas": 12,
+  "modulos": [
+   {
+    "titulo": "Fundamentos",
+    "aulas": [
+     {
+      "titulo": "Princípios fundamentais",
+      "assunto": "Princípios fundamentais",
+      "disciplina": "direito-constitucional",
+      "min": 18,
+      "apostila": "## Onde estão\nOs princípios fundamentais ocupam os **arts. 1º a 4º** da Constituição e são a base de toda a interpretação constitucional.\n\n## Fundamentos (art. 1º)\nA República Federativa do Brasil tem como fundamentos:\n- **So**berania\n- **Ci**dadania\n- **Di**gnidade da pessoa humana\n- **Va**lores sociais do trabalho e da livre iniciativa\n- **Plu**ralismo político\n\n> Mnemônico: **SO-CI-DI-VA-PLU**.\n\n## Objetivos (art. 3º)\nSão metas a alcançar e começam sempre por **verbos**: construir uma sociedade livre, justa e solidária; garantir o desenvolvimento nacional; erradicar a pobreza e a marginalização e reduzir as desigualdades; promover o bem de todos, sem preconceitos.\n\n## Separação dos Poderes (art. 2º)\nLegislativo, Executivo e Judiciário são **independentes e harmônicos** entre si.\n\n## Relações internacionais (art. 4º)\nRegidas, entre outros, pela independência nacional, prevalência dos direitos humanos, autodeterminação dos povos, não intervenção e solução pacífica dos conflitos.\n\n## Pegadinha clássica\nA banca troca **fundamento** por **objetivo**. Se começa com verbo (erradicar, construir, garantir, promover), é **objetivo**.",
+      "mapa": "Princípios fundamentais\n  Fundamentos (art. 1º)\n    Soberania\n    Cidadania\n    Dignidade da pessoa humana\n    Valores sociais do trabalho e da livre iniciativa\n    Pluralismo político\n  Poderes (art. 2º)\n    Independentes\n    Harmônicos\n  Objetivos (art. 3º)\n    Construir sociedade livre, justa e solidária\n    Garantir o desenvolvimento nacional\n    Erradicar a pobreza\n    Promover o bem de todos\n  Relações internacionais (art. 4º)",
+      "id": "constitucional-tribunais/a1",
+      "video": ""
+     },
+     {
+      "titulo": "Administração Pública na Constituição",
+      "assunto": "Administração Pública na CF",
+      "disciplina": "direito-constitucional",
+      "min": 20,
+      "apostila": "## Princípios expressos (art. 37, caput)\nA Administração Pública direta e indireta obedece aos princípios de **L**egalidade, **I**mpessoalidade, **M**oralidade, **P**ublicidade e **E**ficiência — o **LIMPE**.\n\n## Acesso a cargos\n- Cargos, empregos e funções são acessíveis aos brasileiros e, na forma da lei, aos estrangeiros.\n- A investidura em cargo efetivo depende de **concurso público** de provas ou de provas e títulos.\n- Validade do concurso: **até 2 anos**, prorrogável **uma vez** por igual período.\n\n## Acumulação de cargos (art. 37, XVI)\nÉ **vedada**, salvo com compatibilidade de horários:\n- dois cargos de professor;\n- um de professor com outro técnico ou científico;\n- dois cargos ou empregos privativos de profissionais de saúde, com profissões regulamentadas.\n\n## Estabilidade (art. 41)\nAdquirida após **3 anos** de efetivo exercício, com **avaliação especial de desempenho** obrigatória.",
+      "mapa": "Administração Pública (CF)\n  Princípios LIMPE\n    Legalidade\n    Impessoalidade\n    Moralidade\n    Publicidade\n    Eficiência\n  Concurso público\n    Validade: até 2 anos\n    Prorrogável 1 vez\n  Acumulação\n    Regra: vedada\n    2 de professor\n    Professor + técnico/científico\n    2 da saúde\n  Estabilidade\n    3 anos\n    Avaliação especial",
+      "id": "constitucional-tribunais/a2",
+      "video": ""
+     }
+    ],
+    "id": "constitucional-tribunais/m1"
+   },
+   {
+    "titulo": "Direitos e garantias",
+    "aulas": [
+     {
+      "titulo": "Direitos e garantias fundamentais",
+      "assunto": "Direitos e garantias fundamentais",
+      "disciplina": "direito-constitucional",
+      "min": 22,
+      "apostila": "## Destinatários\nO art. 5º garante a brasileiros e estrangeiros residentes no país a inviolabilidade do direito à **vida, liberdade, igualdade, segurança e propriedade**. A jurisprudência estende os direitos também ao estrangeiro em trânsito.\n\n## Inviolabilidade do domicílio (art. 5º, XI)\nNinguém pode entrar na casa sem consentimento do morador, **salvo**:\n- flagrante delito, desastre ou para prestar socorro — **a qualquer hora**;\n- por determinação judicial — **somente durante o dia**.\n\n## Sigilo das comunicações (art. 5º, XII)\nA interceptação telefônica só é admitida por **ordem judicial**, para **investigação criminal ou instrução processual penal**.\n\n## Direito de reunião (art. 5º, XVI)\nReunião pacífica, sem armas, em locais abertos, **independe de autorização** — basta **prévio aviso** à autoridade competente.\n\n## Aplicabilidade\nAs normas definidoras dos direitos e garantias fundamentais têm **aplicação imediata** (art. 5º, § 1º).",
+      "mapa": "Direitos fundamentais (art. 5º)\n  Destinatários\n    Brasileiros\n    Estrangeiros residentes\n  Domicílio\n    Qualquer hora: flagrante, desastre, socorro\n    Ordem judicial: só de dia\n  Comunicações\n    Interceptação: ordem judicial\n    Só fins penais\n  Reunião\n    Pacífica e sem armas\n    Aviso prévio, sem autorização\n  Aplicação imediata",
+      "id": "constitucional-tribunais/a3",
+      "video": ""
+     },
+     {
+      "titulo": "Remédios constitucionais",
+      "assunto": "Remédios constitucionais",
+      "disciplina": "direito-constitucional",
+      "min": 20,
+      "apostila": "## Para que servem\nRemédios constitucionais são ações que protegem direitos fundamentais contra ilegalidade ou abuso de poder.\n\n## Os cinco remédios\n- **Habeas corpus**: liberdade de locomoção. Pode ser impetrado por qualquer pessoa, sem advogado. **Gratuito**.\n- **Habeas data**: conhecer ou retificar informações **da própria pessoa** em registros públicos. **Gratuito**.\n- **Mandado de segurança**: direito líquido e certo **não amparado** por HC ou HD.\n- **Mandado de injunção**: falta de norma regulamentadora que torne inviável o exercício de direitos.\n- **Ação popular**: qualquer **cidadão** pode anular ato lesivo ao patrimônio público, à moralidade, ao meio ambiente e ao patrimônio histórico. Isenta de custas, **salvo má-fé**.\n\n## MS coletivo (art. 5º, LXX)\nPartido político com representação no Congresso; organização sindical, entidade de classe ou associação em funcionamento há pelo menos **1 ano**.",
+      "mapa": "Remédios constitucionais\n  Habeas corpus\n    Locomoção\n    Gratuito\n  Habeas data\n    Dados da própria pessoa\n    Gratuito\n  Mandado de segurança\n    Direito líquido e certo\n    Residual\n  Mandado de injunção\n    Falta de norma\n  Ação popular\n    Cidadão\n    Isenta, salvo má-fé",
+      "id": "constitucional-tribunais/a4",
+      "video": ""
+     }
+    ],
+    "id": "constitucional-tribunais/m2"
+   }
+  ]
+ },
+ {
+  "slug": "portugues-concursos",
+  "titulo": "Português para Concursos",
+  "descricao": "Gramática aplicada e interpretação: o que mais cai, com as pegadinhas das bancas.",
+  "area": "tribunais",
+  "horas": 10,
+  "modulos": [
+   {
+    "titulo": "Gramática essencial",
+    "aulas": [
+     {
+      "titulo": "Concordância verbal e nominal",
+      "assunto": "Concordância verbal e nominal",
+      "disciplina": "portugues",
+      "min": 20,
+      "apostila": "## Regra geral\nO verbo concorda com o sujeito em **número e pessoa**; o adjetivo concorda com o substantivo em **gênero e número**.\n\n## Verbos impessoais (ficam no singular)\n- **Haver** no sentido de existir ou de tempo decorrido: *Houve problemas. Há dois anos.*\n- **Fazer** indicando tempo: *Faz dois anos que estudo.*\n- O auxiliar também fica no singular: *Deve haver vagas.*\n\n## Cuidado com \"existir\"\n**Existir** NÃO é impessoal: *Existem muitos candidatos.*\n\n## Expressões \"é proibido\", \"é necessário\"\n- Sem determinante: invariável — *É proibido entrada.*\n- Com determinante: concorda — *É proibida a entrada.*\n\n## Sujeito posposto\nA banca coloca o sujeito depois do verbo para confundir: *Chegaram, ontem à noite, os resultados.*",
+      "mapa": "Concordância\n  Verbal\n    Concorda com o sujeito\n    Impessoais no singular\n      Haver = existir\n      Haver/Fazer = tempo\n    Existir concorda\n    Sujeito posposto\n  Nominal\n    Gênero e número\n    É proibido entrada\n    É proibida a entrada",
+      "id": "portugues-concursos/a1",
+      "video": ""
+     },
+     {
+      "titulo": "Regência e crase",
+      "assunto": "Regência e crase",
+      "disciplina": "portugues",
+      "min": 22,
+      "apostila": "## Regência que mais cai\n- **Preferir** algo **a** outra coisa: *Prefiro estudar a dormir.* (sem \"mais\" e sem \"do que\")\n- **Assistir** (ver) exige **a**: *Assisti ao filme.*\n- **Obedecer** exige **a**: *Obedeça ao regulamento.*\n- **Visar** (pretender) exige **a**: *Visa ao cargo.*\n\n## Crase = preposição a + artigo a\nOcorre quando o termo regente exige **a** e o termo regido admite o artigo **a**.\n\n## Quando NÃO há crase\n- antes de **verbo**: *começou a estudar*;\n- antes de **palavra masculina**: *a pé*;\n- entre **palavras repetidas**: *frente a frente*;\n- antes de **esta, essa, ela**: *refiro-me a esta questão*.\n\n## Truque\nTroque por uma palavra masculina: se virar **ao**, há crase. *Fui à escola → Fui ao colégio.*",
+      "mapa": "Regência e crase\n  Regência\n    Preferir A\n    Assistir A (ver)\n    Obedecer A\n    Visar A (pretender)\n  Crase\n    Preposição + artigo\n    Troca por masculino: AO\n  Proibida\n    Antes de verbo\n    Antes de masculino\n    Palavras repetidas\n    Esta, essa, ela",
+      "id": "portugues-concursos/a2",
+      "video": ""
+     }
+    ],
+    "id": "portugues-concursos/m1"
+   },
+   {
+    "titulo": "Texto",
+    "aulas": [
+     {
+      "titulo": "Pontuação",
+      "assunto": "Pontuação",
+      "disciplina": "portugues",
+      "min": 16,
+      "apostila": "## A regra de ouro\n**Não se separa por vírgula** o sujeito do verbo, nem o verbo de seus complementos — mesmo quando o sujeito é longo.\n\n## Vírgula obrigatória\n- isolar **aposto** explicativo: *Brasília, capital do país, ...*;\n- isolar **vocativo**: *Candidatos, atenção.*;\n- separar orações **adjetivas explicativas**;\n- marcar adjunto adverbial **deslocado e longo**.\n\n## Explicativa x restritiva\n- *Os candidatos, que estudaram, foram aprovados.* → **todos** estudaram.\n- *Os candidatos que estudaram foram aprovados.* → **só alguns**.\n\nA vírgula muda o sentido — e a banca adora cobrar isso.",
+      "mapa": "Pontuação\n  Proibido\n    Sujeito , verbo\n    Verbo , complemento\n  Obrigatório\n    Aposto\n    Vocativo\n    Oração explicativa\n    Adjunto deslocado longo\n  Sentido\n    Explicativa: todos\n    Restritiva: alguns",
+      "id": "portugues-concursos/a3",
+      "video": ""
+     },
+     {
+      "titulo": "Interpretação e coesão",
+      "assunto": "Coesão e coerência",
+      "disciplina": "portugues",
+      "min": 18,
+      "apostila": "## Interpretar x compreender\n**Compreender** é entender o que está escrito; **interpretar** é tirar conclusões autorizadas pelo texto. Nunca use conhecimento externo para \"completar\" o texto.\n\n## Palavras perigosas\n*Sempre, nunca, todos, somente, apenas* tornam a afirmação absoluta. Desconfie.\n\n## Conectivos e o que expressam\n- **Adversidade**: mas, porém, contudo, todavia, entretanto.\n- **Conclusão**: logo, portanto, por isso, pois (depois do verbo).\n- **Causa**: porque, visto que, já que.\n- **Concessão**: embora, ainda que, mesmo que.\n\n## Coesão referencial\nPronomes retomam termos anteriores. Pergunte sempre: *a que palavra este pronome se refere?*",
+      "mapa": "Interpretação\n  Compreender x interpretar\n  Palavras absolutas\n  Conectivos\n    Adversidade: mas, contudo\n    Conclusão: logo, portanto\n    Causa: porque, já que\n    Concessão: embora\n  Coesão referencial",
+      "id": "portugues-concursos/a4",
+      "video": ""
+     }
+    ],
+    "id": "portugues-concursos/m2"
+   }
+  ]
+ },
+ {
+  "slug": "administrativo-essencial",
+  "titulo": "Direito Administrativo Essencial",
+  "descricao": "Princípios, atos, poderes e a nova Lei de Licitações, direto ao ponto.",
+  "area": "tribunais",
+  "horas": 10,
+  "modulos": [
+   {
+    "titulo": "Base",
+    "aulas": [
+     {
+      "titulo": "Princípios da Administração",
+      "assunto": "Princípios da Administração",
+      "disciplina": "direito-administrativo",
+      "min": 16,
+      "apostila": "## Princípios expressos\nO caput do art. 37 da CF traz o **LIMPE**: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (incluída pela EC 19/1998).\n\n## Legalidade\nO particular pode fazer tudo o que a lei não proíbe; a **Administração só pode fazer o que a lei autoriza**.\n\n## Impessoalidade\nA atuação busca o interesse público, sem favorecimentos — e os atos são imputados ao **órgão**, não ao agente (vedada a promoção pessoal).\n\n## Princípios implícitos\nSupremacia do interesse público, indisponibilidade do interesse público, razoabilidade, proporcionalidade, motivação, autotutela e segurança jurídica.\n\n## Autotutela\nA Administração pode **anular** seus atos ilegais e **revogar** os inconvenientes (Súmula 473 do STF).",
+      "mapa": "Princípios\n  Expressos (LIMPE)\n    Legalidade estrita\n    Impessoalidade\n    Moralidade\n    Publicidade\n    Eficiência\n  Implícitos\n    Supremacia do interesse público\n    Razoabilidade\n    Motivação\n    Autotutela",
+      "id": "administrativo-essencial/a1",
+      "video": ""
+     },
+     {
+      "titulo": "Atos administrativos",
+      "assunto": "Atos administrativos",
+      "disciplina": "direito-administrativo",
+      "min": 22,
+      "apostila": "## Elementos (requisitos)\n**CO-FI-FO-M-OB**: Competência, Finalidade, Forma, Motivo e Objeto. Competência, finalidade e forma são, em regra, **vinculados**; motivo e objeto formam o **mérito** nos atos discricionários.\n\n## Atributos\n**PATI**: Presunção de legitimidade, Autoexecutoriedade, Tipicidade e Imperatividade.\n\n## Extinção\n- **Anulação**: ato **ilegal**; efeitos **ex tunc** (retroativos); feita pela Administração ou pelo Judiciário.\n- **Revogação**: ato **válido**, por conveniência e oportunidade; efeitos **ex nunc**; só pela Administração.\n- **Cassação**: o beneficiário descumpre as condições.\n\n## Prazo\nA Administração tem **5 anos** para anular atos de que decorram efeitos favoráveis ao destinatário, salvo má-fé (Lei 9.784/1999, art. 54).",
+      "mapa": "Atos administrativos\n  Elementos\n    Competência\n    Finalidade\n    Forma\n    Motivo\n    Objeto\n  Atributos (PATI)\n    Presunção\n    Autoexecutoriedade\n    Tipicidade\n    Imperatividade\n  Extinção\n    Anulação: ilegal, ex tunc\n    Revogação: mérito, ex nunc\n    Cassação",
+      "id": "administrativo-essencial/a2",
+      "video": ""
+     }
+    ],
+    "id": "administrativo-essencial/m1"
+   },
+   {
+    "titulo": "Atuação",
+    "aulas": [
+     {
+      "titulo": "Poderes administrativos",
+      "assunto": "Poderes administrativos",
+      "disciplina": "direito-administrativo",
+      "min": 18,
+      "apostila": "## Os poderes\n- **Hierárquico**: organizar, ordenar, rever e delegar dentro da estrutura.\n- **Disciplinar**: punir quem tem **vínculo especial** com a Administração (servidores, contratados).\n- **Regulamentar**: editar decretos para fiel execução da lei.\n- **De polícia**: limitar liberdade e propriedade em favor do interesse público, alcançando **particulares em geral**.\n\n## Poder de polícia\nAtributos: **discricionariedade, autoexecutoriedade e coercibilidade**. Ciclo: ordem, consentimento, fiscalização e sanção.\n\n## Abuso de poder\n- **Excesso de poder**: o agente vai além da competência.\n- **Desvio de finalidade**: age com fim diverso do interesse público.",
+      "mapa": "Poderes\n  Hierárquico\n  Disciplinar\n    Vínculo especial\n  Regulamentar\n    Decretos\n  De polícia\n    Particulares em geral\n    Discricionariedade\n    Autoexecutoriedade\n    Coercibilidade\n  Abuso\n    Excesso\n    Desvio de finalidade",
+      "id": "administrativo-essencial/a3",
+      "video": ""
+     },
+     {
+      "titulo": "Licitações — Lei 14.133/2021",
+      "assunto": "Licitações (Lei 14.133/2021)",
+      "disciplina": "direito-administrativo",
+      "min": 24,
+      "apostila": "## Modalidades\n- **Pregão**: bens e serviços **comuns**; critério menor preço ou maior desconto.\n- **Concorrência**: bens e serviços especiais, obras e serviços de engenharia.\n- **Concurso**: trabalho técnico, científico ou artístico, com prêmio.\n- **Leilão**: alienação de imóveis e de móveis inservíveis ou apreendidos — **maior lance**.\n- **Diálogo competitivo**: contratações inovadoras, com diálogo com licitantes pré-selecionados.\n\n## Extintas\n**Tomada de preços** e **convite** não existem na nova lei.\n\n## Fases\nPreparatória, divulgação do edital, apresentação de propostas, julgamento, habilitação, recursal e homologação. Em regra, o **julgamento vem antes da habilitação**.",
+      "mapa": "Lei 14.133/2021\n  Modalidades\n    Pregão: comuns\n    Concorrência\n    Concurso: prêmio\n    Leilão: maior lance\n    Diálogo competitivo\n  Extintas\n    Tomada de preços\n    Convite\n  Fases\n    Julgamento antes da habilitação",
+      "id": "administrativo-essencial/a4",
+      "video": ""
+     }
+    ],
+    "id": "administrativo-essencial/m2"
+   }
+  ]
+ },
+ {
+  "slug": "raciocinio-logico-essencial",
+  "titulo": "Raciocínio Lógico Essencial",
+  "descricao": "Lógica proposicional e matemática básica para quem tem medo de exatas.",
+  "area": "tribunais",
+  "horas": 8,
+  "modulos": [
+   {
+    "titulo": "Lógica",
+    "aulas": [
+     {
+      "titulo": "Proposições e conectivos",
+      "assunto": "Proposições e conectivos",
+      "disciplina": "raciocinio-logico",
+      "min": 18,
+      "apostila": "## Proposição\nSentença **declarativa** que pode ser julgada como verdadeira (V) ou falsa (F). Perguntas, ordens e exclamações **não** são proposições.\n\n## Conectivos\n- **Conjunção** (p ∧ q): só é V se as duas forem V.\n- **Disjunção** (p ∨ q): só é F se as duas forem F.\n- **Condicional** (p → q): só é F quando p é V e q é F (**Vera Fischer**: V → F = F).\n- **Bicondicional** (p ↔ q): V quando as duas têm o **mesmo** valor.\n\n## Negação\nTroca o valor lógico: se p é V, ¬p é F.",
+      "mapa": "Lógica proposicional\n  Proposição\n    Declarativa\n    V ou F\n  Conectivos\n    E: só V se ambas V\n    OU: só F se ambas F\n    Se...então: F só em V→F\n    Se e somente se: valores iguais\n  Negação",
+      "id": "raciocinio-logico-essencial/a1",
+      "video": ""
+     },
+     {
+      "titulo": "Equivalências e negações",
+      "assunto": "Equivalências lógicas",
+      "disciplina": "raciocinio-logico",
+      "min": 20,
+      "apostila": "## Equivalências do condicional\n- **Contrapositiva**: p → q ≡ ¬q → ¬p.\n- **Transformar em OU**: p → q ≡ ¬p ∨ q (**NEYMAR**: nega o primeiro, mantém o segundo, troca por OU).\n\n## Negações (De Morgan)\n- ¬(p ∧ q) ≡ ¬p ∨ ¬q\n- ¬(p ∨ q) ≡ ¬p ∧ ¬q\n- ¬(p → q) ≡ p ∧ ¬q (**MANÉ**: mantém o primeiro E nega o segundo)\n\n## Cuidado\nA **recíproca** (q → p) e a **inversa** (¬p → ¬q) **não** são equivalentes ao condicional original.",
+      "mapa": "Equivalências\n  Condicional\n    Contrapositiva: ~q → ~p\n    NEYMAR: ~p ou q\n  Negações\n    ~(p e q) = ~p ou ~q\n    ~(p ou q) = ~p e ~q\n    ~(p → q) = p e ~q\n  Não equivalem\n    Recíproca\n    Inversa",
+      "id": "raciocinio-logico-essencial/a2",
+      "video": ""
+     }
+    ],
+    "id": "raciocinio-logico-essencial/m1"
+   },
+   {
+    "titulo": "Matemática",
+    "aulas": [
+     {
+      "titulo": "Porcentagem",
+      "assunto": "Porcentagem",
+      "disciplina": "raciocinio-logico",
+      "min": 16,
+      "apostila": "## Ideia central\nPorcentagem é uma razão de denominador 100: 20% = 20/100 = 0,20.\n\n## Fator multiplicativo\n- Aumento de x%: multiplique por **(1 + x/100)**. Aumento de 20% → × 1,20.\n- Desconto de x%: multiplique por **(1 − x/100)**. Desconto de 20% → × 0,80.\n\n## Aumentos sucessivos\nMultiplique os fatores — **não some** as porcentagens. Aumento de 20% e desconto de 20%: 1,20 × 0,80 = 0,96 → **queda de 4%**.\n\n## Percentual de acerto\nAcertos ÷ total × 100. 36 de 50 → 0,72 → 72%.",
+      "mapa": "Porcentagem\n  x% = x/100\n  Fatores\n    Aumento: 1 + x\n    Desconto: 1 − x\n  Sucessivos\n    Multiplica\n    Não soma\n  Acerto\n    Acertos / total",
+      "id": "raciocinio-logico-essencial/a3",
+      "video": ""
+     },
+     {
+      "titulo": "Contagem e probabilidade",
+      "assunto": "Probabilidade",
+      "disciplina": "raciocinio-logico",
+      "min": 22,
+      "apostila": "## Princípio fundamental da contagem\nSe uma escolha tem m opções e outra tem n, as duas juntas têm **m × n** possibilidades.\n\n## Permutação\nOrganizar n elementos distintos: **n!**. Anagramas de PROVA = 5! = 120.\n\n## Arranjo x combinação\n- **Arranjo**: a ordem importa (pódio, senha).\n- **Combinação**: a ordem não importa (comissão, escolha de disciplinas). C(5,2) = 10.\n\n## Probabilidade\nP = casos favoráveis ÷ casos possíveis. \"Pelo menos um\": calcule **1 − P(nenhum)**. Duas moedas, ao menos uma cara: 1 − 1/4 = 3/4.",
+      "mapa": "Contagem e probabilidade\n  Princípio multiplicativo\n  Permutação: n!\n  Arranjo: ordem importa\n  Combinação: ordem não importa\n  Probabilidade\n    Favoráveis / possíveis\n    Pelo menos um: 1 − nenhum",
+      "id": "raciocinio-logico-essencial/a4",
+      "video": ""
+     }
+    ],
+    "id": "raciocinio-logico-essencial/m2"
+   }
+  ]
+ },
+ {
+  "slug": "informatica-concursos",
+  "titulo": "Informática para Concursos",
+  "descricao": "Segurança, redes, nuvem e sistemas operacionais sem decoreba.",
+  "area": "policial",
+  "horas": 6,
+  "modulos": [
+   {
+    "titulo": "Essencial",
+    "aulas": [
+     {
+      "titulo": "Segurança da informação",
+      "assunto": "Segurança da informação",
+      "disciplina": "informatica",
+      "min": 20,
+      "apostila": "## Pilares (CID)\n- **Confidencialidade**: só quem tem autorização acessa.\n- **Integridade**: a informação não é alterada indevidamente.\n- **Disponibilidade**: está acessível quando necessário.\n\nAlgumas bancas acrescentam **autenticidade** e **não repúdio**.\n\n## Ameaças que mais caem\n- **Vírus**: precisa de um hospedeiro e da execução do arquivo.\n- **Worm**: se propaga **sozinho** pela rede.\n- **Trojan (cavalo de Troia)**: parece legítimo, mas executa ações ocultas.\n- **Ransomware**: sequestra dados (criptografa) e exige resgate.\n- **Phishing**: engenharia social para roubar dados, em geral por e-mail ou site falso.\n\n## Defesas\n**Backup** (regra 3-2-1), antivírus atualizado, **firewall**, autenticação em dois fatores e atualização do sistema.",
+      "mapa": "Segurança da informação\n  Pilares\n    Confidencialidade\n    Integridade\n    Disponibilidade\n  Malwares\n    Vírus: hospedeiro\n    Worm: sozinho\n    Trojan: disfarce\n    Ransomware: resgate\n  Golpes\n    Phishing\n  Defesas\n    Backup 3-2-1\n    Firewall\n    2 fatores",
+      "id": "informatica-concursos/a1",
+      "video": ""
+     },
+     {
+      "titulo": "Redes, internet e nuvem",
+      "assunto": "Redes e internet",
+      "disciplina": "informatica",
+      "min": 18,
+      "apostila": "## Protocolos\n- **HTTP/HTTPS**: navegação (HTTPS cifrado com TLS, porta 443).\n- **SMTP**: **envio** de e-mail. **POP3/IMAP**: recebimento (IMAP mantém no servidor).\n- **DNS**: traduz nomes em endereços IP.\n- **FTP**: transferência de arquivos.\n\n## Intranet x internet\nIntranet usa as **mesmas tecnologias** da internet, mas é de acesso restrito à organização.\n\n## Computação em nuvem\n- **IaaS**: infraestrutura (máquinas virtuais).\n- **PaaS**: plataforma para desenvolver e publicar.\n- **SaaS**: software pronto pelo navegador (e-mail web, editores online).\n\nModelos de implantação: pública, privada, híbrida e comunitária.",
+      "mapa": "Redes e nuvem\n  Protocolos\n    HTTPS: 443\n    SMTP: envio\n    POP3/IMAP: recebimento\n    DNS: nome → IP\n  Intranet\n    Mesmas tecnologias\n    Acesso restrito\n  Nuvem\n    IaaS\n    PaaS\n    SaaS",
+      "id": "informatica-concursos/a2",
+      "video": ""
+     }
+    ],
+    "id": "informatica-concursos/m1"
+   }
+  ]
+ },
+ {
+  "slug": "penal-essencial",
+  "titulo": "Direito Penal Essencial",
+  "descricao": "Aplicação da lei penal, crime e excludentes para carreiras policiais.",
+  "area": "policial",
+  "horas": 6,
+  "modulos": [
+   {
+    "titulo": "Parte geral",
+    "aulas": [
+     {
+      "titulo": "Aplicação da lei penal",
+      "assunto": "Aplicação da lei penal",
+      "disciplina": "direito-penal",
+      "min": 18,
+      "apostila": "## Legalidade (art. 1º do CP)\nNão há crime sem **lei anterior** que o defina, nem pena sem prévia cominação legal.\n\n## Lei penal no tempo\n- A lei **mais benéfica retroage** (*novatio legis in mellius*).\n- **Abolitio criminis**: a lei deixa de considerar o fato crime — cessam a execução e os efeitos **penais** da condenação (os civis permanecem).\n- A lei mais grave **não retroage**.\n\n## Tempo do crime (art. 4º)\nTeoria da **atividade**: considera-se praticado o crime no momento da **ação ou omissão**, ainda que outro seja o resultado.\n\n## Lugar do crime (art. 6º)\nTeoria da **ubiquidade**: lugar da ação **ou** do resultado.\n\n> Mnemônico: **LUTA** — Lugar = Ubiquidade; Tempo = Atividade.",
+      "mapa": "Aplicação da lei penal\n  Legalidade\n    Lei anterior\n  No tempo\n    Benéfica retroage\n    Abolitio criminis\n    Grave não retroage\n  Tempo do crime\n    Atividade\n  Lugar do crime\n    Ubiquidade\n  LUTA",
+      "id": "penal-essencial/a1",
+      "video": ""
+     },
+     {
+      "titulo": "Teoria do crime e excludentes",
+      "assunto": "Excludentes de ilicitude",
+      "disciplina": "direito-penal",
+      "min": 22,
+      "apostila": "## Conceito analítico\nCrime é fato **típico**, **ilícito** (antijurídico) e **culpável**.\n\n## Excludentes de ilicitude (art. 23)\n- **Estado de necessidade**: salvar de perigo atual, que não provocou por sua vontade, direito próprio ou alheio.\n- **Legítima defesa**: repelir **injusta agressão**, atual ou iminente, usando moderadamente os meios necessários.\n- **Estrito cumprimento do dever legal**.\n- **Exercício regular de direito**.\n\n## Diferença-chave\nNo estado de necessidade há **perigo**; na legítima defesa há **agressão humana injusta**.\n\n## Excesso\nEm qualquer excludente, o agente responde pelo **excesso doloso ou culposo**.",
+      "mapa": "Teoria do crime\n  Fato típico\n  Ilicitude\n    Estado de necessidade: perigo\n    Legítima defesa: agressão injusta\n    Estrito cumprimento do dever\n    Exercício regular de direito\n  Culpabilidade\n  Excesso punível",
+      "id": "penal-essencial/a2",
+      "video": ""
+     }
+    ],
+    "id": "penal-essencial/m1"
+   }
+  ]
+ }
+]

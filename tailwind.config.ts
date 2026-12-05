@@ -92,6 +92,7 @@ const config: Config = {
         "estrela-sobe": "estrela-sobe 1.6s ease-out forwards",
         "check-pop": "check-pop .45s cubic-bezier(.2,.7,.2,1) both",
         cresce: "cresce .9s cubic-bezier(.2,.7,.2,1) both",
+        "cresce-x": "cresce-x .9s cubic-bezier(.2,.7,.2,1) both",
         aparece: "aparece .45s cubic-bezier(.2,.7,.2,1) both",
       },
       transitionTimingFunction: { premium: "cubic-bezier(.2,.7,.2,1)" },

@@ -1,13 +1,14 @@
 "use client";
 import { useMemo, useRef, useLayoutEffect, useState } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Briefcase, ChevronDown, Plus, Search } from "lucide-react";
-import { ABAS, CARREIRAS, COR_CARREIRA, PREPARATORIOS, type Aba, type Carreira } from "@/lib/data/catalogo";
+import { ABAS, CARREIRAS, COR_CARREIRA, DISCIPLINAS_CARREIRA, PREPARATORIOS, type Aba, type Carreira } from "@/lib/data/catalogo";
 import { cn } from "@/lib/utils";
 import { BrasaoOrgao } from "./brasao";
 
 /** Catálogo de preparatórios: busca, carreira, abas com marcador deslizante e grade de órgãos. */
-export function Catalogo() {
+export function Catalogo({ cursosPorDisciplina = {} }: { cursosPorDisciplina?: Record<string, number> }) {
   const params = useSearchParams();
   const [busca, setBusca] = useState(params.get("busca") ?? "");
   const [carreira, setCarreira] = useState<Carreira | "todas">("todas");
@@ -60,14 +61,14 @@ export function Catalogo() {
 
       <div key={`${aba}-${carreira}-${busca}`} className="escalonado grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 2xl:grid-cols-5">
         {lista.map((p) => (
-          <article key={p.id} className="cartao-premium group flex flex-col items-center rounded-2xl border border-borda p-5 text-center">
+          <Link key={p.id} href={`/cursos/concurso/${p.id}`} className="cartao-premium group flex flex-col items-center rounded-2xl border border-borda p-5 text-center">
             <BrasaoOrgao sigla={p.sigla} cor={COR_CARREIRA[p.carreira]} className="h-20 w-auto transition-transform duration-500 ease-premium group-hover:-translate-y-1 group-hover:scale-105" />
             <h3 className="mt-4 line-clamp-2 min-h-[2.5rem] text-[0.8125rem] font-semibold leading-snug">{p.nome}</h3>
-            <p className="mt-1 text-xs text-texto-suave">{p.cursos} cursos{p.banca ? ` · ${p.banca}` : ""}{p.vagas ? ` · ${p.vagas.toLocaleString("pt-BR")} vagas` : ""}</p>
-            <button className="mt-4 inline-flex h-9 w-full items-center justify-center gap-1.5 rounded-lg border border-borda text-[0.8125rem] font-semibold transition-colors duration-300 group-hover:border-veritas-tinta group-hover:bg-veritas-tinta group-hover:text-white dark:group-hover:bg-veritas-ouro dark:group-hover:text-veritas-tinta">
+            <p className="mt-1 text-xs text-texto-suave">{DISCIPLINAS_CARREIRA[p.carreira].reduce((n, d) => n + (cursosPorDisciplina[d] ?? 0), 0)} cursos{p.banca ? ` · ${p.banca}` : ""}{p.vagas ? ` · ${p.vagas.toLocaleString("pt-BR")} vagas` : ""}</p>
+            <span className="mt-4 inline-flex h-9 w-full items-center justify-center gap-1.5 rounded-lg border border-borda text-[0.8125rem] font-semibold transition-colors duration-300 group-hover:border-veritas-tinta group-hover:bg-veritas-tinta group-hover:text-white dark:group-hover:bg-veritas-ouro dark:group-hover:text-veritas-tinta">
               Acessar cursos <Plus className="h-3.5 w-3.5 transition-transform duration-300 group-hover:rotate-90" />
-            </button>
-          </article>
+            </span>
+          </Link>
         ))}
         {lista.length === 0 && <p className="col-span-full rounded-xl border border-dashed border-borda-forte py-12 text-center text-sm text-texto-suave">Nenhum preparatório encontrado. Tente outra busca ou carreira.</p>}
       </div>

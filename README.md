@@ -56,3 +56,10 @@ npm run verify   # lint + typecheck + testes + build
 | `supabase/migrations` | Schema completo (seção 9), RLS, triggers e RPCs |
 
 Detalhes de design: [`docs/design-system.md`](docs/design-system.md). Decisões e pendências: [`docs/fase-1.md`](docs/fase-1.md).
+
+## Fase 2 — plataforma de estudos
+
+Acervo em `src/conteudo/dados/` (questões comentadas, cursos, aulas com apostila e mapa mental).
+Para gravar o progresso dos alunos no banco, rode `supabase/fase-2.sql` no SQL Editor do Supabase
+(gerado por `node scripts/gerar-sql-conteudo.mjs`; pode ser executado mais de uma vez).
+Sem esse passo a plataforma funciona do mesmo jeito, guardando o progresso num cookie do navegador.

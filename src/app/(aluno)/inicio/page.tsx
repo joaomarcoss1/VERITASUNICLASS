@@ -21,6 +21,8 @@ import { MetasSemana } from "@/components/painel/caderno/metas-semana";
 import { EstudoSemanal } from "@/components/painel/caderno/estudo-semanal";
 import { EstudosDoDia } from "@/components/painel/caderno/estudos-do-dia";
 import { formatDuracao } from "@/lib/utils";
+import { CURSOS, aulasDoCurso } from "@/conteudo";
+import { getProgresso } from "@/lib/progresso";
 
 export const metadata: Metadata = { title: "Início" };
 export const dynamic = "force-dynamic";
@@ -34,6 +36,18 @@ export default async function InicioPage() {
   const painel = await getPainel();
   if ("precisaOnboarding" in painel) redirect("/onboarding");
   const nivel = nivelPorXp(painel.aluno.xpTotal);
+  // "Continuar de onde parou": próxima aula real do curso em andamento
+  const prog = await getProgresso();
+  for (const c of CURSOS) {
+    const aulas = aulasDoCurso(c);
+    const feitas = aulas.filter((a) => prog.aulas.includes(a.id)).length;
+    const i = aulas.findIndex((a) => !prog.aulas.includes(a.id));
+    if (feitas > 0 && i >= 0) {
+      painel.continuar = { tipo: "aula", titulo: `Aula ${i + 1} · ${aulas[i].titulo}`, subtitulo: c.titulo, progresso: feitas / aulas.length, href: `/cursos/${c.slug}/aula/${i + 1}` };
+      break;
+    }
+  }
+  if (painel.continuar?.href === "/cursos") painel.continuar = { ...painel.continuar, href: "/cursos/constitucional-tribunais" };
   const data = new Intl.DateTimeFormat("pt-BR", { weekday: "long", day: "numeric", month: "long", timeZone: "America/Sao_Paulo" }).format(new Date());
   const hoje = painel.estudo[painel.estudo.length - 1];
   const semana = painel.estudo.slice(-7);

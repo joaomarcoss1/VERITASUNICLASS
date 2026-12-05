@@ -1,0 +1,101 @@
+/**
+ * Acervo Veritas — fonte única do conteúdo didático (questões, cursos,
+ * aulas, apostilas e mapas mentais). O mesmo JSON alimenta o app e a carga
+ * do banco (scripts/gerar-sql-conteudo.mjs → supabase/fase-2.sql).
+ *
+ * O gabarito e o comentário só saem do servidor depois que o aluno responde:
+ * componentes de cliente recebem `QuestaoPublica`.
+ */
+import questoesJson from "./dados/questoes.json";
+import cursosJson from "./dados/cursos.json";
+
+export type Letra = string;
+export type Questao = {
+  id: string;
+  disciplina: string;
+  assunto: string;
+  tipo: "multipla_escolha" | "certo_errado";
+  banca: string;
+  ano: number;
+  dificuldade: number;
+  enunciado: string;
+  alternativas: string[];
+  correta: Letra;
+  comentario: string;
+};
+export type QuestaoPublica = Omit<Questao, "correta" | "comentario">;
+
+export type Aula = { id: string; titulo: string; assunto: string; disciplina: string; min: number; apostila: string; mapa: string; video: string };
+export type Modulo = { id: string; titulo: string; aulas: Aula[] };
+export type Curso = { slug: string; titulo: string; descricao: string; area: string; horas: number; modulos: Modulo[] };
+
+export const QUESTOES = questoesJson as Questao[];
+export const CURSOS = cursosJson as Curso[];
+
+export function letras(q: Pick<Questao, "tipo" | "alternativas">): string[] {
+  return q.tipo === "certo_errado" ? ["C", "E"] : q.alternativas.map((_, i) => String.fromCharCode(65 + i));
+}
+
+export function publica(q: Questao): QuestaoPublica {
+  // eslint-disable-next-line @typescript-eslint/no-unused-vars
+  const { correta, comentario, ...resto } = q;
+  return resto;
+}
+
+export const questaoPorId = (id: string) => QUESTOES.find((q) => q.id === id);
+export const cursoPorSlug = (slug: string) => CURSOS.find((c) => c.slug === slug);
+export const aulasDoCurso = (c: Curso) => c.modulos.flatMap((m) => m.aulas);
+
+export function localizarAula(id: string) {
+  for (const c of CURSOS) {
+    const aulas = aulasDoCurso(c);
+    const i = aulas.findIndex((a) => a.id === id);
+    if (i >= 0) return { curso: c, aula: aulas[i], indice: i, anterior: aulas[i - 1], proxima: aulas[i + 1], total: aulas.length };
+  }
+  return null;
+}
+
+export function questoesDoAssunto(disciplina: string, assunto: string) {
+  return QUESTOES.filter((q) => q.disciplina === disciplina && q.assunto === assunto);
+}
+
+export function questoesDoCurso(c: Curso) {
+  const chaves = new Set(aulasDoCurso(c).map((a) => `${a.disciplina}|${a.assunto}`));
+  return QUESTOES.filter((q) => chaves.has(`${q.disciplina}|${q.assunto}`));
+}
+
+/** Embaralhamento determinístico (mulberry32) — o mesmo simulado para a mesma semente. */
+export function embaralhar<T>(lista: T[], semente: number): T[] {
+  let s = semente >>> 0;
+  const rnd = () => {
+    s = (s + 0x6d2b79f5) >>> 0;
+    let t = s;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+  const a = [...lista];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rnd() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/** Mapa mental: texto indentado (2 espaços por nível) → árvore. */
+export type NoMapa = { t: string; f: NoMapa[] };
+export function parseMapa(txt: string): NoMapa {
+  const raiz: NoMapa = { t: "", f: [] };
+  const pilha: { n: NoMapa; nivel: number }[] = [{ n: raiz, nivel: -1 }];
+  for (const linha of txt.split("\n")) {
+    if (!linha.trim()) continue;
+    const nivel = (linha.length - linha.trimStart().length) / 2;
+    const no: NoMapa = { t: linha.trim(), f: [] };
+    while (pilha.length > 1 && pilha[pilha.length - 1].nivel >= nivel) pilha.pop();
+    pilha[pilha.length - 1].n.f.push(no);
+    pilha.push({ n: no, nivel });
+  }
+  return raiz.f[0] ?? { t: "", f: [] };
+}
+
+export { ROTULO_TIPO, ROTULO_DIFICULDADE } from "./rotulos";

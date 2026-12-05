@@ -1,0 +1,826 @@
+[
+ {
+  "id": "q-001",
+  "disciplina": "portugues",
+  "assunto": "Coesão e coerência",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "Em \"O candidato estudou muito; contudo, não foi aprovado\", o conectivo \"contudo\" estabelece relação de:",
+  "alternativas": [
+   "conclusão",
+   "adversidade",
+   "causa",
+   "explicação"
+  ],
+  "correta": "B",
+  "comentario": "\"Contudo\" é conjunção adversativa (como mas, porém, todavia, entretanto): introduz ideia que contraria a expectativa criada pela oração anterior."
+ },
+ {
+  "id": "q-002",
+  "disciplina": "portugues",
+  "assunto": "Concordância verbal e nominal",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Assinale a frase em que a concordância verbal está de acordo com a norma-padrão.",
+  "alternativas": [
+   "Fazem dois anos que o edital foi publicado.",
+   "Houveram muitas inscrições no último dia.",
+   "Faz dois anos que o edital foi publicado.",
+   "Existe, na fila, muitos candidatos."
+  ],
+  "correta": "C",
+  "comentario": "O verbo \"fazer\" indicando tempo decorrido é impessoal e fica no singular: \"Faz dois anos\". \"Haver\" no sentido de existir também é impessoal (\"Houve muitas inscrições\"), e \"existir\" concorda com o sujeito: \"Existem muitos candidatos\"."
+ },
+ {
+  "id": "q-003",
+  "disciplina": "portugues",
+  "assunto": "Concordância verbal e nominal",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Assinale a alternativa em que a concordância nominal está correta.",
+  "alternativas": [
+   "É proibido a entrada de pessoas estranhas.",
+   "É proibida entrada de pessoas estranhas.",
+   "É proibida a entrada de pessoas estranhas.",
+   "São proibido a entrada de pessoas estranhas."
+  ],
+  "correta": "C",
+  "comentario": "Expressões como \"é proibido\", \"é necessário\" e \"é bom\" ficam invariáveis quando o substantivo vem sem determinante (\"É proibido entrada\"). Havendo artigo, o adjetivo concorda com o substantivo: \"É proibida a entrada\"."
+ },
+ {
+  "id": "q-004",
+  "disciplina": "portugues",
+  "assunto": "Interpretação de texto",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "Em \"Nem todo candidato que estuda muito é aprovado\", infere-se que estudar muito é condição suficiente para a aprovação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "E",
+  "comentario": "\"Nem todo\" nega a universalidade: existe ao menos um candidato que estuda muito e não é aprovado. Logo, estudar muito não é condição suficiente."
+ },
+ {
+  "id": "q-005",
+  "disciplina": "portugues",
+  "assunto": "Pontuação",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Em \"Os candidatos, que estudaram com constância, foram aprovados\", as vírgulas indicam que todos os candidatos estudaram com constância.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "A oração adjetiva entre vírgulas é explicativa: atribui a característica a todo o conjunto. Sem as vírgulas, seria restritiva — só os que estudaram com constância teriam sido aprovados."
+ },
+ {
+  "id": "q-006",
+  "disciplina": "portugues",
+  "assunto": "Pontuação",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "Em \"Os aprovados no concurso, tomarão posse em março\", o emprego da vírgula está correto.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "E",
+  "comentario": "Não se separa o sujeito (\"Os aprovados no concurso\") do verbo (\"tomarão\") por vírgula, ainda que o sujeito seja longo. A vírgula é incorreta."
+ },
+ {
+  "id": "q-007",
+  "disciplina": "portugues",
+  "assunto": "Regência e crase",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "O acento grave está empregado corretamente em:",
+  "alternativas": [
+   "Ele começou à estudar cedo.",
+   "Entreguei o recurso à banca examinadora.",
+   "Fiquei frente à frente com o examinador.",
+   "Refiro-me à esta questão."
+  ],
+  "correta": "B",
+  "comentario": "Há crase quando a preposição \"a\" (exigida por \"entregar algo a alguém\") encontra o artigo \"a\" de \"a banca\". Não há crase antes de verbo (à estudar), em expressões com palavras repetidas (frente a frente) nem antes de pronome demonstrativo \"esta\"."
+ },
+ {
+  "id": "q-008",
+  "disciplina": "portugues",
+  "assunto": "Regência e crase",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "A frase \"Prefiro estudar do que dormir\" está de acordo com a norma-padrão quanto à regência verbal.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "E",
+  "comentario": "O verbo \"preferir\" rege a preposição \"a\": prefere-se uma coisa A outra. Forma correta: \"Prefiro estudar a dormir\". Também não se usa \"mais\" nem \"do que\" com esse verbo."
+ },
+ {
+  "id": "q-009",
+  "disciplina": "direito-constitucional",
+  "assunto": "Administração Pública na CF",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "É vedada a acumulação remunerada de cargos públicos, salvo, havendo compatibilidade de horários, a de dois cargos de professor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Art. 37, XVI: a regra é a vedação, com exceções para dois cargos de professor; um de professor com outro técnico ou científico; e dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas — sempre com compatibilidade de horários."
+ },
+ {
+  "id": "q-010",
+  "disciplina": "direito-constitucional",
+  "assunto": "Direitos e garantias fundamentais",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "A casa é asilo inviolável do indivíduo, mas nela se pode penetrar, durante a noite, por determinação judicial.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "E",
+  "comentario": "Pelo art. 5º, XI, sem consentimento do morador só se entra em caso de flagrante delito, desastre ou para prestar socorro (a qualquer hora) ou, durante o DIA, por determinação judicial. À noite, ordem judicial não autoriza a entrada."
+ },
+ {
+  "id": "q-011",
+  "disciplina": "direito-constitucional",
+  "assunto": "Direitos e garantias fundamentais",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "Segundo a Constituição Federal, o mandado de segurança coletivo pode ser impetrado por:",
+  "alternativas": [
+   "qualquer cidadão",
+   "partido político com representação no Congresso Nacional",
+   "Ministério Público, exclusivamente",
+   "qualquer pessoa jurídica de direito privado"
+  ],
+  "correta": "B",
+  "comentario": "Art. 5º, LXX: podem impetrar o MS coletivo (a) partido político com representação no Congresso Nacional e (b) organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, em defesa dos interesses de seus membros ou associados."
+ },
+ {
+  "id": "q-012",
+  "disciplina": "direito-constitucional",
+  "assunto": "Organização do Estado",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "De acordo com o art. 18 da Constituição Federal, compreendem a organização político-administrativa da República Federativa do Brasil, todos autônomos:",
+  "alternativas": [
+   "a União, os Estados, o Distrito Federal e os Municípios",
+   "a União, os Estados e os Territórios",
+   "a União, os Estados, o Distrito Federal, os Municípios e os Territórios",
+   "apenas a União e os Estados"
+  ],
+  "correta": "A",
+  "comentario": "São entes federativos autônomos a União, os Estados, o DF e os Municípios (art. 18, caput). Os Territórios Federais integram a União e não são entes federativos (art. 18, § 2º)."
+ },
+ {
+  "id": "q-013",
+  "disciplina": "direito-constitucional",
+  "assunto": "Poder Judiciário",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "O Supremo Tribunal Federal compõe-se de onze Ministros, escolhidos dentre cidadãos com mais de trinta e cinco e menos de setenta anos de idade, de notável saber jurídico e reputação ilibada.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Literalidade do art. 101 da CF (redação da EC 122/2022, que elevou o limite para menos de 70 anos). Os Ministros são nomeados pelo Presidente da República após aprovação da escolha pela maioria absoluta do Senado."
+ },
+ {
+  "id": "q-014",
+  "disciplina": "direito-constitucional",
+  "assunto": "Princípios fundamentais",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "Segundo o art. 1º da Constituição Federal, NÃO é fundamento da República Federativa do Brasil:",
+  "alternativas": [
+   "a soberania",
+   "a cidadania",
+   "a dignidade da pessoa humana",
+   "a erradicação da pobreza",
+   "o pluralismo político"
+  ],
+  "correta": "D",
+  "comentario": "Erradicar a pobreza e a marginalização é OBJETIVO fundamental (art. 3º, III). Os fundamentos (art. 1º) são: soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa e pluralismo político (mnemônico SO-CI-DI-VA-PLU)."
+ },
+ {
+  "id": "q-015",
+  "disciplina": "direito-constitucional",
+  "assunto": "Remédios constitucionais",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "O remédio constitucional adequado para assegurar o conhecimento de informações relativas à pessoa do impetrante, constantes de registros de entidades governamentais, é o:",
+  "alternativas": [
+   "mandado de segurança",
+   "habeas data",
+   "mandado de injunção",
+   "habeas corpus",
+   "ação popular"
+  ],
+  "correta": "B",
+  "comentario": "O habeas data (art. 5º, LXXII) garante acesso e retificação de dados da própria pessoa em registros de entidades governamentais ou de caráter público."
+ },
+ {
+  "id": "q-016",
+  "disciplina": "direito-constitucional",
+  "assunto": "Remédios constitucionais",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "São gratuitas as ações de habeas corpus e habeas data e, na forma da lei, os atos necessários ao exercício da cidadania.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Literalidade do art. 5º, LXXVII, da CF. Atenção: a ação popular é isenta de custas e do ônus da sucumbência, salvo comprovada má-fé (art. 5º, LXXIII) — regra diferente."
+ },
+ {
+  "id": "q-017",
+  "disciplina": "direito-administrativo",
+  "assunto": "Agentes públicos",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "São estáveis após três anos de efetivo exercício os servidores nomeados para cargo de provimento efetivo em virtude de concurso público.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Art. 41 da CF, com redação da EC 19/1998. Como condição para a aquisição da estabilidade, é obrigatória a avaliação especial de desempenho por comissão instituída para essa finalidade (§ 4º)."
+ },
+ {
+  "id": "q-018",
+  "disciplina": "direito-administrativo",
+  "assunto": "Atos administrativos",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "A revogação de ato administrativo ocorre por razões de conveniência e oportunidade e produz efeitos retroativos (ex tunc).",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "E",
+  "comentario": "A revogação atinge ato válido por conveniência e oportunidade e produz efeitos prospectivos (ex nunc). Quem retroage é, em regra, a anulação de ato ilegal."
+ },
+ {
+  "id": "q-019",
+  "disciplina": "direito-administrativo",
+  "assunto": "Atos administrativos",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "NÃO é atributo do ato administrativo:",
+  "alternativas": [
+   "presunção de legitimidade",
+   "imperatividade",
+   "autoexecutoriedade",
+   "competência"
+  ],
+  "correta": "D",
+  "comentario": "Competência é ELEMENTO (requisito) do ato, ao lado de finalidade, forma, motivo e objeto. Atributos são características: presunção de legitimidade e veracidade, imperatividade, autoexecutoriedade e tipicidade."
+ },
+ {
+  "id": "q-020",
+  "disciplina": "direito-administrativo",
+  "assunto": "Improbidade administrativa",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "Após a Lei 14.230/2021, somente a conduta dolosa configura ato de improbidade administrativa.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "A Lei 14.230/2021 alterou a Lei 8.429/1992 e passou a exigir dolo para todas as modalidades de improbidade (art. 1º, §§ 1º a 3º). A modalidade culposa, antes prevista para dano ao erário, deixou de existir."
+ },
+ {
+  "id": "q-021",
+  "disciplina": "direito-administrativo",
+  "assunto": "Licitações (Lei 14.133/2021)",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 4,
+  "enunciado": "A Lei 14.133/2021 extinguiu as modalidades tomada de preços e convite e criou o diálogo competitivo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "As modalidades da Lei 14.133/2021 são pregão, concorrência, concurso, leilão e diálogo competitivo. Tomada de preços e convite deixaram de existir."
+ },
+ {
+  "id": "q-022",
+  "disciplina": "direito-administrativo",
+  "assunto": "Licitações (Lei 14.133/2021)",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Na Lei 14.133/2021, a modalidade de licitação para alienação de bens imóveis ou de bens móveis inservíveis ou legalmente apreendidos a quem oferecer o maior lance é o:",
+  "alternativas": [
+   "pregão",
+   "concurso",
+   "leilão",
+   "diálogo competitivo"
+  ],
+  "correta": "C",
+  "comentario": "Leilão (art. 6º, XL). Pregão é para bens e serviços comuns; concurso, para trabalho técnico, científico ou artístico; diálogo competitivo, para contratações inovadoras em que a Administração dialoga com licitantes previamente selecionados."
+ },
+ {
+  "id": "q-023",
+  "disciplina": "direito-administrativo",
+  "assunto": "Poderes administrativos",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "A aplicação de multa a estabelecimento comercial por descumprimento de normas sanitárias é manifestação do poder:",
+  "alternativas": [
+   "hierárquico",
+   "disciplinar",
+   "de polícia",
+   "regulamentar"
+  ],
+  "correta": "C",
+  "comentario": "O poder de polícia limita a liberdade e a propriedade em favor do interesse público e alcança particulares em geral. O poder disciplinar alcança quem tem vínculo especial com a Administração (servidores, contratados)."
+ },
+ {
+  "id": "q-024",
+  "disciplina": "direito-administrativo",
+  "assunto": "Princípios da Administração",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "São princípios expressos no caput do art. 37 da Constituição Federal:",
+  "alternativas": [
+   "legalidade, impessoalidade, moralidade, publicidade e eficiência",
+   "legalidade, razoabilidade, moralidade, publicidade e eficiência",
+   "supremacia do interesse público, legalidade e eficiência",
+   "legalidade, impessoalidade, motivação e publicidade"
+  ],
+  "correta": "A",
+  "comentario": "O caput do art. 37 traz o LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência (esta incluída pela EC 19/1998). Razoabilidade, motivação e supremacia do interesse público são princípios implícitos ou de outras leis."
+ },
+ {
+  "id": "q-025",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Análise combinatória",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "De quantas maneiras se pode escolher 2 disciplinas, sem importar a ordem, entre 5 disponíveis?",
+  "alternativas": [
+   "10",
+   "20",
+   "25",
+   "120"
+  ],
+  "correta": "A",
+  "comentario": "Combinação C(5,2) = 5!/(2!·3!) = 10. A ordem não importa, então não é arranjo (que daria 20)."
+ },
+ {
+  "id": "q-026",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Análise combinatória",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Quantos anagramas tem a palavra PROVA?",
+  "alternativas": [
+   "24",
+   "60",
+   "120",
+   "720"
+  ],
+  "correta": "C",
+  "comentario": "PROVA tem 5 letras distintas: permutação simples P5 = 5! = 5 × 4 × 3 × 2 × 1 = 120."
+ },
+ {
+  "id": "q-027",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Equivalências lógicas",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "A negação de \"Se estudo, então sou aprovado\" é:",
+  "alternativas": [
+   "Se não estudo, então não sou aprovado.",
+   "Estudo e não sou aprovado.",
+   "Não estudo ou sou aprovado.",
+   "Não estudo e não sou aprovado."
+  ],
+  "correta": "B",
+  "comentario": "A negação de \"p → q\" é \"p ∧ ¬q\": basta que o antecedente ocorra e o consequente não. Logo: \"Estudo e não sou aprovado\"."
+ },
+ {
+  "id": "q-028",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Equivalências lógicas",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "A proposição \"Se chove, então a rua fica molhada\" é logicamente equivalente a:",
+  "alternativas": [
+   "Se a rua fica molhada, então chove.",
+   "Se a rua não fica molhada, então não chove.",
+   "Chove e a rua não fica molhada.",
+   "Se não chove, então a rua não fica molhada."
+  ],
+  "correta": "B",
+  "comentario": "Contrapositiva: p → q equivale a ¬q → ¬p. As alternativas A e D são a recíproca e a inversa, que NÃO são equivalentes; C é a negação."
+ },
+ {
+  "id": "q-029",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Porcentagem",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Um candidato acertou 60% das 50 questões de um simulado. No seguinte, de mesmo tamanho, acertou 6 questões a mais. Seu percentual de acerto passou a ser:",
+  "alternativas": [
+   "66%",
+   "70%",
+   "72%",
+   "75%"
+  ],
+  "correta": "C",
+  "comentario": "60% de 50 = 30 acertos. Com 6 a mais: 36/50 = 0,72 = 72%."
+ },
+ {
+  "id": "q-030",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Porcentagem",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "O preço de um curso subiu 20% e, no mês seguinte, teve desconto de 20%. Em relação ao preço inicial, o preço final:",
+  "alternativas": [
+   "ficou igual",
+   "caiu 4%",
+   "subiu 4%",
+   "caiu 2%"
+  ],
+  "correta": "B",
+  "comentario": "Aumentos e descontos sucessivos se multiplicam: 1,20 × 0,80 = 0,96. O preço final é 96% do inicial, ou seja, caiu 4%."
+ },
+ {
+  "id": "q-031",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Probabilidade",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "Ao lançar duas moedas honestas, a probabilidade de obter ao menos uma cara é 3/4.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Espaço amostral: CC, CK, KC, KK. Só KK não tem cara: 1 − 1/4 = 3/4."
+ },
+ {
+  "id": "q-032",
+  "disciplina": "raciocinio-logico",
+  "assunto": "Proposições e conectivos",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "Qual das sentenças abaixo é uma proposição lógica?",
+  "alternativas": [
+   "Que dia lindo!",
+   "Estude todos os dias.",
+   "Brasília é a capital do Brasil.",
+   "Será que vai chover?"
+  ],
+  "correta": "C",
+  "comentario": "Proposição é sentença declarativa à qual se pode atribuir um valor lógico (V ou F). Exclamações, ordens e perguntas não são proposições."
+ },
+ {
+  "id": "q-033",
+  "disciplina": "informatica",
+  "assunto": "Computação em nuvem",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "No modelo SaaS, o cliente é responsável por gerenciar o sistema operacional dos servidores que executam a aplicação.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "E",
+  "comentario": "No SaaS o provedor gerencia toda a pilha; o cliente apenas usa o software. Gerenciar o SO é responsabilidade do cliente no IaaS."
+ },
+ {
+  "id": "q-034",
+  "disciplina": "informatica",
+  "assunto": "Planilhas eletrônicas",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "Em uma planilha, a fórmula =MÉDIA(A1:A4) com A1=2, A2=4, A3 vazia e A4=6 retorna:",
+  "alternativas": [
+   "3",
+   "4",
+   "6",
+   "12"
+  ],
+  "correta": "B",
+  "comentario": "MÉDIA ignora células vazias: (2+4+6)/3 = 4. Se A3 contivesse 0, o resultado seria 3."
+ },
+ {
+  "id": "q-035",
+  "disciplina": "informatica",
+  "assunto": "Planilhas eletrônicas",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Em uma planilha, a célula A1 contém 6,5. A fórmula =SE(A1>=7;\"Aprovado\";\"Reprovado\") retorna:",
+  "alternativas": [
+   "Aprovado",
+   "Reprovado",
+   "6,5",
+   "#VALOR!"
+  ],
+  "correta": "B",
+  "comentario": "A função SE testa a condição (A1>=7). Como 6,5 não é maior ou igual a 7, o teste é falso e a função retorna o terceiro argumento: \"Reprovado\"."
+ },
+ {
+  "id": "q-036",
+  "disciplina": "informatica",
+  "assunto": "Redes e internet",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "O protocolo HTTPS utiliza criptografia (TLS) para proteger os dados trafegados entre o navegador e o servidor.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "HTTPS é o HTTP sobre TLS: garante confidencialidade e integridade no transporte e autentica o servidor por certificado digital."
+ },
+ {
+  "id": "q-037",
+  "disciplina": "informatica",
+  "assunto": "Redes e internet",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "O protocolo utilizado para o ENVIO de mensagens de correio eletrônico é o:",
+  "alternativas": [
+   "POP3",
+   "IMAP",
+   "SMTP",
+   "FTP"
+  ],
+  "correta": "C",
+  "comentario": "SMTP envia mensagens. POP3 e IMAP são usados para RECEBER/acessar as mensagens (o IMAP mantém no servidor). FTP transfere arquivos."
+ },
+ {
+  "id": "q-038",
+  "disciplina": "informatica",
+  "assunto": "Segurança da informação",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "O tipo de malware que criptografa os arquivos da vítima e exige pagamento para liberá-los é o:",
+  "alternativas": [
+   "spyware",
+   "ransomware",
+   "worm",
+   "adware"
+  ],
+  "correta": "B",
+  "comentario": "Ransomware sequestra os dados (criptografia) e cobra resgate. Backups offline e atualizações são a principal defesa."
+ },
+ {
+  "id": "q-039",
+  "disciplina": "informatica",
+  "assunto": "Segurança da informação",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 1,
+  "enunciado": "Phishing é a técnica pela qual o golpista, por meio de mensagens e páginas falsas, induz o usuário a fornecer dados como senhas e números de cartão.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Phishing explora a engenharia social: o usuário acredita estar em um site ou falando com instituição legítima. Desconfie de links recebidos e confira o endereço antes de digitar dados."
+ },
+ {
+  "id": "q-040",
+  "disciplina": "informatica",
+  "assunto": "Sistemas operacionais",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "O backup incremental copia apenas os arquivos criados ou alterados desde o último backup, seja ele completo ou incremental.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Incremental: desde o último backup de qualquer tipo. Diferencial: tudo o que mudou desde o último backup COMPLETO. O incremental é mais rápido de fazer; o diferencial, mais rápido de restaurar."
+ },
+ {
+  "id": "q-041",
+  "disciplina": "direito-penal",
+  "assunto": "Aplicação da lei penal",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "A lei penal mais benéfica retroage para alcançar fatos anteriores, ainda que decididos por sentença transitada em julgado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Art. 5º, XL, da CF e art. 2º, parágrafo único, do CP: a lei posterior que favorece o agente aplica-se aos fatos anteriores, mesmo após o trânsito em julgado."
+ },
+ {
+  "id": "q-042",
+  "disciplina": "direito-penal",
+  "assunto": "Aplicação da lei penal",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Considera-se praticado o crime no momento da ação ou omissão, ainda que outro seja o momento do resultado.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Art. 4º do CP: teoria da atividade quanto ao TEMPO do crime. Quanto ao LUGAR, o CP adota a teoria da ubiquidade (art. 6º). Mnemônico: LUTA — Lugar: Ubiquidade; Tempo: Atividade."
+ },
+ {
+  "id": "q-043",
+  "disciplina": "direito-penal",
+  "assunto": "Crimes contra a Administração Pública",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "Comete peculato o funcionário público que se apropria de bem móvel de que tem a posse em razão do cargo.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "É o peculato-apropriação (art. 312, caput, do CP)."
+ },
+ {
+  "id": "q-044",
+  "disciplina": "direito-penal",
+  "assunto": "Crimes contra a Administração Pública",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Exigir, para si ou para outrem, direta ou indiretamente, vantagem indevida, em razão da função, caracteriza o crime de:",
+  "alternativas": [
+   "corrupção passiva",
+   "concussão",
+   "prevaricação",
+   "peculato"
+  ],
+  "correta": "B",
+  "comentario": "Concussão (art. 316): o verbo é EXIGIR. Na corrupção passiva (art. 317) o funcionário SOLICITA, RECEBE ou ACEITA promessa de vantagem. Prevaricação é retardar ou deixar de praticar ato para satisfazer interesse pessoal."
+ },
+ {
+  "id": "q-045",
+  "disciplina": "direito-penal",
+  "assunto": "Excludentes de ilicitude",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "NÃO é causa excludente de ilicitude prevista no art. 23 do Código Penal:",
+  "alternativas": [
+   "estado de necessidade",
+   "legítima defesa",
+   "estrito cumprimento de dever legal",
+   "coação moral irresistível"
+  ],
+  "correta": "D",
+  "comentario": "A coação moral irresistível exclui a CULPABILIDADE (inexigibilidade de conduta diversa, art. 22). As excludentes de ilicitude do art. 23 são estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito."
+ },
+ {
+  "id": "q-046",
+  "disciplina": "direito-penal",
+  "assunto": "Excludentes de ilicitude",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 3,
+  "enunciado": "NÃO é requisito da legítima defesa (art. 25 do CP):",
+  "alternativas": [
+   "agressão injusta",
+   "agressão atual ou iminente",
+   "uso moderado dos meios necessários",
+   "perigo atual que o agente não provocou por sua vontade"
+  ],
+  "correta": "D",
+  "comentario": "\"Perigo atual que não provocou por sua vontade\" é requisito do ESTADO DE NECESSIDADE (art. 24). A legítima defesa exige agressão injusta, atual ou iminente, a direito próprio ou alheio, repelida com uso moderado dos meios necessários."
+ },
+ {
+  "id": "q-047",
+  "disciplina": "direito-penal",
+  "assunto": "Teoria do crime",
+  "tipo": "multipla_escolha",
+  "banca": "FCC",
+  "ano": 2026,
+  "dificuldade": 4,
+  "enunciado": "Na teoria finalista adotada pelo Código Penal, dolo e culpa integram:",
+  "alternativas": [
+   "a culpabilidade",
+   "a tipicidade (conduta)",
+   "a ilicitude",
+   "a punibilidade"
+  ],
+  "correta": "B",
+  "comentario": "No finalismo, dolo e culpa migram da culpabilidade para a conduta, elemento do fato típico. A culpabilidade fica com imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa."
+ },
+ {
+  "id": "q-048",
+  "disciplina": "direito-penal",
+  "assunto": "Teoria do crime",
+  "tipo": "certo_errado",
+  "banca": "Cebraspe",
+  "ano": 2026,
+  "dificuldade": 2,
+  "enunciado": "Salvo disposição em contrário, pune-se a tentativa com a pena correspondente ao crime consumado, diminuída de um a dois terços.",
+  "alternativas": [
+   "Certo",
+   "Errado"
+  ],
+  "correta": "C",
+  "comentario": "Art. 14, parágrafo único, do CP. Quanto mais perto da consumação o agente chegou, menor a redução."
+ }
+]
