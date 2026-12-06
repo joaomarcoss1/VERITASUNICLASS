@@ -16,7 +16,7 @@ export function montarSimulado(disciplinas: string[], n: number, semente: number
  */
 export function montarProvaEdital(pesos: Record<string, number>, semente: number, tipo: Questao["tipo"]): Questao[] {
   return Object.entries(pesos).flatMap(([d, qtd], i) => {
-    const pool = embaralhar(QUESTOES.filter((q) => q.disciplina === d), semente + i * 7919);
+    const pool = embaralhar(QUESTOES.filter((q) => q.disciplina === d && q.assunto !== "Prática profissional (2ª fase)"), semente + i * 7919);
     const ordenado = [...pool.filter((q) => q.tipo === tipo), ...pool.filter((q) => q.tipo !== tipo)];
     return ordenado.slice(0, qtd);
   });

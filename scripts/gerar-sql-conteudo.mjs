@@ -83,7 +83,7 @@ console.log(`fase-3.sql: ${enem.length} questões do ENEM no índice (${(fase3.l
     if (!m || !cor) throw new Error(`disciplina sem catálogo/cor: ${id}`);
     return `  (${lit(id)}, ${lit(m[1])}, ${lit(m[2])}, ${lit(cor[1])})`;
   });
-  const itens = [...oab, ...inss].map((x) => ({ codigo: x.id, disciplina: x.disciplina, assunto: x.assunto, tipo: x.tipo, banca: x.banca, orgao: x.orgao, ano: x.ano, dificuldade: x.dificuldade, enunciado: x.enunciado, alternativas: x.alternativas, correta: x.correta, comentario: x.comentario, inedita: true }));
+  const itens = [...oab, ...inss].filter((x) => /^(oab|inss)-\d{3}$/.test(x.id)).map((x) => ({ codigo: x.id, disciplina: x.disciplina, assunto: x.assunto, tipo: x.tipo, banca: x.banca, orgao: x.orgao, ano: x.ano, dificuldade: x.dificuldade, enunciado: x.enunciado, alternativas: x.alternativas, correta: x.correta, comentario: x.comentario, inedita: true }));
   const DELIM = "$" + "ACERVO" + "$";
   const js = JSON.stringify(itens);
   if (js.includes(DELIM)) throw new Error("delimitador em conflito");
@@ -99,7 +99,7 @@ insert into public.subjects (id, name, short_name, color) values
 ${subj.join(",\n")}
 on conflict (id) do update set name = excluded.name, short_name = excluded.short_name, color = excluded.color;
 
--- ${itens.length} questões inéditas comentadas (${oab.length} OAB + ${inss.length} INSS)
+-- ${itens.length} questões inéditas comentadas (escritas à mão; a ampliação está na fase 5)
 do $f4$
 declare r jsonb;
 begin
@@ -109,7 +109,7 @@ begin
 end $f4$;
 
 `;
-  for (const cu of c.filter((x) => x.area === "oab" || x.area === "inss")) {
+  for (const cu of c.filter((x) => (x.area === "oab" || x.area === "inss") && x.slug !== "oab-segunda-fase")) {
     f4 += `insert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
     cu.modulos.forEach((m, mi) => {
       f4 += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
@@ -124,4 +124,44 @@ end $f4$;
   (select count(*) from public.lessons where code ~ '^(oab|inss)-') as aulas;\n`;
   writeFileSync("supabase/fase-4.sql", f4);
   console.log(`fase-4.sql: ${itens.length} questões, ${(f4.length / 1024).toFixed(0)} KB`);
+}
+
+// ---------------------------------------------------------------------
+// FASE 5: ampliação OAB/INSS (1000 + 1000) e OAB 2ª fase → supabase/fase-5a.sql (OAB) e fase-5b.sql (INSS + curso)
+// Requer as fases 3 e 4. Dividido em dois arquivos para caber no SQL Editor.
+// ---------------------------------------------------------------------
+{
+  const oab = JSON.parse(readFileSync("src/conteudo/dados/oab.json", "utf8"));
+  const inss = JSON.parse(readFileSync("src/conteudo/dados/inss.json", "utf8"));
+  const novos = (lista) => lista.filter((x) => !/^(oab|inss)-\d{3}$/.test(x.id)).map((x) => ({ codigo: x.id, disciplina: x.disciplina, assunto: x.assunto, tipo: x.tipo, banca: x.banca, orgao: x.orgao, ano: x.ano, dificuldade: x.dificuldade, enunciado: x.enunciado, alternativas: x.alternativas, correta: x.correta, comentario: x.comentario, inedita: true }));
+  const DELIM = "$" + "ACERVO" + "$";
+  const carga = (itens) => {
+    const js = JSON.stringify(itens);
+    if (js.includes(DELIM)) throw new Error("delimitador em conflito");
+    return `do $f5$\ndeclare r jsonb;\nbegin\n  for r in select * from jsonb_array_elements(${DELIM}${js}${DELIM}::jsonb) loop\n    perform public._gravar_questao(r);\n  end loop;\nend $f5$;\n\n`;
+  };
+  const cab = (t) => `-- =====================================================================
+-- Academia Veritas UniClass — FASE 5${t}
+-- Rode DEPOIS das fases 3 e 4. Pode rodar mais de uma vez (atualiza sem apagar histórico).
+-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão.
+-- =====================================================================
+
+`;
+  const qa = novos(oab), qb = novos(inss);
+  let a = cab(`A: ampliação OAB (${qa.length} questões: letra de lei + prática da 2ª fase)`) + carga(qa);
+  a += "select 'Fase 5A instalada' as status, (select count(*) from public.questions where content_hash ~ '^oab-') as questoes_oab;\n";
+  let b = cab(`B: ampliação INSS (${qb.length} questões) e curso OAB 2ª fase`) + carga(qb);
+  for (const cu of c.filter((x) => x.slug === "oab-segunda-fase")) {
+    b += `insert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
+    cu.modulos.forEach((m, mi) => {
+      b += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
+      m.aulas.forEach((au, ai) => {
+        b += `insert into public.lessons (module_id, topic_id, title, position, duration_minutes, status, code) select m.id, public._topico(${lit(au.disciplina)}, ${lit(au.assunto)}), ${lit(au.titulo)}, ${ai + 1}, ${au.min}, 'publicado', ${lit(au.id)} from public.modules m where m.code = ${lit(m.id)}\non conflict (code) do update set title = excluded.title, position = excluded.position, duration_minutes = excluded.duration_minutes, topic_id = excluded.topic_id, status = 'publicado';\n`;
+      });
+    });
+  }
+  b += "\nselect 'Fase 5B instalada' as status, (select count(*) from public.questions where content_hash ~ '^inss-') as questoes_inss, (select count(*) from public.lessons where code like 'oab-segunda-fase/%') as aulas_2a_fase;\n";
+  writeFileSync("supabase/fase-5a.sql", a);
+  writeFileSync("supabase/fase-5b.sql", b);
+  console.log(`fase-5a.sql: ${qa.length} questões, ${(a.length / 1024).toFixed(0)} KB; fase-5b.sql: ${qb.length} questões, ${(b.length / 1024).toFixed(0)} KB`);
 }

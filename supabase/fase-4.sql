@@ -25,7 +25,7 @@ insert into public.subjects (id, name, short_name, color) values
   ('etica-servico-publico', 'Ética no Serviço Público', 'Ética', '#8A6A12')
 on conflict (id) do update set name = excluded.name, short_name = excluded.short_name, color = excluded.color;
 
--- 301 questões inéditas comentadas (148 OAB + 153 INSS)
+-- 301 questões inéditas comentadas (escritas à mão; a ampliação está na fase 5)
 do $f4$
 declare r jsonb;
 begin

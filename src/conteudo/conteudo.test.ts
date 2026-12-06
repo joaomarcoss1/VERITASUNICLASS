@@ -32,7 +32,8 @@ describe("acervo", () => {
       expect(c, slug).toBeDefined();
       expect(aulasDoCurso(c!).some((a) => a.disciplina === d), `${slug} tem aula de ${d}`).toBe(true);
     }
-    for (const c of CURSOS) expect(Object.values(CURSO_POR_DISCIPLINA)).toContain(c.slug);
+    // A 2ª fase da OAB é trilha complementar: as disciplinas continuam apontando para a 1ª fase.
+    for (const c of CURSOS.filter((x) => x.slug !== "oab-segunda-fase")) expect(Object.values(CURSO_POR_DISCIPLINA)).toContain(c.slug);
   });
   it("trilhas OAB e INSS: provas completas e links da Lei Seca", async () => {
     const { EDITAIS } = await import("@/lib/catalog");
@@ -47,6 +48,25 @@ describe("acervo", () => {
     }
     const slugs = new Set(LEIS.map((l) => l.slug));
     for (const c of CURSOS) for (const a of aulasDoCurso(c)) if (a.lei) expect(slugs.has(a.lei), a.lei).toBe(true);
+  });
+  it("acervo OAB/INSS: 1000 + 1000 questões da 1ª fase e edição da 2ª fase", async () => {
+    const oab = QUESTOES.filter((q) => q.id.startsWith("oab-") && !q.id.startsWith("oab-p"));
+    const inss = QUESTOES.filter((q) => q.id.startsWith("inss-"));
+    expect(oab).toHaveLength(1000);
+    expect(inss).toHaveLength(1000);
+    for (const q of [...oab, ...inss]) {
+      if (q.tipo === "multipla_escolha") expect(new Set(q.alternativas).size, q.id).toBe(q.alternativas.length);
+      else expect(q.comentario.startsWith(q.correta === "C" ? "Certo" : "Errado"), q.id).toBe(true);
+    }
+    const { AREAS_2F } = await import("./segunda-fase");
+    expect(AREAS_2F.map((a) => a.id).sort()).toEqual(["administrativo", "civil", "constitucional", "empresarial", "penal", "trabalho", "tributario"]);
+    for (const a of AREAS_2F) {
+      expect(a.simulado.itens.reduce((s, i) => s + i.pontos, 0), a.id).toBeCloseTo(5, 5);
+      expect(a.pecas.length).toBeGreaterThanOrEqual(5);
+      expect(a.discursivas.length).toBeGreaterThanOrEqual(4);
+      expect(QUESTOES.some((q) => q.disciplina === a.disciplina && q.assunto === "Prática profissional (2ª fase)"), a.id).toBe(true);
+    }
+    expect(CURSOS.find((c) => c.slug === "oab-segunda-fase")?.modulos).toHaveLength(8);
   });
   it("embaralhamento é determinístico", () => {
     expect(embaralhar([1, 2, 3, 4, 5], 7)).toEqual(embaralhar([1, 2, 3, 4, 5], 7));

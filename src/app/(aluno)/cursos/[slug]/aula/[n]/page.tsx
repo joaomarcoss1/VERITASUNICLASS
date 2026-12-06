@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ChevronLeft, ChevronRight, Download, PlayCircle, Scale } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Download, FileSignature, PlayCircle, Scale } from "lucide-react";
+import { AREAS_2F } from "@/conteudo/segunda-fase";
 import { resumoLei } from "@/conteudo/leis";
 import { aulasDoCurso, cursoPorSlug, parseMapa, publica, questoesDoAssunto } from "@/conteudo";
 import { getProgresso } from "@/lib/progresso";
@@ -17,6 +18,8 @@ import { botaoClasses } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export const dynamic = "force-dynamic";
+
+const area2FDaDisciplina = (d: string) => AREAS_2F.find((x) => x.disciplina === d)?.id;
 
 type P = { params: Promise<{ slug: string; n: string }> };
 
@@ -86,6 +89,7 @@ export default async function AulaPage({ params }: P) {
                     <p className="text-sm text-texto-suave">Apostila Veritas · {a.titulo}</p>
                     <div className="flex flex-wrap gap-2">
                       {lei && <Link href={`/lei-seca/${lei.slug}`} className={botaoClasses("secundaria", "h-9 px-3")}><Scale className="h-4 w-4" /> Ler {lei.apelido}</Link>}
+                      {c.slug === "oab-segunda-fase" && area2FDaDisciplina(a.disciplina) && <Link href={`/segunda-fase/${area2FDaDisciplina(a.disciplina)}`} className={botaoClasses("secundaria", "h-9 px-3")}><FileSignature className="h-4 w-4" /> Praticar peças</Link>}
                       <a href={`/imprimir/aula/${c.slug}/${i + 1}`} target="_blank" rel="noopener" className={botaoClasses("secundaria", "h-9 px-3")}><Download className="h-4 w-4" /> Baixar PDF</a>
                     </div>
                   </div>
