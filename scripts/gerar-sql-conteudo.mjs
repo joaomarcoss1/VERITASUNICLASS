@@ -175,6 +175,7 @@ end $f4$;
   const amp = JSON.parse(readFileSync("src/conteudo/dados/ampliacao.json", "utf8"));
   const LOTES = [
     { id: "a", titulo: "leis novas da Lei Seca (letra de lei)", re: /^vx-[le]\d/ },
+    { id: "b", titulo: "questões comentadas de OAB, Português e Informática", re: /^vx-[opi]\d/ },
   ];
   const DELIM = "$" + "ACERVO" + "$";
   const MAX = 550 * 1024;

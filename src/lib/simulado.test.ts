@@ -10,6 +10,6 @@ describe("montarSimulado", () => {
     expect(montarSimulado(["portugues", "informatica"], 6, 42).map((q) => q.id)).toEqual(a.map((q) => q.id));
   });
   it("limita ao total disponível", () => {
-    expect(montarSimulado(["direito-penal"], 100, 1).length).toBeLessThan(100);
+    expect(montarSimulado(["direito-penal"], 100000, 1).length).toBeLessThan(100000);
   });
 });
