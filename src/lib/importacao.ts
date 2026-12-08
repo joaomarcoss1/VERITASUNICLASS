@@ -103,7 +103,7 @@ export function lerQuestoes(texto: string, prefixo = "imp"): ResultadoLeitura {
     const q = r.data;
     const codigo = q.codigo ?? `${prefixo}-${hash(`${q.disciplina}|${q.enunciado}`)}`;
     if (vistos.has(codigo)) { erros.push({ linha: i + 1, erro: `código repetido no arquivo (${codigo})` }); return; }
-    if (/^(q-\d{3}|enem-\d{4}-|(oab|inss)-[lrp]?\d{3}$)/.test(codigo)) { erros.push({ linha: i + 1, erro: `código reservado ao acervo (${codigo})` }); return; }
+    if (/^(q-\d{3}|enem-\d{4}-|(oab|inss)-[lrp]?\d{3}$|vx-)/.test(codigo)) { erros.push({ linha: i + 1, erro: `código reservado ao acervo (${codigo})` }); return; }
     vistos.add(codigo);
     itens.push({ ...q, codigo });
   });

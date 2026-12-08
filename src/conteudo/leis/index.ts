@@ -23,6 +23,7 @@ export const GRUPOS_LEI: Record<string, string> = {
   trabalho: "Direito do Trabalho e Processo do Trabalho",
   previdenciario: "Direito Previdenciário e Assistência Social",
   tributario: "Direito Tributário",
+  ambiental: "Direito Ambiental",
   especial: "Legislação Especial",
 };
 
@@ -60,6 +61,18 @@ const CARREGAR: Record<string, () => Promise<Lei>> = {
   "clt": () => import("./dados/clt.json").then((m) => m.default as unknown as Lei),
   "lei-8742-loas": () => import("./dados/lei-8742-loas.json").then((m) => m.default as unknown as Lei),
   "decreto-1171-etica-servidor": () => import("./dados/decreto-1171-etica-servidor.json").then((m) => m.default as unknown as Lei),
+  "emenda-103-reforma-previdencia": () => import("./dados/emenda-103-reforma-previdencia.json").then((m) => m.default as unknown as Lei),
+  "lei-12016-mandado-seguranca": () => import("./dados/lei-12016-mandado-seguranca.json").then((m) => m.default as unknown as Lei),
+  "lei-9868-adi-adc": () => import("./dados/lei-9868-adi-adc.json").then((m) => m.default as unknown as Lei),
+  "lei-9882-adpf": () => import("./dados/lei-9882-adpf.json").then((m) => m.default as unknown as Lei),
+  "lei-13300-mandado-injuncao": () => import("./dados/lei-13300-mandado-injuncao.json").then((m) => m.default as unknown as Lei),
+  "lei-4717-acao-popular": () => import("./dados/lei-4717-acao-popular.json").then((m) => m.default as unknown as Lei),
+  "lei-7347-acao-civil-publica": () => import("./dados/lei-7347-acao-civil-publica.json").then((m) => m.default as unknown as Lei),
+  "lei-6830-execucao-fiscal": () => import("./dados/lei-6830-execucao-fiscal.json").then((m) => m.default as unknown as Lei),
+  "lc-214-reforma-tributaria": () => import("./dados/lc-214-reforma-tributaria.json").then((m) => m.default as unknown as Lei),
+  "lei-7357-cheque": () => import("./dados/lei-7357-cheque.json").then((m) => m.default as unknown as Lei),
+  "lei-9605-crimes-ambientais": () => import("./dados/lei-9605-crimes-ambientais.json").then((m) => m.default as unknown as Lei),
+  "lei-6938-politica-meio-ambiente": () => import("./dados/lei-6938-politica-meio-ambiente.json").then((m) => m.default as unknown as Lei),
 };
 
 export const resumoLei = (slug: string) => LEIS.find((l) => l.slug === slug);

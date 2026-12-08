@@ -28,6 +28,19 @@ LEIS = [
  ("lei-13460-usuario-servico-publico", "urn:lex:br:federal:lei:2017-06-26;13460"),
  ("lei-10406-codigo-civil", "urn:lex:br:federal:lei:2002-01-10;10406"),
  ("lei-13105-codigo-processo-civil", "urn:lex:br:federal:lei:2015-03-16;13105"),
+ # Leis sem estrutura no portal usam o HTML "Compilação Monovigente" (contentUrl em /api/public/binario/)
+ ("emenda-103-reforma-previdencia", "urn:lex:br:federal:emenda.constitucional:2019-11-12;103"),
+ ("lei-12016-mandado-seguranca", "urn:lex:br:federal:lei:2009-08-07;12016"),
+ ("lei-6830-execucao-fiscal", "urn:lex:br:federal:lei:1980-09-22;6830"),
+ ("lei-7357-cheque", "urn:lex:br:federal:lei:1985-09-02;7357"),
+ ("lei-9868-adi-adc", "urn:lex:br:federal:lei:1999-11-10;9868"),
+ ("lei-9882-adpf", "urn:lex:br:federal:lei:1999-12-03;9882"),
+ ("lei-4717-acao-popular", "urn:lex:br:federal:lei:1965-06-29;4717"),
+ ("lei-13300-mandado-injuncao", "urn:lex:br:federal:lei:2016-06-23;13300"),
+ ("lei-7347-acao-civil-publica", "urn:lex:br:federal:lei:1985-07-24;7347"),
+ ("lc-214-reforma-tributaria", "urn:lex:br:federal:lei.complementar:2025-01-16;214"),
+ ("lei-9605-crimes-ambientais", "urn:lex:br:federal:lei:1998-02-12;9605"),
+ ("lei-6938-politica-meio-ambiente", "urn:lex:br:federal:lei:1981-08-31;6938"),
 ]
 for slug, urn in LEIS:
     dst = os.path.join(out, slug + ".json")

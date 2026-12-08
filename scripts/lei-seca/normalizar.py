@@ -47,6 +47,18 @@ META = {
     "clt": ("CLT — Consolidação das Leis do Trabalho (Decreto-Lei 5.452/1943)", "CLT", "trabalho"),
     "lei-8742-loas": ("Lei 8.742/1993 — Lei Orgânica da Assistência Social (LOAS)", "LOAS", "previdenciario"),
     "decreto-1171-etica-servidor": ("Decreto 1.171/1994 — Código de Ética do Servidor Público Federal", "Código de Ética do Servidor", "administrativo"),
+    "emenda-103-reforma-previdencia": ("Emenda Constitucional 103/2019 — Reforma da Previdência", "EC 103/2019", "previdenciario"),
+    "lei-12016-mandado-seguranca": ("Lei 12.016/2009 — Mandado de Segurança", "Lei do MS", "constitucional"),
+    "lei-9868-adi-adc": ("Lei 9.868/1999 — ADI e ADC", "Lei da ADI/ADC", "constitucional"),
+    "lei-9882-adpf": ("Lei 9.882/1999 — ADPF", "Lei da ADPF", "constitucional"),
+    "lei-13300-mandado-injuncao": ("Lei 13.300/2016 — Mandado de Injunção", "Lei do MI", "constitucional"),
+    "lei-4717-acao-popular": ("Lei 4.717/1965 — Ação Popular", "Ação Popular", "constitucional"),
+    "lei-7347-acao-civil-publica": ("Lei 7.347/1985 — Ação Civil Pública", "Ação Civil Pública", "constitucional"),
+    "lei-6830-execucao-fiscal": ("Lei 6.830/1980 — Execução Fiscal (LEF)", "LEF", "tributario"),
+    "lc-214-reforma-tributaria": ("Lei Complementar 214/2025 — IBS, CBS e Imposto Seletivo", "LC 214 (Reforma Tributária)", "tributario"),
+    "lei-7357-cheque": ("Lei 7.357/1985 — Lei do Cheque", "Lei do Cheque", "civil"),
+    "lei-9605-crimes-ambientais": ("Lei 9.605/1998 — Crimes e Infrações Ambientais", "Crimes Ambientais", "ambiental"),
+    "lei-6938-politica-meio-ambiente": ("Lei 6.938/1981 — Política Nacional do Meio Ambiente", "PNMA", "ambiental"),
 }
 
 NIVEL_TITULO = {"parte": 0, "livro": 1, "titulo": 2, "capitulo": 3, "secao": 4, "subsecao": 5}

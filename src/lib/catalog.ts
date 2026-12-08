@@ -76,7 +76,7 @@ export const CONTEUDOS: Record<string, string[]> = {
   "filosofia-direito": ["Teorias do Direito", "Teorias da Justiça"],
   "direitos-humanos": ["Sistema interamericano", "Tratados de direitos humanos no Brasil", "Sistema global (ONU)"],
   "direito-internacional": ["Tratados e Direito Internacional Público", "Direito Internacional Privado (LINDB)"],
-  "direito-tributario": ["Limitações ao poder de tributar", "Espécies tributárias", "Obrigação e crédito tributário", "Responsabilidade tributária", "Impostos em espécie", "Prática profissional (2ª fase)"],
+  "direito-tributario": ["Limitações ao poder de tributar", "Espécies tributárias", "Obrigação e crédito tributário", "Responsabilidade tributária", "Impostos em espécie", "Execução fiscal e processo tributário", "Reforma tributária (IBS, CBS e IS)", "Prática profissional (2ª fase)"],
   "direito-ambiental": ["Responsabilidade ambiental", "Licenciamento e competências", "Princípios do Direito Ambiental"],
   "direito-eca": ["Medidas socioeducativas", "Família substituta e adoção", "Direitos fundamentais da criança e do adolescente"],
   "direito-consumidor": ["Responsabilidade do fornecedor", "Práticas e cláusulas abusivas", "Conceitos e princípios"],
@@ -86,7 +86,7 @@ export const CONTEUDOS: Record<string, string[]> = {
   "processo-penal": ["Inquérito e ação penal", "Prisão e medidas cautelares", "Provas", "Procedimentos e Júri", "Recursos e ações autônomas"],
   "direito-trabalho": ["Relação de emprego", "Jornada e descansos", "Remuneração e férias", "Extinção do contrato", "Estabilidades", "Direito coletivo", "Prática profissional (2ª fase)"],
   "processo-trabalho": ["Competência e reclamação", "Audiência e provas", "Recursos trabalhistas", "Execução trabalhista"],
-  "direito-previdenciario": ["Seguridade social na Constituição", "Segurados e dependentes", "Custeio e contribuições", "Carência e salário de benefício", "Benefícios previdenciários", "Regras gerais do RGPS", "Assistência social (LOAS)"],
+  "direito-previdenciario": ["Seguridade social na Constituição", "Segurados e dependentes", "Custeio e contribuições", "Carência e salário de benefício", "Benefícios previdenciários", "Regras gerais do RGPS", "Assistência social (LOAS)", "Reforma da Previdência (EC 103/2019)"],
   "etica-servico-publico": ["Código de Ética do servidor (Decreto 1.171/1994)"],
 };
 

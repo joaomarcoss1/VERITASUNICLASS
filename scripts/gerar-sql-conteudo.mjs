@@ -165,3 +165,55 @@ end $f4$;
   writeFileSync("supabase/fase-5b.sql", b);
   console.log(`fase-5a.sql: ${qa.length} questões, ${(a.length / 1024).toFixed(0)} KB; fase-5b.sql: ${qb.length} questões, ${(b.length / 1024).toFixed(0)} KB`);
 }
+
+// ---------------------------------------------------------------------
+// FASE 6: ampliação 2 (src/conteudo/dados/ampliacao.json, códigos vx-*),
+// em lotes por etapa e dividida em partes que cabem no SQL Editor.
+// Requer as fases 3 a 5. Pode rodar mais de uma vez.
+// ---------------------------------------------------------------------
+{
+  const amp = JSON.parse(readFileSync("src/conteudo/dados/ampliacao.json", "utf8"));
+  const LOTES = [
+    { id: "a", titulo: "leis novas da Lei Seca (letra de lei)", re: /^vx-[le]\d/ },
+  ];
+  const DELIM = "$" + "ACERVO" + "$";
+  const MAX = 550 * 1024;
+  const item = (x) => ({ codigo: x.id, disciplina: x.disciplina, assunto: x.assunto, tipo: x.tipo, banca: x.banca, orgao: x.orgao, ano: x.ano, dificuldade: x.dificuldade, enunciado: x.enunciado, alternativas: x.alternativas, correta: x.correta, comentario: x.comentario, inedita: true });
+  const usados = new Set();
+  for (const l of LOTES) {
+    const qs = amp.filter((x) => l.re.test(x.id)).map(item);
+    qs.forEach((x) => usados.add(x.codigo));
+    const partes = [];
+    let atual = [];
+    for (const x of qs) {
+      if (atual.length && JSON.stringify([...atual, x]).length > MAX) { partes.push(atual); atual = []; }
+      atual.push(x);
+    }
+    if (atual.length) partes.push(atual);
+    partes.forEach((p, i) => {
+      const js = JSON.stringify(p);
+      if (js.includes(DELIM)) throw new Error("delimitador em conflito");
+      const nome = `fase-6${l.id}-parte-${i + 1}-de-${partes.length}`;
+      const sql = `-- =====================================================================
+-- Academia Veritas UniClass — FASE 6${l.id.toUpperCase()} (${l.titulo}) — parte ${i + 1} de ${partes.length}
+-- Rode DEPOIS das fases 3 a 5. Pode rodar mais de uma vez.
+-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão.
+-- =====================================================================
+
+do $f6$
+declare r jsonb;
+begin
+  for r in select * from jsonb_array_elements(${DELIM}${js}${DELIM}::jsonb) loop
+    perform public._gravar_questao(r);
+  end loop;
+end $f6$;
+
+select '${nome} instalada' as status, (select count(*) from public.questions where content_hash like 'vx-%') as questoes_ampliacao;
+`;
+      writeFileSync(`supabase/${nome}.sql`, sql);
+      console.log(`${nome}.sql: ${p.length} questões, ${(sql.length / 1024).toFixed(0)} KB`);
+    });
+  }
+  const fora = amp.filter((x) => !usados.has(x.id));
+  if (fora.length) throw new Error(`questões vx-* sem lote: ${fora.slice(0, 3).map((x) => x.id)}`);
+}
