@@ -6,7 +6,7 @@ import { AREAS_2F, area2F } from "@/conteudo/segunda-fase";
 import { resumoLei } from "@/conteudo/leis";
 import { CabecalhoPagina, Card, CardTitulo } from "@/components/ui/card";
 import { botaoClasses } from "@/components/ui/button";
-import { PecaSimulada } from "@/components/segunda-fase/peca-simulada";
+import { SimuladosArea } from "@/components/segunda-fase/simulados-area";
 
 type P = { params: Promise<{ area: string }> };
 
@@ -35,7 +35,7 @@ export default async function Area2FPage({ params }: P) {
       />
 
       <nav aria-label="Seções" className="flex flex-wrap gap-2 text-[0.8125rem]">
-        {[["pecas", "Peças"], ["teses", "Teses e atualizações"], ["discursivas", "Discursivas"], ["simulado", "Peça simulada"]].map(([id, t]) => (
+        {[["pecas", "Peças"], ["teses", "Teses e atualizações"], ["discursivas", "Discursivas"], ["simulado", "Peças simuladas"]].map(([id, t]) => (
           <a key={id} href={`#${id}`} className="rounded-full border border-borda px-3 py-1 text-texto hover:border-borda-forte">{t}</a>
         ))}
       </nav>
@@ -97,8 +97,9 @@ export default async function Area2FPage({ params }: P) {
         ))}
       </section>
 
-      <section id="simulado" className="scroll-mt-20">
-        <PecaSimulada area={a.id} simulado={a.simulado} />
+      <section id="simulado" className="scroll-mt-20 space-y-3">
+        <h2 className="sobrelinha">Peças simuladas ({a.simulados.length}) — escolha uma e cronometre</h2>
+        <SimuladosArea area={a.id} simulados={a.simulados} />
       </section>
     </div>
   );

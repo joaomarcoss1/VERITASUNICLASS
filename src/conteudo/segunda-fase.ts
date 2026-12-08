@@ -1,5 +1,6 @@
 import dados from "./dados/segunda-fase.json";
 
+export type Simulado2F = { titulo: string; enunciado: string; peca: string; itens: { criterio: string; pontos: number }[] };
 export type Peca2F = { nome: string; quando: string; base: string; prazo: string; estrutura: string[]; dica: string };
 export type Area2F = {
   id: string;
@@ -10,7 +11,8 @@ export type Area2F = {
   pecas: Peca2F[];
   teses: { titulo: string; texto: string; base: string }[];
   discursivas: { enunciado: string; resposta: string; base: string }[];
-  simulado: { titulo: string; enunciado: string; peca: string; itens: { criterio: string; pontos: number }[] };
+  /** Peças simuladas com espelho; a primeira é a original de cada área. */
+  simulados: Simulado2F[];
   atualizacoes: string[];
 };
 

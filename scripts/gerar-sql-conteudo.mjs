@@ -218,3 +218,34 @@ select '${nome} instalada' as status, (select count(*) from public.questions whe
   const fora = amp.filter((x) => !usados.has(x.id));
   if (fora.length) throw new Error(`questões vx-* sem lote: ${fora.slice(0, 3).map((x) => x.id)}`);
 }
+
+// ---------------------------------------------------------------------
+// FASE 6C: cursos, módulos e aulas (todas as trilhas) → supabase/fase-6c-aulas.sql
+// Atualiza títulos, posições e cargas horárias e cria as aulas novas.
+// Os códigos das aulas antigas não mudam, então o progresso dos alunos é mantido.
+// Requer as fases 2 a 5. Pode rodar mais de uma vez.
+// ---------------------------------------------------------------------
+{
+  let s = `-- =====================================================================
+-- Academia Veritas UniClass — FASE 6C (cursos, módulos e aulas)
+-- Rode DEPOIS das fases 2 a 5. Pode rodar mais de uma vez.
+-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão.
+-- =====================================================================
+
+begin;
+`;
+  let n = 0;
+  for (const cu of c) {
+    s += `\n-- ${cu.titulo}\ninsert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
+    cu.modulos.forEach((m, mi) => {
+      s += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
+      m.aulas.forEach((a, ai) => {
+        n++;
+        s += `insert into public.lessons (module_id, topic_id, title, position, duration_minutes, status, code) select m.id, public._topico(${lit(a.disciplina)}, ${lit(a.assunto)}), ${lit(a.titulo)}, ${ai + 1}, ${a.min}, 'publicado', ${lit(a.id)} from public.modules m where m.code = ${lit(m.id)}\non conflict (code) do update set module_id = excluded.module_id, title = excluded.title, position = excluded.position, duration_minutes = excluded.duration_minutes, topic_id = excluded.topic_id, status = 'publicado';\n`;
+      });
+    });
+  }
+  s += `\ncommit;\n\nselect 'Fase 6C instalada' as status, (select count(*) from public.courses) as cursos, (select count(*) from public.lessons where code is not null) as aulas;\n`;
+  writeFileSync("supabase/fase-6c-aulas.sql", s);
+  console.log(`fase-6c-aulas.sql: ${c.length} cursos, ${n} aulas, ${(s.length / 1024).toFixed(0)} KB`);
+}

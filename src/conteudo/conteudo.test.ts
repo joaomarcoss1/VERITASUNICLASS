@@ -61,9 +61,10 @@ describe("acervo", () => {
     const { AREAS_2F } = await import("./segunda-fase");
     expect(AREAS_2F.map((a) => a.id).sort()).toEqual(["administrativo", "civil", "constitucional", "empresarial", "penal", "trabalho", "tributario"]);
     for (const a of AREAS_2F) {
-      expect(a.simulado.itens.reduce((s, i) => s + i.pontos, 0), a.id).toBeCloseTo(5, 5);
+      expect(a.simulados.length, a.id).toBeGreaterThanOrEqual(4);
+      for (const sim of a.simulados) expect(sim.itens.reduce((s, i) => s + i.pontos, 0), `${a.id}: ${sim.titulo}`).toBeCloseTo(5, 5);
       expect(a.pecas.length).toBeGreaterThanOrEqual(5);
-      expect(a.discursivas.length).toBeGreaterThanOrEqual(4);
+      expect(a.discursivas.length).toBeGreaterThanOrEqual(14);
       expect(QUESTOES.some((q) => q.disciplina === a.disciplina && q.assunto === "Prática profissional (2ª fase)"), a.id).toBe(true);
     }
     expect(CURSOS.find((c) => c.slug === "oab-segunda-fase")?.modulos).toHaveLength(8);

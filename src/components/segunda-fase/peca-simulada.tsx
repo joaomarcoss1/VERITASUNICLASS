@@ -18,8 +18,9 @@ function gravar(k: string, v: unknown) {
 }
 
 /** Peça cronometrada: rascunho salvo no navegador, espelho revelado ao final e autoavaliação por itens. */
-export function PecaSimulada({ area, simulado }: { area: string; simulado: Simulado }) {
-  const chave = `veritas:2f:${area}`;
+export function PecaSimulada({ area, simulado, indice = 0 }: { area: string; simulado: Simulado; indice?: number }) {
+  // a 1ª peça mantém a chave antiga para não perder rascunhos já salvos
+  const chave = indice === 0 ? `veritas:2f:${area}` : `veritas:2f:${area}:${indice}`;
   const [inicio, setInicio] = useState<number | null>(null);
   const [agora, setAgora] = useState(() => Date.now());
   const [texto, setTexto] = useState("");

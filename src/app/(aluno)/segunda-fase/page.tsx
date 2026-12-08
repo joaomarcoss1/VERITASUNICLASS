@@ -47,7 +47,7 @@ export default function SegundaFasePage() {
                   <span className="grid h-10 w-10 shrink-0 place-items-center rounded-lg text-white" style={{ background: `var(--disc-${a.disciplina})` }}><FileSignature className="h-4 w-4" /></span>
                   <span className="min-w-0">
                     <span className="block font-semibold text-texto">{a.nome}</span>
-                    <span className="block text-[0.8125rem] text-texto-suave">{a.pecas.length} peças · {a.discursivas.length} discursivas · 1 peça simulada</span>
+                    <span className="block text-[0.8125rem] text-texto-suave">{a.pecas.length} peças · {a.discursivas.length} discursivas · {a.simulados.length} peças simuladas</span>
                   </span>
                 </span>
                 <span className="line-clamp-3 text-[0.8125rem] text-texto-suave">{a.resumo}</span>

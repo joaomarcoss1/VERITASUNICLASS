@@ -175,9 +175,64 @@
 "enunciado": "Paciente sofreu dano em hospital estadual por erro de médico servidor. Contra quem deve ser proposta a ação indenizatória?",
 "resposta": "Contra o Estado (pessoa jurídica de direito público), que responde objetivamente (CF, art. 37, § 6º). O STF (Tema 940) afirma que a ação deve ser ajuizada contra o ente público, cabendo a este a ação regressiva contra o agente em caso de dolo ou culpa.",
 "base": "CF 37, § 6º; STF Tema 940"
+},
+{
+"enunciado": "Ônibus de concessionária de transporte municipal atropelou pedestre que não era passageiro. A concessionária alega que só responde objetivamente perante usuários. Procede?",
+"resposta": "Não. A responsabilidade objetiva das pessoas jurídicas de direito privado prestadoras de serviço público alcança usuários e não usuários do serviço.",
+"base": "CF, art. 37, §6º; STF, RE 591.874 (Tema 130)"
+},
+{
+"enunciado": "Servidor estável foi exonerado por portaria do secretário, sem processo, sob o argumento de baixa produtividade. O ato é válido?",
+"resposta": "Não. O servidor estável só perde o cargo por sentença judicial transitada em julgado, por processo administrativo com ampla defesa ou por avaliação periódica de desempenho na forma de lei complementar, também com ampla defesa.",
+"base": "CF, art. 41, §1º"
+},
+{
+"enunciado": "Município pretende anular, sete anos depois, ato que concedeu vantagem a servidor de boa-fé. Há limite temporal?",
+"resposta": "Sim. O direito de anular atos de que decorram efeitos favoráveis decai em 5 anos, salvo má-fé. Na falta de lei local, o STJ aplica por analogia a Lei 9.784/1999.",
+"base": "Lei 9.784/1999, art. 54; Súmula 633 do STJ"
+},
+{
+"enunciado": "Proprietário de imóvel tombado pede indenização ao Estado. É cabível?",
+"resposta": "Em regra não, porque o tombamento é restrição parcial que não retira a propriedade. Haverá indenização se a restrição esvaziar o conteúdo econômico do bem, equivalendo a desapropriação indireta.",
+"base": "Decreto-Lei 25/1937; CF, art. 216, §1º"
+},
+{
+"enunciado": "Médico acumula licitamente dois cargos públicos. A soma das remunerações deve respeitar o teto?",
+"resposta": "Não. Nos casos de acumulação lícita, o teto incide sobre cada vínculo isoladamente.",
+"base": "CF, art. 37, XI e XVI; STF, Temas 377 e 384"
+},
+{
+"enunciado": "Prefeito nomeou o irmão, engenheiro com experiência na área, como secretário municipal de obras. Há nepotismo?",
+"resposta": "Em regra não. A Súmula Vinculante 13 não alcança cargos de natureza política, como o de secretário, salvo fraude, nepotismo cruzado ou ausência evidente de qualificação técnica ou idoneidade moral.",
+"base": "Súmula Vinculante 13; STF, RE 579.951"
+},
+{
+"enunciado": "Vítima de dano causado por policial militar em serviço propõe ação diretamente contra o policial. É possível?",
+"resposta": "Não. A ação deve ser proposta contra o Estado, que responde objetivamente e tem direito de regresso contra o agente que agiu com dolo ou culpa (tese da dupla garantia).",
+"base": "CF, art. 37, §6º; STF, Tema 940"
+},
+{
+"enunciado": "Candidato aprovado fora do número de vagas tem direito à nomeação?",
+"resposta": "Em regra não; tem expectativa de direito. O direito surge se houver preterição arbitrária e imotivada, como a contratação precária para as mesmas funções ou a abertura de novo concurso durante a validade do anterior.",
+"base": "STF, Tema 784"
+},
+{
+"enunciado": "O Município pretende contratar a construção de uma escola por pregão. É possível?",
+"resposta": "Não. O pregão não se aplica a obras nem a serviços técnicos especializados de natureza predominantemente intelectual; admite-se apenas para bens e serviços comuns, incluindo serviços comuns de engenharia. A obra deve ser licitada por concorrência.",
+"base": "Lei 14.133/2021, arts. 6º, XLI, e 29, parágrafo único"
+},
+{
+"enunciado": "Preso morreu na cela, assassinado por outro detento. O Estado responde?",
+"resposta": "Sim. Em razão do dever específico de proteção da integridade física do preso, o Estado responde objetivamente pela morte de detento quando inobservado esse dever.",
+"base": "CF, art. 5º, XLIX, e art. 37, §6º; STF, Tema 592"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"Lei 14.133/2021 como única lei geral de licitações (Lei 8.666/1993 revogada).",
+"Lei 14.230/2021 — improbidade só dolosa, prescrição de 8 anos e prazo de contestação de 30 dias."
+],
+"simulados": [
+{
 "titulo": "Nomeação negada a aprovado dentro das vagas",
 "enunciado": "Luísa foi aprovada em 3º lugar em concurso do Estado Y para 5 vagas de analista. O prazo de validade do concurso expirou há 40 dias sem que ela fosse nomeada, embora o Estado tenha contratado temporários para as mesmas funções. Luísa tem toda a documentação. Elabore a peça mais célere.",
 "peca": "Mandado de segurança com pedido liminar",
@@ -216,9 +271,131 @@
 }
 ]
 },
-"atualizacoes": [
-"Lei 14.133/2021 como única lei geral de licitações (Lei 8.666/1993 revogada).",
-"Lei 14.230/2021 — improbidade só dolosa, prescrição de 8 anos e prazo de contestação de 30 dias."
+{
+"titulo": "Multa aplicada sem defesa prévia",
+"enunciado": "A empresa Alfa Ltda. foi multada em R$ 80 mil pelo Município Z, que também suspendeu seu alvará, sem qualquer notificação prévia ou oportunidade de defesa. A decisão, sem motivação, foi publicada há 150 dias. A empresa precisa retomar as atividades com urgência e afastar a multa. Elabore a peça adequada.",
+"peca": "Ação de procedimento comum (anulatória) com pedido de tutela de urgência",
+"itens": [
+{
+"criterio": "Endereçamento à Vara da Fazenda Pública (ou Cível) da Comarca de ...",
+"pontos": 0.4
+},
+{
+"criterio": "Qualificação: Alfa Ltda. (autora) e Município Z (réu)",
+"pontos": 0.3
+},
+{
+"criterio": "Cabimento: mandado de segurança inviável pelo decurso de 120 dias (Lei 12.016, art. 23), por isso a via ordinária",
+"pontos": 0.4
+},
+{
+"criterio": "Violação do contraditório e da ampla defesa (CF, art. 5º, LV) e do devido processo legal (art. 5º, LIV)",
+"pontos": 1.0
+},
+{
+"criterio": "Ausência de motivação do ato e violação da legalidade (CF, art. 37)",
+"pontos": 0.6
+},
+{
+"criterio": "Tutela de urgência: probabilidade do direito e perigo de dano (CPC, art. 300)",
+"pontos": 0.7
+},
+{
+"criterio": "Pedidos: tutela para suspender multa e restabelecer o alvará, citação, provas, anulação dos atos, custas e honorários",
+"pontos": 0.8
+},
+{
+"criterio": "Valor da causa",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Ação de improbidade por conduta culposa",
+"enunciado": "João, ex-secretário municipal de obras, foi citado em ação de improbidade proposta pelo Ministério Público que lhe imputa lesão ao erário (Lei 8.429/1992, art. 10) por ter assinado, por descuido, medição de obra com quantitativos superiores aos executados. A inicial reconhece expressamente a ausência de intenção de causar dano e não indica prejuízo efetivo apurado. O ato ocorreu antes da Lei 14.230/2021 e não há condenação. Elabore a peça de defesa.",
+"peca": "Contestação na ação de improbidade administrativa",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo da ação de improbidade e indicação do processo",
+"pontos": 0.3
+},
+{
+"criterio": "Qualificação do réu",
+"pontos": 0.2
+},
+{
+"criterio": "Tempestividade: prazo de 30 dias (Lei 8.429, art. 17, §7º)",
+"pontos": 0.3
+},
+{
+"criterio": "Exigência de dolo para todas as modalidades; culpa não configura improbidade (Lei 8.429, art. 1º, §§1º a 3º)",
+"pontos": 1.2
+},
+{
+"criterio": "Aplicação da nova lei aos atos culposos sem condenação transitada em julgado (STF, Tema 1.199)",
+"pontos": 0.8
+},
+{
+"criterio": "Art. 10 exige perda patrimonial efetiva, não demonstrada",
+"pontos": 0.6
+},
+{
+"criterio": "Pedidos: improcedência dos pedidos",
+"pontos": 0.8
+},
+{
+"criterio": "Protesto pela produção de provas",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Contratação direta sem hipótese legal",
+"enunciado": "O Município W contratou, sem licitação e sob alegação genérica de \"urgência\", empresa do cunhado do prefeito para reformar uma praça, por valor 60% acima dos preços de mercado. Não havia emergência. Ana, eleitora do município, procura você para anular o contrato e recompor o prejuízo. Elabore a peça.",
+"peca": "Ação popular com pedido liminar",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo da Fazenda Pública (ou Cível) da Comarca de ...",
+"pontos": 0.4
+},
+{
+"criterio": "Legitimidade ativa do cidadão, com título de eleitor (Lei 4.717, art. 1º, §3º)",
+"pontos": 0.5
+},
+{
+"criterio": "Polo passivo: Município, prefeito que autorizou e empresa beneficiada (Lei 4.717, art. 6º)",
+"pontos": 0.6
+},
+{
+"criterio": "Ilegalidade da contratação direta fora das hipóteses do art. 75 da Lei 14.133/2021 e lesividade ao patrimônio público",
+"pontos": 1.0
+},
+{
+"criterio": "Nulidade do ato (Lei 4.717, art. 2º) e ofensa à moralidade e à impessoalidade (CF, art. 37)",
+"pontos": 0.5
+},
+{
+"criterio": "Liminar para suspender o contrato e os pagamentos (Lei 4.717, art. 5º, §4º)",
+"pontos": 0.6
+},
+{
+"criterio": "Pedidos: anulação, ressarcimento, citação, intimação do MP e isenção de custas (CF, art. 5º, LXXIII)",
+"pontos": 0.9
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 },
 {
@@ -375,9 +552,65 @@
 "enunciado": "Ana deseja propor ação contra seu ex-companheiro para reconhecimento e dissolução de união estável com partilha de bens. Qual o regime de bens aplicável, na ausência de contrato escrito?",
 "resposta": "Na falta de contrato escrito, aplica-se à união estável, no que couber, o regime da comunhão parcial de bens (CC, art. 1.725), partilhando-se os bens adquiridos onerosamente na constância da união.",
 "base": "CC, art. 1.725"
+},
+{
+"enunciado": "Pai doou um apartamento a um dos filhos sem consultar os demais. A doação é anulável?",
+"resposta": "Não. A doação de ascendente a descendente é válida e importa adiantamento do que lhe cabe por herança, devendo o bem ser colacionado. Anulável sem consentimento é a venda.",
+"base": "CC, arts. 496, 544 e 2.002"
+},
+{
+"enunciado": "Qual o prazo prescricional da pretensão de indenização por inadimplemento contratual?",
+"resposta": "Dez anos. O STJ distingue a responsabilidade contratual (prazo geral de 10 anos) da extracontratual (3 anos).",
+"base": "CC, arts. 205 e 206, §3º, V; STJ, EREsp 1.280.825"
+},
+{
+"enunciado": "Único imóvel do devedor está alugado, e o aluguel paga a moradia da família em outro local. Pode ser penhorado?",
+"resposta": "Não. É impenhorável o único imóvel residencial locado a terceiros, desde que a renda obtida seja revertida para a subsistência ou a moradia da família.",
+"base": "Lei 8.009/1990; Súmula 486 do STJ"
+},
+{
+"enunciado": "Casal vive em união estável há 10 anos sem contrato escrito. Qual o regime de bens?",
+"resposta": "Comunhão parcial de bens, no que couber, salvo contrato escrito entre os companheiros.",
+"base": "CC, art. 1.725"
+},
+{
+"enunciado": "Viúva casada pelo regime de separação obrigatória concorre com os filhos na herança?",
+"resposta": "Não. O cônjuge casado na separação obrigatória não concorre com os descendentes.",
+"base": "CC, art. 1.829, I"
+},
+{
+"enunciado": "Empresa teve o nome protestado indevidamente. Pessoa jurídica pode sofrer dano moral?",
+"resposta": "Sim, no tocante à honra objetiva (reputação e credibilidade).",
+"base": "Súmula 227 do STJ"
+},
+{
+"enunciado": "Consumidor com três negativações legítimas anteriores teve nova inscrição indevida. Cabe dano moral?",
+"resposta": "Não, quando há inscrição legítima preexistente, ressalvado o direito ao cancelamento da inscrição indevida.",
+"base": "Súmula 385 do STJ"
+},
+{
+"enunciado": "Comprador perdeu o imóvel adquirido por decisão judicial que reconheceu direito anterior de terceiro. O que pode exigir do vendedor?",
+"resposta": "Pela evicção, a restituição integral do preço, a indenização dos frutos que tiver sido obrigado a restituir, das despesas do contrato e dos prejuízos, além das custas e honorários.",
+"base": "CC, arts. 447 e 450"
+},
+{
+"enunciado": "Credor pode cobrar dívida já prescrita por meio de cobrança extrajudicial insistente?",
+"resposta": "A prescrição extingue a pretensão, não a dívida. O STJ entende que não é possível exigir o crédito prescrito, nem judicial nem extrajudicialmente, de modo a constranger o devedor; o pagamento voluntário, porém, não pode ser repetido.",
+"base": "CC, arts. 189 e 882"
+},
+{
+"enunciado": "Locatário quer devolver o imóvel antes do fim do contrato de 30 meses. Deve pagar multa integral?",
+"resposta": "Não. A multa é proporcional ao período de cumprimento do contrato. Fica dispensado dela se a devolução decorrer de transferência pelo empregador para outra localidade, com aviso de 30 dias.",
+"base": "Lei 8.245/1991, art. 4º"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"Lei 14.905/2024 — nova disciplina de correção monetária (IPCA) e juros legais (Selic menos IPCA) nos arts. 389 e 406 do CC.",
+"Lei 14.879/2024 — foro de eleição exige pertinência com o domicílio/residência das partes ou o local da obrigação (CPC, art. 63, § 1º).",
+"Lei 14.711/2023 (Marco das Garantias) — alterações em execução extrajudicial e garantias."
+],
+"simulados": [
+{
 "titulo": "Indenização por negativação indevida",
 "enunciado": "Joana Ribeiro, professora, residente em Campinas/SP, teve seu nome inscrito no cadastro de inadimplentes pela Telefonia Alfa S.A. por dívida de linha telefônica que nunca contratou. Descobriu a inscrição ao ter crédito negado em uma loja, há 2 meses. Não possui outras inscrições. Joana precisa limpar o nome com urgência, pois vai financiar um imóvel no próximo mês, e deseja ser indenizada. Como advogado(a) de Joana, elabore a peça cabível.",
 "peca": "Petição inicial de ação declaratória de inexistência de débito c/c indenização por danos morais, com pedido de tutela de urgência",
@@ -424,10 +657,131 @@
 }
 ]
 },
-"atualizacoes": [
-"Lei 14.905/2024 — nova disciplina de correção monetária (IPCA) e juros legais (Selic menos IPCA) nos arts. 389 e 406 do CC.",
-"Lei 14.879/2024 — foro de eleição exige pertinência com o domicílio/residência das partes ou o local da obrigação (CPC, art. 63, § 1º).",
-"Lei 14.711/2023 (Marco das Garantias) — alterações em execução extrajudicial e garantias."
+{
+"titulo": "Alimentos para filho menor",
+"enunciado": "Lucas, de 6 anos, vive com a mãe, Marta, que arca sozinha com todas as despesas. O pai, Rogério, empresário com boa renda, nunca contribuiu. Marta tem certidão de nascimento e comprovantes das despesas. Elabore a peça que garanta, desde logo, o sustento do filho.",
+"peca": "Ação de alimentos com pedido de alimentos provisórios (Lei 5.478/1968)",
+"itens": [
+{
+"criterio": "Endereçamento à Vara de Família do foro do domicílio do alimentando (CPC, art. 53, II)",
+"pontos": 0.5
+},
+{
+"criterio": "Partes: Lucas, representado pela mãe, e Rogério",
+"pontos": 0.4
+},
+{
+"criterio": "Dever de sustento dos pais (CF, art. 229; CC, arts. 1.694 e 1.696)",
+"pontos": 0.8
+},
+{
+"criterio": "Binômio necessidade-possibilidade (CC, art. 1.694, §1º)",
+"pontos": 0.8
+},
+{
+"criterio": "Alimentos provisórios com base na prova da filiação (Lei 5.478, art. 4º)",
+"pontos": 0.7
+},
+{
+"criterio": "Intimação do Ministério Público (CPC, arts. 178, II, e 698)",
+"pontos": 0.4
+},
+{
+"criterio": "Pedidos: citação, fixação definitiva, provas e procedência",
+"pontos": 0.6
+},
+{
+"criterio": "Valor da causa: 12 prestações (CPC, art. 292, III)",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Plano de saúde nega cirurgia urgente",
+"enunciado": "Paula ajuizou ação contra seu plano de saúde, que negou cobertura de cirurgia cardíaca prescrita com urgência, alegando cláusula contratual excludente. O juiz indeferiu a tutela de urgência, afirmando que a cláusula foi livremente pactuada. A decisão foi publicada ontem. Elabore a peça.",
+"peca": "Agravo de instrumento com pedido de antecipação da tutela recursal",
+"itens": [
+{
+"criterio": "Endereçamento ao Tribunal de Justiça",
+"pontos": 0.4
+},
+{
+"criterio": "Cabimento: decisão sobre tutela provisória (CPC, art. 1.015, I)",
+"pontos": 0.5
+},
+{
+"criterio": "Tempestividade: 15 dias úteis (CPC, art. 1.003, §5º)",
+"pontos": 0.3
+},
+{
+"criterio": "Peças obrigatórias (CPC, art. 1.017) ou dispensa em autos eletrônicos (§5º)",
+"pontos": 0.4
+},
+{
+"criterio": "Aplicação do CDC e abusividade da cláusula que nega tratamento prescrito (Súmula 608 do STJ; CDC, art. 51, IV)",
+"pontos": 0.9
+},
+{
+"criterio": "Probabilidade do direito e perigo de dano (CPC, art. 300)",
+"pontos": 0.8
+},
+{
+"criterio": "Antecipação da tutela recursal (CPC, art. 1.019, I)",
+"pontos": 0.7
+},
+{
+"criterio": "Pedidos: intimação do agravado e provimento do recurso",
+"pontos": 0.5
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Usucapião de imóvel urbano",
+"enunciado": "Pedro mora há 6 anos, com a família, em casa construída em terreno urbano de 200 m², sem oposição de ninguém. Não é proprietário de outro imóvel. O terreno está registrado em nome de Carlos, que nunca apareceu. Elabore a peça para regularizar a propriedade pela via judicial.",
+"peca": "Ação de usucapião especial urbana (procedimento comum)",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo cível do foro de situação do imóvel (CPC, art. 47)",
+"pontos": 0.4
+},
+{
+"criterio": "Citação do proprietário registral e dos confinantes (CPC, art. 246, §3º) e ciência às Fazendas Públicas",
+"pontos": 0.7
+},
+{
+"criterio": "Requisitos: 5 anos, até 250 m², moradia, não ser proprietário de outro imóvel (CF, art. 183; CC, art. 1.240)",
+"pontos": 1.3
+},
+{
+"criterio": "Posse mansa, pacífica e com ânimo de dono",
+"pontos": 0.6
+},
+{
+"criterio": "Documentos: planta, memorial descritivo e certidões",
+"pontos": 0.5
+},
+{
+"criterio": "Pedido de declaração do domínio e registro da sentença (CC, art. 1.241, parágrafo único)",
+"pontos": 0.7
+},
+{
+"criterio": "Valor da causa",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 },
 {
@@ -574,9 +928,64 @@
 "enunciado": "Quais os legitimados que precisam demonstrar pertinência temática para propor ADI?",
 "resposta": "Os legitimados especiais: Mesa de Assembleia Legislativa ou da Câmara Legislativa do DF, Governador de Estado ou do DF e confederação sindical ou entidade de classe de âmbito nacional (CF, art. 103, IV, V e IX).",
 "base": "CF, art. 103"
+},
+{
+"enunciado": "Lei municipal fixou tempo máximo de espera em filas de agências bancárias. É constitucional?",
+"resposta": "Sim. Trata-se de assunto de interesse local e de proteção ao consumidor. Já a fixação do horário de funcionamento bancário é competência da União.",
+"base": "CF, art. 30, I; STF, Tema 272; Súmula 19 do STJ"
+},
+{
+"enunciado": "Deputado estadual pode ser preso preventivamente?",
+"resposta": "Não. Desde a expedição do diploma, só pode ser preso em flagrante de crime inafiançável, e a Assembleia Legislativa decidirá sobre a prisão. As imunidades dos deputados federais aplicam-se aos estaduais.",
+"base": "CF, arts. 27, §1º, e 53, §2º"
+},
+{
+"enunciado": "CPI estadual pode determinar interceptação telefônica?",
+"resposta": "Não. A interceptação está sob reserva de jurisdição. A CPI pode quebrar sigilos bancário, fiscal e de dados telefônicos, com fundamentação.",
+"base": "CF, arts. 5º, XII, e 58, §3º; STF, ACO 730"
+},
+{
+"enunciado": "Emenda constitucional pode ser declarada inconstitucional?",
+"resposta": "Sim, se violar as limitações formais ou materiais ao poder de reforma, como as cláusulas pétreas.",
+"base": "CF, art. 60, §§2º e 4º"
+},
+{
+"enunciado": "Projeto de lei de iniciativa parlamentar criou cargos no Executivo e foi sancionado pelo governador. A sanção supre o vício de iniciativa?",
+"resposta": "Não. A sanção não convalida o vício de iniciativa, e a lei é formalmente inconstitucional.",
+"base": "CF, art. 61, §1º, II, a; jurisprudência do STF"
+},
+{
+"enunciado": "Medida provisória pode criar novo tipo penal?",
+"resposta": "Não. É vedada a edição de medida provisória sobre direito penal, processual penal e processual civil.",
+"base": "CF, art. 62, §1º, I, b"
+},
+{
+"enunciado": "Quais os efeitos da decisão de mérito em ADI?",
+"resposta": "Eficácia contra todos (erga omnes), efeito vinculante para o Judiciário e a Administração e, em regra, efeitos retroativos (ex tunc), admitida a modulação por 2/3 dos ministros.",
+"base": "CF, art. 102, §2º; Lei 9.868/1999, arts. 27 e 28"
+},
+{
+"enunciado": "Cabe reclamação ao STF contra ato administrativo que contraria súmula vinculante?",
+"resposta": "Sim, mas só depois de esgotadas as vias administrativas.",
+"base": "CF, art. 103-A, §3º; Lei 11.417/2006, art. 7º, §1º"
+},
+{
+"enunciado": "Tratado de direitos humanos aprovado pelo rito comum tem qual hierarquia?",
+"resposta": "Status supralegal: está abaixo da Constituição e acima das leis ordinárias.",
+"base": "CF, art. 5º, §§2º e 3º; STF, RE 466.343"
+},
+{
+"enunciado": "Estado-membro pode legislar sobre direito do trabalho para fixar piso salarial regional?",
+"resposta": "Sim, se autorizado por lei complementar federal, que pode delegar aos estados questões específicas das matérias privativas da União. A LC 103/2000 autoriza a instituição de piso salarial estadual.",
+"base": "CF, art. 22, I e parágrafo único; LC 103/2000"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"Emendas recentes: EC 132/2023 (reforma tributária) alterou o sistema tributário constitucional.",
+"Acompanhe teses de repercussão geral do STF — a FGV costuma cobrar julgados consolidados."
+],
+"simulados": [
+{
 "titulo": "Lei estadual que invade competência da União",
 "enunciado": "O Estado Z editou lei disciplinando regras de trânsito e criando novas infrações e multas para condutores em rodovias estaduais. A Confederação Nacional dos Transportes, entidade sindical de grau superior, pretende questionar a lei no STF, que está gerando autuações em massa. Elabore a peça cabível.",
 "peca": "Ação direta de inconstitucionalidade com pedido de medida cautelar",
@@ -615,9 +1024,123 @@
 }
 ]
 },
-"atualizacoes": [
-"Emendas recentes: EC 132/2023 (reforma tributária) alterou o sistema tributário constitucional.",
-"Acompanhe teses de repercussão geral do STF — a FGV costuma cobrar julgados consolidados."
+{
+"titulo": "Lei municipal anterior a 1988",
+"enunciado": "Lei do Município X, de 1985, ainda aplicada, proíbe a realização de cultos religiosos e reuniões em praças públicas. O Partido Y, com representação no Congresso Nacional, quer afastar a norma com eficácia geral e vinculante. Elabore a peça.",
+"peca": "Arguição de descumprimento de preceito fundamental com pedido de liminar",
+"itens": [
+{
+"criterio": "Endereçamento ao Supremo Tribunal Federal",
+"pontos": 0.4
+},
+{
+"criterio": "Legitimidade ativa do partido com representação no Congresso (Lei 9.882, art. 2º, I; CF, art. 103, VIII)",
+"pontos": 0.5
+},
+{
+"criterio": "Objeto: lei municipal pré-constitucional, que não pode ser objeto de ADI",
+"pontos": 0.6
+},
+{
+"criterio": "Subsidiariedade: inexistência de outro meio eficaz (Lei 9.882, art. 4º, §1º)",
+"pontos": 0.6
+},
+{
+"criterio": "Preceitos violados: liberdade religiosa e de reunião (CF, art. 5º, VI e XVI), com fundamentação",
+"pontos": 1.0
+},
+{
+"criterio": "Pedido de liminar (Lei 9.882, art. 5º)",
+"pontos": 0.6
+},
+{
+"criterio": "Pedidos: informações, AGU e PGR, declaração de não recepção com eficácia erga omnes e vinculante",
+"pontos": 0.8
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Acesso negado a dados pessoais",
+"enunciado": "Rita pediu ao órgão federal Z acesso às informações registradas a seu respeito em cadastro usado para negar sua habilitação em programa público. O pedido foi indeferido por escrito há 20 dias, sem justificativa. Elabore a peça.",
+"peca": "Habeas data",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo federal (CF, art. 109, VIII)",
+"pontos": 0.5
+},
+{
+"criterio": "Impetrante e autoridade coatora",
+"pontos": 0.4
+},
+{
+"criterio": "Cabimento: conhecimento de informações relativas à pessoa do impetrante (CF, art. 5º, LXXII, a)",
+"pontos": 0.8
+},
+{
+"criterio": "Prova da recusa administrativa (Lei 9.507, art. 8º, parágrafo único; Súmula 2 do STJ)",
+"pontos": 0.8
+},
+{
+"criterio": "Direito à proteção de dados pessoais e à autodeterminação informativa (CF, art. 5º, LXXIX)",
+"pontos": 0.6
+},
+{
+"criterio": "Pedidos: notificação, oitiva do MP e procedência para apresentação das informações",
+"pontos": 0.9
+},
+{
+"criterio": "Gratuidade da ação (CF, art. 5º, LXXVII)",
+"pontos": 0.5
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Resolução que proíbe professores de criticar o governo",
+"enunciado": "Resolução do Secretário Estadual de Educação, publicada há 30 dias, proíbe professores da rede pública de publicar, em redes sociais pessoais, críticas à política educacional, sob pena de processo disciplinar. A Associação dos Professores, constituída há 3 anos, quer proteger todos os associados. Pela Constituição do Estado, secretários são julgados em mandado de segurança pelo TJ. Elabore a peça.",
+"peca": "Mandado de segurança coletivo com pedido liminar",
+"itens": [
+{
+"criterio": "Endereçamento ao Tribunal de Justiça, conforme a Constituição Estadual",
+"pontos": 0.5
+},
+{
+"criterio": "Legitimidade da associação constituída há mais de 1 ano, dispensada autorização dos associados (Lei 12.016, art. 21; Súmula 629 do STF)",
+"pontos": 0.8
+},
+{
+"criterio": "Autoridade coatora e pessoa jurídica a que se vincula",
+"pontos": 0.3
+},
+{
+"criterio": "Tempestividade: 120 dias (Lei 12.016, art. 23)",
+"pontos": 0.3
+},
+{
+"criterio": "Direito líquido e certo: liberdade de expressão e vedação à censura (CF, arts. 5º, IV e IX, e 220)",
+"pontos": 1.0
+},
+{
+"criterio": "Liminar, com oitiva prévia do representante judicial em 72 horas (Lei 12.016, arts. 7º, III, e 22, §2º)",
+"pontos": 0.7
+},
+{
+"criterio": "Pedidos: notificação, ciência ao órgão de representação, MP e concessão da segurança",
+"pontos": 0.9
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 },
 {
@@ -765,9 +1288,64 @@
 "enunciado": "O portador de cheque prescrito há 3 anos para a execução quer cobrá-lo. Qual a via?",
 "resposta": "Ação monitória, no prazo de 5 anos contados do dia seguinte à data de emissão estampada na cártula (Súmula 503 STJ), dispensada a menção ao negócio jurídico subjacente (Súmula 531 STJ).",
 "base": "CPC 700; Súmulas 503 e 531 STJ"
+},
+{
+"enunciado": "Sócio de sociedade limitada responde com seu patrimônio pelas dívidas da sociedade?",
+"resposta": "Em regra não. A responsabilidade de cada sócio é restrita ao valor de suas quotas, mas todos respondem solidariamente pela integralização do capital social.",
+"base": "CC, art. 1.052"
+},
+{
+"enunciado": "A simples insolvência da sociedade autoriza a desconsideração da personalidade jurídica?",
+"resposta": "Não. No Código Civil, exige-se abuso da personalidade, caracterizado por desvio de finalidade ou confusão patrimonial (teoria maior).",
+"base": "CC, art. 50"
+},
+{
+"enunciado": "É possível constituir sociedade limitada com um único sócio?",
+"resposta": "Sim. A sociedade limitada pode ser constituída por uma ou mais pessoas.",
+"base": "CC, art. 1.052, §1º"
+},
+{
+"enunciado": "Em que prazo a recuperação judicial deve pagar os créditos trabalhistas?",
+"resposta": "Em até 1 ano, contado da aprovação do plano, admitida a extensão para 2 anos se cumpridos os requisitos legais (garantias, aprovação pelos credores e pagamento integral).",
+"base": "Lei 11.101/2005, art. 54"
+},
+{
+"enunciado": "Qual a diferença de alcance entre a proteção ao nome empresarial e à marca?",
+"resposta": "O nome empresarial é protegido pelo registro na Junta Comercial, no âmbito do respectivo estado (ou nacionalmente, mediante registro em todas as Juntas). A marca é protegida em todo o território nacional pelo registro no INPI, no ramo de atividade.",
+"base": "CC, art. 1.166; Lei 9.279/1996, art. 129"
+},
+{
+"enunciado": "Duplicata sem aceite pode ser executada?",
+"resposta": "Sim, se protestada, acompanhada de documento que comprove a entrega da mercadoria ou a prestação do serviço e não tiver havido recusa justificada do aceite.",
+"base": "Lei 5.474/1968, art. 15, II"
+},
+{
+"enunciado": "Qual o prazo de prescrição da execução de nota promissória contra o emitente?",
+"resposta": "Três anos, contados do vencimento.",
+"base": "Lei Uniforme de Genebra, arts. 70 e 77"
+},
+{
+"enunciado": "O produtor rural é obrigado a registrar-se na Junta Comercial?",
+"resposta": "Não. O registro é facultativo; feito, ele passa a ser equiparado ao empresário sujeito a registro.",
+"base": "CC, art. 971"
+},
+{
+"enunciado": "Qual o requisito temporal para requerer recuperação judicial?",
+"resposta": "Exercer regularmente as atividades há mais de 2 anos, além de não ser falido e não ter obtido recuperação judicial nos últimos 5 anos, entre outros requisitos.",
+"base": "Lei 11.101/2005, art. 48"
+},
+{
+"enunciado": "Na falência, os créditos trabalhistas têm preferência ilimitada?",
+"resposta": "Não. Têm preferência até 150 salários mínimos por credor, juntamente com os decorrentes de acidente de trabalho; o excedente é classificado como quirografário.",
+"base": "Lei 11.101/2005, art. 83, I e VI"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"Lei 14.112/2020 — financiamento DIP, plano alternativo dos credores, recuperação de produtor rural, insolvência transnacional.",
+"Súmulas 503 e 531 STJ — monitória de cheque."
+],
+"simulados": [
+{
 "titulo": "Pedido de recuperação judicial",
 "enunciado": "A Indústria Gama Ltda., que atua regularmente há 8 anos em Belo Horizonte/MG, enfrenta crise pela perda de seu principal cliente. Nunca requereu recuperação judicial nem foi falida, e seus sócios jamais foram condenados por crime falimentar. Possui 120 empregados e dívidas com fornecedores e bancos, com várias execuções em curso. Os sócios desejam reestruturar as dívidas e manter a atividade. Elabore a peça cabível.",
 "peca": "Petição inicial de recuperação judicial",
@@ -806,9 +1384,127 @@
 }
 ]
 },
-"atualizacoes": [
-"Lei 14.112/2020 — financiamento DIP, plano alternativo dos credores, recuperação de produtor rural, insolvência transnacional.",
-"Súmulas 503 e 531 STJ — monitória de cheque."
+{
+"titulo": "Cheque sem fundos",
+"enunciado": "Marcos recebeu cheque de R$ 12 mil emitido por Júlia, apresentou-o 10 dias depois (mesma praça) e ele foi devolvido por insuficiência de fundos. Passaram-se 4 meses desde a apresentação. Elabore a medida judicial mais eficaz para receber o valor.",
+"peca": "Ação de execução de título extrajudicial",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo cível competente",
+"pontos": 0.4
+},
+{
+"criterio": "Qualificação de exequente e executada",
+"pontos": 0.3
+},
+{
+"criterio": "Título executivo extrajudicial: cheque, obrigação certa, líquida e exigível (CPC, arts. 783 e 784, I)",
+"pontos": 0.9
+},
+{
+"criterio": "Prazo de 6 meses após o fim do prazo de apresentação respeitado (Lei 7.357, art. 59)",
+"pontos": 0.8
+},
+{
+"criterio": "Demonstrativo do débito atualizado (CPC, art. 798, I, b)",
+"pontos": 0.6
+},
+{
+"criterio": "Juros e correção a partir da apresentação (Lei 7.357, art. 52)",
+"pontos": 0.4
+},
+{
+"criterio": "Pedidos: citação para pagar em 3 dias, penhora e honorários (CPC, arts. 827 e 829)",
+"pontos": 0.8
+},
+{
+"criterio": "Valor da causa",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Sócio quer sair da sociedade limitada",
+"enunciado": "Renato é sócio de Beta Ltda., constituída por prazo indeterminado. Notificou a sociedade e os demais sócios, há 4 meses, de que se retiraria, mas eles se recusam a apurar e pagar seus haveres. O contrato social é omisso sobre o critério de apuração. Elabore a peça.",
+"peca": "Ação de dissolução parcial de sociedade (CPC, arts. 599 e seguintes)",
+"itens": [
+{
+"criterio": "Endereçamento à vara cível ou empresarial do foro da sede",
+"pontos": 0.4
+},
+{
+"criterio": "Citação da sociedade e dos sócios (CPC, art. 601)",
+"pontos": 0.7
+},
+{
+"criterio": "Direito de retirada em sociedade por prazo indeterminado, com notificação de 60 dias (CC, art. 1.029)",
+"pontos": 1.0
+},
+{
+"criterio": "Apuração de haveres pelo balanço de determinação, na omissão do contrato (CPC, arts. 604 e 606)",
+"pontos": 0.9
+},
+{
+"criterio": "Data da resolução: 60º dia após o recebimento da notificação (CPC, art. 605, II)",
+"pontos": 0.5
+},
+{
+"criterio": "Pedidos: dissolução parcial, apuração e pagamento dos haveres, custas e honorários",
+"pontos": 0.7
+},
+{
+"criterio": "Valor da causa",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Pedido de falência abaixo do limite legal",
+"enunciado": "Gama Comércio Ltda. foi citada em pedido de falência proposto por um único credor, com base em duplicata protestada de R$ 25 mil, valor inferior a 40 salários mínimos. A empresa está em dia com os demais credores e quer evitar o risco da decretação. Elabore a peça.",
+"peca": "Contestação ao pedido de falência, com depósito elisivo",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo da falência",
+"pontos": 0.3
+},
+{
+"criterio": "Tempestividade: 10 dias (Lei 11.101, art. 98)",
+"pontos": 0.5
+},
+{
+"criterio": "Impontualidade só autoriza a falência acima de 40 salários mínimos (Lei 11.101, art. 94, I)",
+"pontos": 1.2
+},
+{
+"criterio": "Depósito elisivo do valor total com correção, juros e honorários (Lei 11.101, art. 98, parágrafo único)",
+"pontos": 0.9
+},
+{
+"criterio": "Demais defesas cabíveis (Lei 11.101, art. 96)",
+"pontos": 0.4
+},
+{
+"criterio": "Pedidos: improcedência e, se for o caso, levantamento do depósito",
+"pontos": 0.8
+},
+{
+"criterio": "Protesto por provas",
+"pontos": 0.4
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 },
 {
@@ -973,9 +1669,64 @@
 "enunciado": "Pronunciado por homicídio qualificado, o réu deseja recorrer. Qual o recurso cabível e seu prazo?",
 "resposta": "Recurso em sentido estrito (CPP, art. 581, IV), no prazo de 5 dias para interposição (CPP, art. 586) e 2 dias para razões (CPP, art. 588), buscando impronúncia, absolvição sumária ou desclassificação.",
 "base": "CPP, arts. 581, IV, 586 e 588"
+},
+{
+"enunciado": "O princípio da insignificância pode ser aplicado a réu reincidente?",
+"resposta": "A reincidência não impede, por si só, a aplicação; o STF analisa caso a caso, com base nos vetores: mínima ofensividade, nenhuma periculosidade social, reduzido grau de reprovabilidade e inexpressividade da lesão.",
+"base": "STF, HC 123.108"
+},
+{
+"enunciado": "Roubo praticado com arma de brinquedo tem a pena aumentada?",
+"resposta": "Não incide a majorante do emprego de arma, porque o simulacro não tem potencial lesivo; ele serve apenas para caracterizar a grave ameaça.",
+"base": "CP, art. 157, §2º-A, I; cancelamento da Súmula 174 do STJ"
+},
+{
+"enunciado": "Quais os requisitos do crime continuado?",
+"resposta": "Crimes da mesma espécie, praticados em condições semelhantes de tempo, lugar e modo de execução, de modo que os subsequentes pareçam continuação do primeiro. Aplica-se a pena de um só, aumentada de 1/6 a 2/3.",
+"base": "CP, art. 71"
+},
+{
+"enunciado": "Réu tinha 19 anos na data do fato. Isso interfere na prescrição?",
+"resposta": "Sim. O prazo prescricional é reduzido pela metade para quem era menor de 21 anos ao tempo do crime.",
+"base": "CP, art. 115"
+},
+{
+"enunciado": "Quais os requisitos do acordo de não persecução penal?",
+"resposta": "Confissão formal e circunstanciada, infração sem violência ou grave ameaça, pena mínima inferior a 4 anos e suficiência da medida. Não cabe, entre outras hipóteses, em crimes de violência doméstica ou contra a mulher por razões da condição do sexo feminino.",
+"base": "CPP, art. 28-A"
+},
+{
+"enunciado": "O juiz pode decretar prisão preventiva de ofício?",
+"resposta": "Não. Após a Lei 13.964/2019, a preventiva depende de requerimento do Ministério Público, do querelante, do assistente ou de representação da autoridade policial.",
+"base": "CPP, art. 311"
+},
+{
+"enunciado": "Qual o recurso cabível contra a decisão de pronúncia e seu prazo?",
+"resposta": "Recurso em sentido estrito, no prazo de 5 dias.",
+"base": "CPP, arts. 581, IV, e 586"
+},
+{
+"enunciado": "Condenação anterior cuja pena foi extinta há 6 anos gera reincidência?",
+"resposta": "Não. Decorridos mais de 5 anos entre a extinção da pena e a nova infração, a condenação anterior não prevalece para efeito de reincidência (período depurador), embora possa ser considerada como maus antecedentes, segundo o STF.",
+"base": "CP, art. 64, I; STF, Tema 150"
+},
+{
+"enunciado": "Lei nova mais benéfica pode ser aplicada após o trânsito em julgado? Quem aplica?",
+"resposta": "Sim, a lei posterior mais favorável retroage mesmo após o trânsito em julgado, e a aplicação compete ao juízo da execução.",
+"base": "CP, art. 2º, parágrafo único; Súmula 611 do STF"
+},
+{
+"enunciado": "Quais os requisitos da interceptação telefônica?",
+"resposta": "Ordem judicial; indícios razoáveis de autoria ou participação; impossibilidade de obter a prova por outros meios; e crime punido com reclusão. O prazo é de 15 dias, renovável se comprovada a indispensabilidade.",
+"base": "Lei 9.296/1996, arts. 2º e 5º"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"Lei 14.994/2024 — feminicídio como crime autônomo (CP, art. 121-A), pena de 20 a 40 anos, e aumento de penas em crimes contra a mulher.",
+"Pacote Anticrime (Lei 13.964/2019) — ANPP (CPP 28-A), juiz das garantias (constitucionalidade decidida pelo STF nas ADIs 6298 e outras) e novas frações de progressão (LEP 112)."
+],
+"simulados": [
+{
 "titulo": "Furto de pequeno valor — resposta à acusação",
 "enunciado": "Carlos, primário e de bons antecedentes, foi denunciado por furto simples (CP, art. 155) por ter subtraído duas barras de chocolate, avaliadas em R$ 12,00, de um supermercado; os bens foram restituídos imediatamente. A denúncia foi recebida e Carlos foi citado hoje. Como advogado(a), elabore a peça cabível.",
 "peca": "Resposta à acusação (CPP, arts. 396 e 396-A) com pedido de absolvição sumária",
@@ -1014,9 +1765,127 @@
 }
 ]
 },
-"atualizacoes": [
-"Lei 14.994/2024 — feminicídio como crime autônomo (CP, art. 121-A), pena de 20 a 40 anos, e aumento de penas em crimes contra a mulher.",
-"Pacote Anticrime (Lei 13.964/2019) — ANPP (CPP 28-A), juiz das garantias (constitucionalidade decidida pelo STF nas ADIs 6298 e outras) e novas frações de progressão (LEP 112)."
+{
+"titulo": "Reconhecimento fotográfico irregular",
+"enunciado": "Diego responde por roubo. A única prova é o reconhecimento feito pela vítima na delegacia, a partir de uma única foto de Diego exibida pelo policial. Em juízo, a vítima disse não ter certeza. Encerrada a instrução, o juiz abriu prazo para manifestação escrita da defesa. Elabore a peça.",
+"peca": "Memoriais (alegações finais por escrito)",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo da Vara Criminal",
+"pontos": 0.3
+},
+{
+"criterio": "Tempestividade: 5 dias (CPP, art. 403, §3º)",
+"pontos": 0.3
+},
+{
+"criterio": "Nulidade do reconhecimento feito sem as formalidades do art. 226 do CPP (STJ, HC 598.886)",
+"pontos": 1.2
+},
+{
+"criterio": "Condenação não pode fundar-se exclusivamente em elementos do inquérito (CPP, art. 155)",
+"pontos": 0.8
+},
+{
+"criterio": "In dubio pro reo e absolvição (CPP, art. 386, VII)",
+"pontos": 0.9
+},
+{
+"criterio": "Subsidiariamente: pena-base no mínimo e regime mais brando",
+"pontos": 0.6
+},
+{
+"criterio": "Pedidos",
+"pontos": 0.4
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Preventiva por furto simples",
+"enunciado": "Caio, primário, foi preso em flagrante por furto simples de um celular. Na audiência de custódia, o juiz converteu o flagrante em preventiva \"diante da gravidade do crime e da intranquilidade social\", sem outros fundamentos. Elabore a medida mais rápida para soltá-lo.",
+"peca": "Habeas corpus com pedido liminar",
+"itens": [
+{
+"criterio": "Endereçamento ao Tribunal de Justiça",
+"pontos": 0.5
+},
+{
+"criterio": "Impetrante, paciente e autoridade coatora (juiz)",
+"pontos": 0.4
+},
+{
+"criterio": "Cabimento (CF, art. 5º, LXVIII; CPP, arts. 647 e 648, I)",
+"pontos": 0.5
+},
+{
+"criterio": "Falta de fundamentação concreta; gravidade abstrata não basta (CPP, arts. 312 e 315, §2º)",
+"pontos": 1.0
+},
+{
+"criterio": "Pena máxima não superior a 4 anos: preventiva incabível (CPP, art. 313, I)",
+"pontos": 0.9
+},
+{
+"criterio": "Subsidiariamente, cautelares diversas (CPP, art. 319)",
+"pontos": 0.5
+},
+{
+"criterio": "Pedido liminar",
+"pontos": 0.4
+},
+{
+"criterio": "Pedidos: concessão da ordem e expedição de alvará de soltura",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Tráfico com pequena quantidade",
+"enunciado": "Bruno, primário, de bons antecedentes, sem indícios de integrar organização criminosa, foi condenado por tráfico por portar 20 g de maconha. O juiz fixou a pena-base acima do mínimo sem fundamentar, negou a minorante do art. 33, §4º, da Lei 11.343/2006 e impôs regime fechado por se tratar de crime hediondo. A sentença foi publicada ontem. Elabore a peça.",
+"peca": "Apelação (CPP, art. 593, I), com razões",
+"itens": [
+{
+"criterio": "Interposição ao juízo de 1º grau em 5 dias",
+"pontos": 0.5
+},
+{
+"criterio": "Razões ao Tribunal de Justiça em 8 dias",
+"pontos": 0.3
+},
+{
+"criterio": "Aplicação do tráfico privilegiado (Lei 11.343, art. 33, §4º)",
+"pontos": 1.0
+},
+{
+"criterio": "Pena-base no mínimo: ausência de fundamentação (CP, art. 59)",
+"pontos": 0.6
+},
+{
+"criterio": "Tráfico privilegiado não é equiparado a hediondo (LEP, art. 112, §5º)",
+"pontos": 0.6
+},
+{
+"criterio": "Regime inicial aberto e substituição por restritivas de direitos (CP, arts. 33 e 44; Súmula 719 do STF)",
+"pontos": 0.8
+},
+{
+"criterio": "Pedidos: conhecimento e provimento",
+"pontos": 0.7
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 },
 {
@@ -1164,9 +2033,65 @@
 "enunciado": "Na execução trabalhista, o executado garantiu o juízo e quer alegar que já pagou parte da dívida. Qual a medida e o prazo?",
 "resposta": "Embargos à execução, em 5 dias contados da garantia da execução ou da penhora (CLT, art. 884), alegando quitação parcial e excesso de execução.",
 "base": "CLT, art. 884"
+},
+{
+"enunciado": "O tempo gasto pelo empregado no transporte fornecido pela empresa até o local de trabalho é computado na jornada?",
+"resposta": "Não. Após a Reforma Trabalhista, o tempo de deslocamento até a efetiva ocupação do posto não integra a jornada, por não ser tempo à disposição do empregador.",
+"base": "CLT, art. 58, §2º"
+},
+{
+"enunciado": "Como é paga a supressão parcial do intervalo intrajornada?",
+"resposta": "Paga-se apenas o período suprimido, com acréscimo de 50%, e a parcela tem natureza indenizatória.",
+"base": "CLT, art. 71, §4º"
+},
+{
+"enunciado": "Quando se presume o abandono de emprego após o fim de benefício previdenciário?",
+"resposta": "Quando o empregado não retorna ao serviço nem justifica a ausência em 30 dias após a cessação do benefício.",
+"base": "Súmula 32 do TST"
+},
+{
+"enunciado": "Quais os efeitos da extinção do contrato por acordo entre empregado e empregador?",
+"resposta": "Metade do aviso prévio indenizado e da multa do FGTS (20%), demais verbas integrais, saque de até 80% do FGTS e sem direito ao seguro-desemprego.",
+"base": "CLT, art. 484-A"
+},
+{
+"enunciado": "Quais os requisitos da equiparação salarial?",
+"resposta": "Identidade de função, trabalho de igual valor, mesmo empregador e mesmo estabelecimento, diferença de tempo de serviço para o empregador não superior a 4 anos e na função não superior a 2 anos.",
+"base": "CLT, art. 461"
+},
+{
+"enunciado": "Quais os prazos prescricionais trabalhistas?",
+"resposta": "Dois anos após a extinção do contrato para ajuizar a ação, podendo cobrar os últimos 5 anos contados do ajuizamento.",
+"base": "CF, art. 7º, XXIX"
+},
+{
+"enunciado": "Qual o requisito específico de admissibilidade do recurso de revista introduzido pela Reforma?",
+"resposta": "A transcendência da causa, com reflexos de natureza econômica, política, social ou jurídica.",
+"base": "CLT, art. 896-A"
+},
+{
+"enunciado": "Quem está isento do depósito recursal?",
+"resposta": "Os beneficiários da justiça gratuita, as entidades filantrópicas e as empresas em recuperação judicial. Entidades sem fins lucrativos, empregadores domésticos, microempreendedores individuais, microempresas e empresas de pequeno porte pagam pela metade.",
+"base": "CLT, art. 899, §§9º e 10"
+},
+{
+"enunciado": "A Administração Pública responde automaticamente pelas dívidas trabalhistas da empresa terceirizada?",
+"resposta": "Não. A responsabilidade subsidiária exige prova de falha na fiscalização do contrato, cujo ônus é do autor.",
+"base": "Lei 14.133/2021, art. 121; STF, Tema 1.118"
+},
+{
+"enunciado": "Os parâmetros de indenização por dano extrapatrimonial do art. 223-G da CLT são teto rígido?",
+"resposta": "Não. O STF entendeu que os critérios são orientativos, podendo o juiz fixar valores superiores, com fundamentação.",
+"base": "CLT, art. 223-G; STF, ADIs 6.050, 6.069 e 6.082"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"Reforma Trabalhista (Lei 13.467/2017): pedidos líquidos, honorários sucumbenciais, intervalo com natureza indenizatória.",
+"STF, ADI 5766: inconstitucional a cobrança de honorários do beneficiário da justiça gratuita com créditos obtidos no processo.",
+"Tema 1046 (STF): validade de normas coletivas que limitam direitos não absolutamente indisponíveis."
+],
+"simulados": [
+{
 "titulo": "Horas extras e verbas rescisórias",
 "enunciado": "Pedro trabalhou para a Comercial Beta Ltda. de 01/02/2022 a 15/09/2025 como vendedor, com salário de R$ 3.000,00, das 8h às 19h, de segunda a sexta, com 30 minutos de intervalo. Foi dispensado sem justa causa e não recebeu as verbas rescisórias nem as guias do FGTS. Elabore a peça cabível em defesa de Pedro.",
 "peca": "Reclamação trabalhista (CLT, art. 840, § 1º)",
@@ -1205,10 +2130,127 @@
 }
 ]
 },
-"atualizacoes": [
-"Reforma Trabalhista (Lei 13.467/2017): pedidos líquidos, honorários sucumbenciais, intervalo com natureza indenizatória.",
-"STF, ADI 5766: inconstitucional a cobrança de honorários do beneficiário da justiça gratuita com créditos obtidos no processo.",
-"Tema 1046 (STF): validade de normas coletivas que limitam direitos não absolutamente indisponíveis."
+{
+"titulo": "Gerente pede horas extras",
+"enunciado": "Sérgio, gerente de loja com poderes de admitir e dispensar empregados e gratificação de função de 50% do salário, ajuizou reclamação pedindo horas extras de todo o contrato, de 8 anos. Você foi contratado pela empresa. Elabore a peça.",
+"peca": "Contestação trabalhista",
+"itens": [
+{
+"criterio": "Endereçamento à Vara do Trabalho e identificação do processo",
+"pontos": 0.3
+},
+{
+"criterio": "Prescrição quinquenal das parcelas anteriores aos 5 anos do ajuizamento (CF, art. 7º, XXIX; Súmula 308 do TST)",
+"pontos": 0.8
+},
+{
+"criterio": "Cargo de gestão excluído do controle de jornada, com gratificação de ao menos 40% (CLT, art. 62, II e parágrafo único)",
+"pontos": 1.2
+},
+{
+"criterio": "Impugnação especificada e ônus da prova (CLT, art. 818)",
+"pontos": 0.6
+},
+{
+"criterio": "Impugnação dos reflexos",
+"pontos": 0.4
+},
+{
+"criterio": "Compensação ou dedução de valores pagos",
+"pontos": 0.3
+},
+{
+"criterio": "Honorários de sucumbência (CLT, art. 791-A)",
+"pontos": 0.4
+},
+{
+"criterio": "Pedidos: improcedência e provas",
+"pontos": 0.5
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Gestante dispensada",
+"enunciado": "Carla foi dispensada sem justa causa e descobriu depois que já estava grávida na data da dispensa. A sentença negou a estabilidade porque o empregador desconhecia a gravidez. Carla é beneficiária da justiça gratuita. A sentença foi publicada ontem. Elabore a peça.",
+"peca": "Recurso ordinário (CLT, art. 895, I)",
+"itens": [
+{
+"criterio": "Interposição ao juízo de 1º grau e razões ao TRT",
+"pontos": 0.5
+},
+{
+"criterio": "Tempestividade: 8 dias",
+"pontos": 0.4
+},
+{
+"criterio": "Preparo: isenção de custas pela gratuidade; depósito recursal não é exigido da empregada",
+"pontos": 0.3
+},
+{
+"criterio": "Estabilidade desde a confirmação da gravidez; basta a gravidez anterior à dispensa, sendo irrelevante o desconhecimento (ADCT, art. 10, II, b; Súmula 244, I, do TST; STF, Tema 497)",
+"pontos": 1.4
+},
+{
+"criterio": "Reintegração ou indenização substitutiva (Súmula 244, II, e Súmula 396 do TST)",
+"pontos": 0.9
+},
+{
+"criterio": "Pedidos: provimento e reforma da sentença",
+"pontos": 0.6
+},
+{
+"criterio": "Honorários de sucumbência",
+"pontos": 0.4
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Execução com valor já pago",
+"enunciado": "Na execução trabalhista contra a Delta S.A., o juízo foi garantido por depósito, do qual a empresa foi intimada há 3 dias. A empresa já havia pago metade do crédito por acordo parcial homologado, valor que não foi abatido na conta. Elabore a peça.",
+"peca": "Embargos à execução (CLT, art. 884)",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo da execução",
+"pontos": 0.3
+},
+{
+"criterio": "Tempestividade: 5 dias após a garantia (CLT, art. 884)",
+"pontos": 0.6
+},
+{
+"criterio": "Garantia do juízo comprovada",
+"pontos": 0.5
+},
+{
+"criterio": "Quitação parcial comprovada como matéria dos embargos (CLT, art. 884, §1º)",
+"pontos": 1.2
+},
+{
+"criterio": "Excesso de execução e impugnação dos cálculos, observada a preclusão do art. 879, §2º",
+"pontos": 0.8
+},
+{
+"criterio": "Pedidos: procedência e liberação do valor excedente",
+"pontos": 0.6
+},
+{
+"criterio": "Protesto por provas",
+"pontos": 0.5
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 },
 {
@@ -1357,9 +2399,64 @@
 "enunciado": "Em 2026, quais tributos sobre consumo estão em transição por força da reforma tributária?",
 "resposta": "A EC 132/2023 criou a CBS (federal) e o IBS (estadual/municipal), que substituirão PIS, Cofins, ICMS e ISS. A LC 214/2025 regulamentou o modelo, prevendo 2026 como ano de teste com alíquotas reduzidas (CBS 0,9% e IBS 0,1%), compensáveis, com extinção do PIS/Cofins a partir de 2027 e transição do ICMS/ISS até 2033.",
 "base": "EC 132/2023; LC 214/2025"
+},
+{
+"enunciado": "Decreto aumentou a alíquota do IPI em março. Quando pode ser cobrada?",
+"resposta": "O IPI é exceção à anterioridade do exercício, mas respeita a noventena: a cobrança é possível após 90 dias da publicação.",
+"base": "CF, arts. 150, §1º, e 153, §1º"
+},
+{
+"enunciado": "O simples inadimplemento do tributo gera responsabilidade do sócio-gerente?",
+"resposta": "Não. A responsabilidade pessoal exige excesso de poderes ou infração de lei, contrato social ou estatuto; a dissolução irregular da empresa presume essa infração.",
+"base": "CTN, art. 135, III; Súmulas 430 e 435 do STJ"
+},
+{
+"enunciado": "Imóvel de igreja alugado a terceiros tem imunidade de IPTU?",
+"resposta": "Sim, desde que o valor dos aluguéis seja aplicado nas atividades essenciais da entidade.",
+"base": "CF, art. 150, VI, b, e §4º; Súmula Vinculante 52"
+},
+{
+"enunciado": "Contribuinte declarou o tributo, mas pagou com atraso. Pode invocar a denúncia espontânea para afastar a multa?",
+"resposta": "Não. A denúncia espontânea não se aplica a tributos sujeitos a lançamento por homologação regularmente declarados e pagos a destempo.",
+"base": "CTN, art. 138; Súmula 360 do STJ"
+},
+{
+"enunciado": "Quando o contribuinte tem direito à certidão positiva com efeitos de negativa?",
+"resposta": "Quando há créditos não vencidos, em curso de cobrança executiva com penhora efetivada, ou com exigibilidade suspensa.",
+"base": "CTN, art. 206"
+},
+{
+"enunciado": "Qual o efeito do parcelamento sobre a exigibilidade e a prescrição?",
+"resposta": "Suspende a exigibilidade do crédito e interrompe a prescrição, por ser ato inequívoco de reconhecimento do débito.",
+"base": "CTN, arts. 151, VI, e 174, parágrafo único, IV"
+},
+{
+"enunciado": "Taxa pode adotar elementos da base de cálculo de um imposto?",
+"resposta": "Não pode ter base de cálculo própria de imposto, mas pode adotar um ou mais elementos dela, desde que não haja identidade integral.",
+"base": "CF, art. 145, §2º; Súmula Vinculante 29"
+},
+{
+"enunciado": "Município cobrou contribuição de melhoria por asfaltamento que não valorizou o imóvel. É devida?",
+"resposta": "Não. O fato gerador é a valorização imobiliária decorrente da obra pública; sem valorização, não há contribuição.",
+"base": "CF, art. 145, III; CTN, art. 81"
+},
+{
+"enunciado": "Em que casos cabe exceção de pré-executividade na execução fiscal?",
+"resposta": "Para matérias conhecíveis de ofício que não demandem dilação probatória, como prescrição demonstrada por documentos.",
+"base": "Súmula 393 do STJ"
+},
+{
+"enunciado": "A autoridade pode revisar lançamento para aplicar novo critério jurídico a fato gerador anterior?",
+"resposta": "Não. A modificação de critério jurídico só vale para fatos geradores posteriores à sua introdução, em relação ao mesmo sujeito passivo.",
+"base": "CTN, art. 146"
 }
 ],
-"simulado": {
+"atualizacoes": [
+"EC 132/2023 e LC 214/2025: IBS, CBS e Imposto Seletivo; 2026 como ano de teste.",
+"Súmula Vinculante 41 (serviço de iluminação pública não pode ser remunerado por taxa) e CF 149-A (COSIP)."
+],
+"simulados": [
+{
 "titulo": "Taxa inconstitucional — mandado de segurança",
 "enunciado": "O Município X instituiu, por lei publicada há 30 dias, “taxa de iluminação pública”, cobrada de todos os proprietários de imóveis com base no valor venal do imóvel. A empresa Delta Ltda. recebeu o carnê com vencimento em 20 dias e deseja não pagar, dispondo de toda a documentação necessária. Elabore a peça mais adequada.",
 "peca": "Mandado de segurança preventivo com pedido liminar",
@@ -1398,9 +2495,131 @@
 }
 ]
 },
-"atualizacoes": [
-"EC 132/2023 e LC 214/2025: IBS, CBS e Imposto Seletivo; 2026 como ano de teste.",
-"Súmula Vinculante 41 (serviço de iluminação pública não pode ser remunerado por taxa) e CF 149-A (COSIP)."
+{
+"titulo": "IPTU prescrito",
+"enunciado": "O Município K ajuizou execução fiscal de IPTU de 2016, cujo carnê foi entregue em janeiro daquele ano. O despacho que ordenou a citação ocorreu só em 2023. Houve penhora de bem do contribuinte, intimado há 10 dias. Elabore a peça de defesa.",
+"peca": "Embargos à execução fiscal (Lei 6.830/1980, art. 16)",
+"itens": [
+{
+"criterio": "Endereçamento ao juízo da execução fiscal",
+"pontos": 0.4
+},
+{
+"criterio": "Tempestividade: 30 dias da intimação da penhora (LEF, art. 16, III)",
+"pontos": 0.5
+},
+{
+"criterio": "Garantia do juízo (LEF, art. 16, §1º)",
+"pontos": 0.4
+},
+{
+"criterio": "Prescrição: mais de 5 anos entre a constituição definitiva e o despacho que ordenou a citação (CTN, art. 174, parágrafo único, I)",
+"pontos": 1.3
+},
+{
+"criterio": "IPTU constituído pelo envio do carnê (Súmula 397 do STJ)",
+"pontos": 0.6
+},
+{
+"criterio": "Pedidos: procedência, extinção da execução, levantamento da penhora e honorários",
+"pontos": 0.8
+},
+{
+"criterio": "Protesto por provas",
+"pontos": 0.5
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Devolução de taxa de iluminação pública",
+"enunciado": "Lúcia pagou, nos últimos 4 anos, \"taxa de iluminação pública\" cobrada pelo Município Q em seu carnê de IPTU. Ela quer a devolução do que pagou. Elabore a peça.",
+"peca": "Ação de repetição de indébito tributário",
+"itens": [
+{
+"criterio": "Endereçamento à Vara da Fazenda Pública da Comarca",
+"pontos": 0.4
+},
+{
+"criterio": "Partes: Lúcia e Município Q",
+"pontos": 0.3
+},
+{
+"criterio": "Inconstitucionalidade: serviço indivisível não pode ser custeado por taxa (CF, art. 145, II; Súmula Vinculante 41)",
+"pontos": 1.2
+},
+{
+"criterio": "Direito à restituição do tributo indevido (CTN, art. 165, I)",
+"pontos": 0.8
+},
+{
+"criterio": "Prazo de 5 anos respeitado (CTN, art. 168, I)",
+"pontos": 0.6
+},
+{
+"criterio": "Correção desde o pagamento e juros após o trânsito em julgado (Súmulas 162 e 188 do STJ)",
+"pontos": 0.5
+},
+{
+"criterio": "Pedidos: citação, condenação à restituição, custas e honorários",
+"pontos": 0.5
+},
+{
+"criterio": "Valor da causa",
+"pontos": 0.2
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+},
+{
+"titulo": "Autuação de IPI após o prazo",
+"enunciado": "A Ômega Indústria declarou e pagou parcialmente o IPI de março de 2019. Em maio de 2025, a União lavrou auto de infração cobrando a diferença, sem apontar dolo, fraude ou simulação. A empresa quer anular o lançamento e obter, desde logo, certidão de regularidade. Elabore a peça.",
+"peca": "Ação anulatória de débito fiscal com depósito do montante integral ou pedido de tutela de urgência",
+"itens": [
+{
+"criterio": "Endereçamento à Vara Federal",
+"pontos": 0.4
+},
+{
+"criterio": "Partes: Ômega e União",
+"pontos": 0.3
+},
+{
+"criterio": "Decadência: lançamento por homologação com pagamento parcial; 5 anos do fato gerador (CTN, art. 150, §4º), afastado o art. 173, I",
+"pontos": 1.3
+},
+{
+"criterio": "Extinção do crédito pela decadência (CTN, art. 156, V)",
+"pontos": 0.5
+},
+{
+"criterio": "Suspensão da exigibilidade pelo depósito integral ou por tutela (CTN, art. 151, II e V; Súmula 112 do STJ)",
+"pontos": 0.8
+},
+{
+"criterio": "Pedidos: anulação do auto de infração, custas e honorários",
+"pontos": 0.6
+},
+{
+"criterio": "Valor da causa",
+"pontos": 0.3
+},
+{
+"criterio": "Protesto por provas",
+"pontos": 0.3
+},
+{
+"criterio": "Fechamento sem identificação: Local..., data..., Advogado..., OAB...",
+"pontos": 0.5
+}
+]
+}
 ]
 }
 ]
