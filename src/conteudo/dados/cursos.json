@@ -533,6 +533,250 @@
   ]
  },
  {
+  "slug": "enem-matematica-essencial",
+  "titulo": "ENEM — Matemática e suas Tecnologias",
+  "descricao": "Os temas que mais caem na prova de Matemática do ENEM, com estratégia de leitura e treino com questões oficiais do INEP.",
+  "area": "enem",
+  "horas": 5,
+  "modulos": [
+   {
+    "id": "enem-matematica-essencial/m1",
+    "titulo": "Números, proporção e estatística",
+    "aulas": [
+     {
+      "id": "enem-matematica-essencial/a1",
+      "titulo": "Razão, proporção, porcentagem e escala",
+      "assunto": "Razão, proporção e porcentagem",
+      "disciplina": "enem-matematica",
+      "min": 25,
+      "apostila": "## Por que é o tema campeão\nGrande parte das questões de Matemática do ENEM usa **proporcionalidade** em contextos do dia a dia: receitas, mapas, consumo, preços e descontos.\n\n## Ferramentas\n- **Regra de três**: confira se as grandezas são **diretas** (mais → mais) ou **inversas** (mais → menos).\n- **Escala** = medida no desenho ÷ medida real, nas **mesmas unidades**. Escala 1 : 50 000 → 1 cm no mapa = 500 m reais.\n- **Porcentagem**: x% = x/100. Aumento de 20% → multiplique por **1,2**; desconto de 20% → por **0,8**.\n- Aumentos e descontos **sucessivos** se multiplicam: +10% e depois −10% = 1,1 × 0,9 = 0,99 (perda de 1%).\n- **Áreas** crescem com o quadrado da escala; **volumes**, com o cubo.\n\n## Conversões que caem\n1 m³ = 1 000 L; 1 L = 1 dm³ = 1 000 cm³; 1 km/h ÷ 3,6 = m/s; 1 h = 60 min = 3 600 s.\n\n## Estratégia\n1. Grife o que a pergunta **pede** (valor, porcentagem, razão).\n2. Padronize as **unidades** antes de calcular.\n3. Estime a ordem de grandeza para eliminar alternativas absurdas.",
+      "mapa": "Proporção e porcentagem\n  Regra de três\n    Diretas\n    Inversas\n  Escala\n    Mesma unidade\n    Área: quadrado\n    Volume: cubo\n  Porcentagem\n    Fator 1,2 / 0,8\n    Sucessivos multiplicam\n  Conversões: m³, L, km/h",
+      "video": ""
+     },
+     {
+      "id": "enem-matematica-essencial/a2",
+      "titulo": "Estatística: médias, mediana, moda e gráficos",
+      "assunto": "Estatística: médias e gráficos",
+      "disciplina": "enem-matematica",
+      "min": 22,
+      "apostila": "## Medidas de tendência central\n- **Média aritmética**: soma ÷ quantidade. **Ponderada**: cada valor multiplicado pelo seu peso, dividido pela soma dos pesos.\n- **Mediana**: valor central do rol **ordenado**. Com quantidade par, média dos dois centrais.\n- **Moda**: valor mais frequente (pode haver mais de uma ou nenhuma).\n\n## Dispersão\n- **Amplitude**: maior − menor.\n- **Desvio padrão**: quanto os dados se afastam da média; **menor desvio = mais regularidade**. O ENEM pergunta muito quem é o candidato ou o produto \"mais regular\".\n\n## Leitura de gráficos\n- **Colunas e barras**: comparação entre categorias.\n- **Linhas**: evolução no tempo (observe a **inclinação** para taxa de variação).\n- **Setores (pizza)**: partes de um todo; 360° = 100%, logo 1% = 3,6°.\n- Cuidado com **eixos que não começam em zero**, que exageram diferenças.\n\n## Pegadinhas do ENEM\n- A mediana **não** é afetada por valores extremos; a média é.\n- Em tabelas de frequência, a mediana usa a **frequência acumulada**.",
+      "mapa": "Estatística\n  Média\n    Simples\n    Ponderada\n  Mediana: rol ordenado\n  Moda: mais frequente\n  Desvio padrão: regularidade\n  Gráficos\n    Colunas\n    Linhas: tendência\n    Setores: 3,6° por 1%",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "enem-matematica-essencial/m2",
+    "titulo": "Geometria, contagem e probabilidade",
+    "aulas": [
+     {
+      "id": "enem-matematica-essencial/a3",
+      "titulo": "Geometria plana e espacial no cotidiano",
+      "assunto": "Geometria plana",
+      "disciplina": "enem-matematica",
+      "min": 25,
+      "apostila": "## Áreas\n| Figura | Área |\n|---|---|\n| Retângulo | b × h |\n| Triângulo | (b × h) ÷ 2 |\n| Trapézio | (B + b) × h ÷ 2 |\n| Círculo | π r² (comprimento da circunferência: 2πr) |\n\n- **Teorema de Pitágoras**: a² = b² + c² (triângulos retângulos; ternos 3-4-5 e 5-12-13 aparecem muito).\n- **Semelhança**: lados proporcionais; razão de áreas = k², de volumes = k³.\n\n## Volumes\n| Sólido | Volume |\n|---|---|\n| Prisma e cilindro | área da base × altura |\n| Pirâmide e cone | (área da base × altura) ÷ 3 |\n| Esfera | 4/3 π r³ |\n\n## Visão espacial\nO ENEM cobra **vistas** (superior, frontal, lateral), **planificações** de sólidos e **projeções ortogonais**. Imagine o objeto girando e conte faces, arestas e vértices (relação de Euler: V − A + F = 2).\n\n## Dica\nDesenhe a figura com as medidas do enunciado e marque o que se pede. Use π ≈ 3 quando o enunciado autorizar.",
+      "mapa": "Geometria\n  Áreas\n    Retângulo, triângulo\n    Trapézio\n    Círculo: πr²\n  Pitágoras\n  Semelhança: k² e k³\n  Volumes\n    Prisma e cilindro\n    Pirâmide e cone: ÷3\n    Esfera\n  Vistas e planificações\n  Euler: V − A + F = 2",
+      "video": ""
+     },
+     {
+      "id": "enem-matematica-essencial/a4",
+      "titulo": "Contagem e probabilidade",
+      "assunto": "Probabilidade e contagem",
+      "disciplina": "enem-matematica",
+      "min": 22,
+      "apostila": "## Princípio multiplicativo\nEtapas independentes: multiplique as possibilidades. Placas, senhas e cardápios são aplicações típicas.\n\n## Ordem importa?\n- **Sim**: arranjo ou permutação (senhas, filas, pódios).\n- **Não**: combinação (comissões, grupos, apostas de loteria). C(n,p) = n! ÷ [p! (n − p)!].\n\n## Probabilidade\nP = casos **favoráveis** ÷ casos **possíveis** (equiprováveis).\n- Eventos **independentes** e simultâneos: **multiplique** (P(A e B) = P(A) × P(B)).\n- Eventos **mutuamente exclusivos**: **some** (P(A ou B) = P(A) + P(B)).\n- **Complementar**: P(não A) = 1 − P(A). Útil em \"pelo menos um\".\n- **Condicional**: probabilidade de A **sabendo que** B ocorreu: restrinja o espaço amostral a B.\n\n## Exemplos clássicos\n- Duas moedas: P(duas caras) = 1/2 × 1/2 = **1/4**.\n- Dois dados: P(soma 7) = 6/36 = **1/6**.\n- P(pelo menos uma cara em 3 lançamentos) = 1 − (1/2)³ = **7/8**.",
+      "mapa": "Contagem e probabilidade\n  Princípio multiplicativo\n  Ordem importa\n    Arranjo\n    Permutação\n  Ordem não importa\n    Combinação\n  Probabilidade\n    Favoráveis ÷ possíveis\n    E: multiplica\n    Ou: soma\n    Complementar: 1 − P\n    Condicional",
+      "video": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "enem-natureza-essencial",
+  "titulo": "ENEM — Ciências da Natureza",
+  "descricao": "Biologia, Física e Química nos temas mais recorrentes do ENEM, com foco em interpretação de situações reais e treino com questões oficiais.",
+  "area": "enem",
+  "horas": 5,
+  "modulos": [
+   {
+    "id": "enem-natureza-essencial/m1",
+    "titulo": "Biologia",
+    "aulas": [
+     {
+      "id": "enem-natureza-essencial/a1",
+      "titulo": "Ecologia e problemas ambientais",
+      "assunto": "Ecologia e meio ambiente",
+      "disciplina": "enem-natureza",
+      "min": 25,
+      "apostila": "## Conceitos básicos\n- **População**: indivíduos da mesma espécie em uma área. **Comunidade**: populações de espécies diferentes. **Ecossistema**: comunidade + fatores abióticos.\n- **Cadeia alimentar**: produtores → consumidores → decompositores. A energia **diminui** a cada nível trófico (cerca de 10% passa adiante).\n- **Bioacumulação**: substâncias não degradáveis (mercúrio, DDT) **acumulam** ao longo da cadeia, com maior concentração nos predadores do topo.\n\n## Relações ecológicas\nHarmônicas: mutualismo, protocooperação, comensalismo. Desarmônicas: predação, parasitismo, competição, amensalismo.\n\n## Ciclos\n- **Carbono**: fotossíntese retira CO₂; respiração, decomposição e queima de combustíveis devolvem.\n- **Nitrogênio**: bactérias fixadoras (associadas às leguminosas) transformam N₂ em compostos utilizáveis.\n\n## Problemas ambientais cobrados\n- **Efeito estufa** (natural) × **aquecimento global** (intensificado pela ação humana).\n- **Eutrofização**: excesso de nutrientes (esgoto, fertilizantes) → proliferação de algas → falta de oxigênio → morte de peixes.\n- **Chuva ácida**: óxidos de enxofre e nitrogênio.\n- **Espécies invasoras**: sem predadores naturais, competem com as nativas.",
+      "mapa": "Ecologia\n  Níveis: população, comunidade, ecossistema\n  Cadeia alimentar\n    Energia diminui\n    Bioacumulação\n  Relações\n    Harmônicas\n    Desarmônicas\n  Ciclos: carbono e nitrogênio\n  Problemas\n    Aquecimento global\n    Eutrofização\n    Chuva ácida\n    Espécies invasoras",
+      "video": ""
+     },
+     {
+      "id": "enem-natureza-essencial/a2",
+      "titulo": "Genética, evolução e biotecnologia",
+      "assunto": "Genética, evolução e biotecnologia",
+      "disciplina": "enem-natureza",
+      "min": 25,
+      "apostila": "## Genética básica\n- **Gene**: trecho de DNA que codifica uma característica. **Alelos**: versões do gene (dominante, recessivo).\n- **1ª Lei de Mendel**: cruzamento Aa × Aa → proporção genotípica 1 AA : 2 Aa : 1 aa e fenotípica **3 : 1**.\n- **Herança ligada ao X**: daltonismo e hemofilia são mais frequentes em homens (XY).\n- **Grupos sanguíneos ABO** e fator **Rh** (eritroblastose fetal: mãe Rh− e feto Rh+).\n\n## Do DNA à proteína\nDNA → (transcrição) → RNA mensageiro → (tradução, nos ribossomos) → proteína. **Mutações** alteram a sequência e podem mudar a proteína.\n\n## Evolução\n- **Lamarck**: uso e desuso e herança dos caracteres adquiridos (refutada).\n- **Darwin**: **seleção natural** — variação entre indivíduos, sobrevivência e reprodução diferencial dos mais adaptados.\n- **Resistência de bactérias a antibióticos**: o antibiótico **seleciona** as resistentes que já existiam; não as \"cria\".\n\n## Biotecnologia\nTransgênicos (gene de outra espécie), clonagem, células-tronco, teste de DNA e vacinas de RNA mensageiro.",
+      "mapa": "Genética e evolução\n  Mendel: 3 : 1\n  Ligada ao X\n  ABO e Rh\n  DNA → RNA → proteína\n  Evolução\n    Lamarck: refutado\n    Darwin: seleção natural\n    Antibiótico seleciona\n  Biotecnologia\n    Transgênicos\n    Células-tronco\n    Vacinas de RNA",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "enem-natureza-essencial/m2",
+    "titulo": "Física e Química",
+    "aulas": [
+     {
+      "id": "enem-natureza-essencial/a3",
+      "titulo": "Física: energia, eletricidade e ondas",
+      "assunto": "Física: eletricidade, ondas e óptica",
+      "disciplina": "enem-natureza",
+      "min": 25,
+      "apostila": "## Energia\n- **Conservação**: a energia se transforma, não se cria. Usina hidrelétrica: potencial gravitacional → cinética → elétrica.\n- **Potência** = energia ÷ tempo. **Consumo elétrico** (kWh) = potência (kW) × tempo (h).\n- **Rendimento** = energia útil ÷ energia total; o restante se dissipa (geralmente como calor).\n\n## Eletricidade\n- **Lei de Ohm**: U = R × i. **Potência elétrica**: P = U × i.\n- Em residências, os aparelhos ficam em **paralelo** (mesma tensão); se um queima, os outros funcionam.\n- Fusíveis e disjuntores protegem contra corrente excessiva.\n\n## Ondas\n- v = λ × f (velocidade = comprimento de onda × frequência).\n- O **som** é onda mecânica (precisa de meio); a **luz** é onda eletromagnética (propaga-se no vácuo).\n- **Altura** do som depende da frequência (grave × agudo); **intensidade**, da amplitude.\n\n## Óptica\nReflexão (espelhos), refração (lentes, arco-íris), lentes convergentes (lupa, correção de hipermetropia) e divergentes (correção de miopia).\n\n## Calor\nCondução (sólidos), convecção (fluidos; brisas, geladeira) e irradiação (sem meio; estufa, garrafa térmica espelhada).",
+      "mapa": "Física\n  Energia\n    Conservação\n    kWh = kW × h\n    Rendimento\n  Eletricidade\n    U = R·i\n    P = U·i\n    Residência: paralelo\n  Ondas\n    v = λ·f\n    Som: mecânica\n    Luz: eletromagnética\n  Óptica: miopia × hipermetropia\n  Calor: condução, convecção, irradiação",
+      "video": ""
+     },
+     {
+      "id": "enem-natureza-essencial/a4",
+      "titulo": "Química: reações, soluções e química orgânica",
+      "assunto": "Química: substâncias e reações",
+      "disciplina": "enem-natureza",
+      "min": 25,
+      "apostila": "## Estequiometria\n- **1 mol** = 6 × 10²³ entidades. Massa molar em g/mol (H = 1, C = 12, O = 16).\n- Monte a proporção pela **equação balanceada** e faça regra de três.\n\n## Soluções\n- **Concentração comum** (g/L) = massa do soluto ÷ volume da solução.\n- **Molaridade** (mol/L).\n- **Diluição**: C₁V₁ = C₂V₂.\n\n## Ácidos, bases e pH\npH < 7: ácido; = 7: neutro; > 7: básico. Ácido + base → sal + água (**neutralização**), usada, por exemplo, na correção da acidez do solo com calcário.\n\n## Eletroquímica\n**Pilhas** transformam energia química em elétrica (oxidação no ânodo, redução no cátodo); **eletrólise** faz o inverso. Corrosão do ferro é oxidação.\n\n## Química orgânica\n- Funções: álcool (−OH), ácido carboxílico (−COOH), éster, amina, cetona, aldeído.\n- **Combustão** completa: CO₂ + H₂O. **Biocombustíveis** (etanol, biodiesel) são renováveis.\n- **Polímeros**: plásticos e o problema do descarte.\n- **Saponificação**: gordura + base → sabão.",
+      "mapa": "Química\n  Mol e estequiometria\n  Soluções\n    g/L\n    mol/L\n    C1V1 = C2V2\n  pH e neutralização\n  Eletroquímica\n    Pilha: química → elétrica\n    Eletrólise\n  Orgânica\n    Funções\n    Combustão\n    Biocombustíveis\n    Polímeros\n    Saponificação",
+      "video": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "enem-humanas-essencial",
+  "titulo": "ENEM — Ciências Humanas",
+  "descricao": "História, Geografia, Filosofia e Sociologia nos eixos mais cobrados do ENEM, com leitura de documentos e treino com questões oficiais.",
+  "area": "enem",
+  "horas": 5,
+  "modulos": [
+   {
+    "id": "enem-humanas-essencial/m1",
+    "titulo": "História",
+    "aulas": [
+     {
+      "id": "enem-humanas-essencial/a1",
+      "titulo": "História do Brasil: da Colônia à redemocratização",
+      "assunto": "História do Brasil",
+      "disciplina": "enem-humanas",
+      "min": 25,
+      "apostila": "## Colônia (1500–1822)\n- Economia **açucareira** no Nordeste, com mão de obra **escravizada** africana; **mineração** no século XVIII (Minas Gerais).\n- Resistências: **quilombos** (Palmares), revoltas indígenas, Inconfidência Mineira (1789) e Conjuração Baiana (1798).\n\n## Império (1822–1889)\n- Constituição de 1824 com o **Poder Moderador**.\n- Leis abolicionistas graduais: Eusébio de Queirós (1850), Ventre Livre (1871), Sexagenários (1885) e **Lei Áurea** (1888), sem políticas de integração dos libertos.\n\n## República\n- **Primeira República**: política do café com leite, **coronelismo** e voto de cabresto; Canudos e Contestado.\n- **Era Vargas** (1930–1945): CLT, voto feminino (1932), Estado Novo autoritário (1937).\n- **Ditadura militar** (1964–1985): atos institucionais (AI-5, 1968), censura, \"milagre econômico\" com concentração de renda.\n- **Redemocratização**: Diretas Já (1984) e **Constituição de 1988** (cidadã).\n\n## Como o ENEM cobra\nLeitura de documentos de época, permanências (desigualdade, racismo estrutural) e o papel de grupos marginalizados.",
+      "mapa": "História do Brasil\n  Colônia\n    Açúcar e mineração\n    Escravidão e quilombos\n  Império\n    Poder Moderador\n    Abolição gradual\n  República\n    Coronelismo\n    Era Vargas\n    Ditadura e AI-5\n    CF 1988",
+      "video": ""
+     },
+     {
+      "id": "enem-humanas-essencial/a2",
+      "titulo": "História geral: Antiguidade ao mundo contemporâneo",
+      "assunto": "História geral",
+      "disciplina": "enem-humanas",
+      "min": 25,
+      "apostila": "## Antiguidade\n- **Grécia**: democracia **ateniense** (restrita a homens livres e cidadãos), filosofia e teatro.\n- **Roma**: República e Império, direito romano, pão e circo.\n\n## Idade Média\n**Feudalismo**: economia agrária, relações de suserania e vassalagem e forte poder da **Igreja**. Cruzadas e renascimento comercial.\n\n## Idade Moderna\n- **Renascimento** e humanismo; **Reformas** religiosas.\n- **Absolutismo** e mercantilismo; **Iluminismo** (Locke, Montesquieu, Rousseau): direitos naturais e separação de poderes.\n- **Revolução Francesa** (1789): Declaração dos Direitos do Homem e do Cidadão.\n\n## Idade Contemporânea\n- **Revolução Industrial**: fábrica, proletariado, urbanização e movimentos operários.\n- **Imperialismo** do século XIX na África e na Ásia.\n- **Guerras Mundiais**, totalitarismos (nazismo, fascismo, stalinismo) e o Holocausto.\n- **Guerra Fria** (EUA × URSS), descolonização afro-asiática e queda do Muro de Berlim (1989).\n- **Globalização** e novas tecnologias.",
+      "mapa": "História geral\n  Antiguidade\n    Democracia ateniense\n    Roma\n  Idade Média: feudalismo\n  Moderna\n    Renascimento e Reforma\n    Absolutismo\n    Iluminismo\n    Revolução Francesa\n  Contemporânea\n    Revolução Industrial\n    Imperialismo\n    Totalitarismos\n    Guerra Fria",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "enem-humanas-essencial/m2",
+    "titulo": "Geografia, Filosofia e Sociologia",
+    "aulas": [
+     {
+      "id": "enem-humanas-essencial/a3",
+      "titulo": "Geografia: natureza, espaço e sociedade",
+      "assunto": "Geografia física e ambiental",
+      "disciplina": "enem-humanas",
+      "min": 25,
+      "apostila": "## Geografia física\n- **Climas do Brasil**: equatorial (quente e úmido), tropical (verão chuvoso), semiárido (chuvas escassas e irregulares), subtropical (estações definidas).\n- **Biomas**: Amazônia, Cerrado (\"berço das águas\"), Caatinga (exclusivamente brasileira), Mata Atlântica (a mais devastada), Pampa e Pantanal.\n- **Solo**: erosão, voçorocas, lixiviação e desertificação; técnicas de conservação (curvas de nível, terraceamento, rotação de culturas).\n\n## Questões ambientais\nDesmatamento, queimadas, ilhas de calor, inversão térmica nas cidades, assoreamento de rios e conflitos pelo uso da água.\n\n## Geografia humana\n- **Urbanização** brasileira acelerada e desigual: periferização, favelização, segregação socioespacial.\n- **Migrações**: êxodo rural e migrações inter-regionais.\n- **Agropecuária**: modernização, agronegócio de exportação e concentração fundiária × agricultura familiar.\n- **Globalização**: fluxos de capitais e informações, multinacionais e blocos econômicos.\n\n## Cartografia\nEscala (numérica e gráfica), coordenadas geográficas e fusos horários (15° de longitude = 1 hora).",
+      "mapa": "Geografia\n  Climas\n  Biomas\n    Cerrado\n    Caatinga\n    Mata Atlântica\n  Solo e conservação\n  Ambiente urbano\n    Ilhas de calor\n    Inversão térmica\n  Urbanização e migrações\n  Agronegócio × agricultura familiar\n  Cartografia: 15° = 1 h",
+      "video": ""
+     },
+     {
+      "id": "enem-humanas-essencial/a4",
+      "titulo": "Filosofia e Sociologia para o ENEM",
+      "assunto": "Filosofia",
+      "disciplina": "enem-humanas",
+      "min": 25,
+      "apostila": "## Filosofia antiga\n- **Sócrates**: \"só sei que nada sei\"; maiêutica.\n- **Platão**: mundo das ideias × mundo sensível (alegoria da caverna).\n- **Aristóteles**: ética das virtudes (justo meio) e o ser humano como animal político.\n\n## Moderna e contemporânea\n- **Descartes**: racionalismo, dúvida metódica (\"penso, logo existo\").\n- **Empiristas** (Locke, Hume): o conhecimento vem da experiência.\n- **Kant**: imperativo categórico (\"age de modo que a máxima da tua ação possa tornar-se lei universal\").\n- **Contratualistas**: Hobbes (estado de natureza como guerra; Estado forte), Locke (direitos naturais, propriedade), Rousseau (vontade geral).\n- **Maquiavel**: separação entre ética e política.\n- **Nietzsche**, **Sartre** (existencialismo: \"a existência precede a essência\") e **Hannah Arendt** (banalidade do mal).\n\n## Sociologia\n- **Durkheim**: fato social (exterior, coercitivo e geral).\n- **Weber**: ação social e tipos de dominação (tradicional, carismática e racional-legal).\n- **Marx**: luta de classes e mais-valia.\n- Temas atuais: indústria cultural (Adorno e Horkheimer), modernidade líquida (Bauman), racismo estrutural, gênero e cidadania.",
+      "mapa": "Filosofia e Sociologia\n  Antigos\n    Sócrates\n    Platão: caverna\n    Aristóteles: justo meio\n  Modernos\n    Descartes\n    Empiristas\n    Kant: imperativo\n    Contratualistas\n  Sociologia\n    Durkheim: fato social\n    Weber: dominação\n    Marx: luta de classes\n    Bauman, Adorno",
+      "video": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "slug": "enem-linguagens-essencial",
+  "titulo": "ENEM — Linguagens e Códigos",
+  "descricao": "Interpretação, gêneros textuais, variação linguística, literatura e artes, com estratégia de leitura e treino com questões oficiais.",
+  "area": "enem",
+  "horas": 4,
+  "modulos": [
+   {
+    "id": "enem-linguagens-essencial/m1",
+    "titulo": "Leitura e língua",
+    "aulas": [
+     {
+      "id": "enem-linguagens-essencial/a1",
+      "titulo": "Gêneros textuais e funções da linguagem",
+      "assunto": "Gêneros textuais e comunicação",
+      "disciplina": "enem-linguagens",
+      "min": 22,
+      "apostila": "## O ENEM é uma prova de leitura\nEm Linguagens, a maior parte das questões pede **reconhecer a finalidade** do texto e os recursos usados para alcançá-la.\n\n## Funções da linguagem (Jakobson)\n| Função | Foco | Marca |\n|---|---|---|\n| **Referencial** | o assunto | informação objetiva (notícia) |\n| **Emotiva** | o emissor | 1ª pessoa, subjetividade |\n| **Conativa (apelativa)** | o receptor | imperativo, vocativo (propaganda) |\n| **Fática** | o canal | testar o contato (\"alô\", \"entendeu?\") |\n| **Metalinguística** | o código | a linguagem fala de si (dicionário) |\n| **Poética** | a mensagem | trabalho com a forma (poemas, slogans) |\n\n## Gêneros frequentes\nCharge e tirinha (humor crítico, ironia), anúncio e campanha (persuasão), notícia e reportagem, artigo de opinião (tese e argumentos), infográfico e gêneros digitais (memes, postagens).\n\n## Estratégia\n1. Leia o **comando** antes do texto.\n2. Identifique **autor, público e finalidade**.\n3. Desconfie das alternativas que **extrapolam** ou trazem opinião sem base no texto.",
+      "mapa": "Gêneros e funções\n  Funções\n    Referencial\n    Emotiva\n    Conativa\n    Fática\n    Metalinguística\n    Poética\n  Gêneros\n    Charge e tirinha\n    Propaganda\n    Artigo de opinião\n    Digitais\n  Estratégia: finalidade",
+      "video": ""
+     },
+     {
+      "id": "enem-linguagens-essencial/a2",
+      "titulo": "Variação linguística e recursos expressivos",
+      "assunto": "Variação linguística e gramática",
+      "disciplina": "enem-linguagens",
+      "min": 20,
+      "apostila": "## Variação linguística\n- **Diatópica** (regional): mandioca, aipim, macaxeira.\n- **Diastrática** (social): grupos, profissões, faixas etárias (gírias, jargões).\n- **Diafásica** (situacional): formal × informal, conforme o contexto.\n- **Diacrônica** (histórica): mudanças ao longo do tempo (vossa mercê → você).\n\n## Ideia central para o ENEM\nNão existe variedade \"errada\"; existe **adequação** ao contexto. O ENEM combate o **preconceito linguístico** e valoriza a diversidade, sem negar a importância da norma-padrão em situações formais.\n\n## Recursos expressivos\n- **Metáfora** (comparação implícita), **metonímia** (parte pelo todo, autor pela obra), **ironia**, **hipérbole**, **antítese** e **paradoxo**.\n- **Intertextualidade**: paródia (sentido crítico ou humorístico), paráfrase (mesmo sentido), citação e alusão.\n\n## Coesão\nPronomes, sinônimos e conectivos ligam as partes do texto; identifique a que termo cada pronome se refere.",
+      "mapa": "Variação e recursos\n  Variação\n    Regional\n    Social\n    Situacional\n    Histórica\n  Adequação, não erro\n  Preconceito linguístico\n  Figuras\n    Metáfora\n    Metonímia\n    Ironia\n  Intertextualidade\n    Paródia\n    Paráfrase",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "enem-linguagens-essencial/m2",
+    "titulo": "Literatura e artes",
+    "aulas": [
+     {
+      "id": "enem-linguagens-essencial/a3",
+      "titulo": "Literatura brasileira: escolas e autores",
+      "assunto": "Literatura",
+      "disciplina": "enem-linguagens",
+      "min": 25,
+      "apostila": "## Linha do tempo\n| Escola | Marcas | Autores |\n|---|---|---|\n| **Barroco** | conflito, rebuscamento | Gregório de Matos, Padre Vieira |\n| **Arcadismo** | simplicidade, bucolismo | Cláudio Manuel da Costa, Tomás Antônio Gonzaga |\n| **Romantismo** | subjetividade, nacionalismo, indianismo | Gonçalves Dias, José de Alencar, Castro Alves |\n| **Realismo/Naturalismo** | crítica social, análise psicológica; determinismo | **Machado de Assis**, Aluísio Azevedo |\n| **Parnasianismo** | arte pela arte, forma perfeita | Olavo Bilac |\n| **Simbolismo** | musicalidade, misticismo | Cruz e Sousa |\n| **Pré-Modernismo** | denúncia social | Euclides da Cunha, Lima Barreto, Monteiro Lobato |\n| **Modernismo (1922)** | ruptura, verso livre, linguagem coloquial | Oswald e Mário de Andrade, Manuel Bandeira |\n| **Geração de 30** | romance regionalista e social | Graciliano Ramos, Rachel de Queiroz, Jorge Amado |\n| **Geração de 45 e contemporâneos** | experimentação | Clarice Lispector, Guimarães Rosa, João Cabral |\n\n## Como o ENEM cobra\nTrechos curtos para reconhecer **características de estilo**, relação com o **contexto histórico** e diálogo entre textos de épocas diferentes. Literatura afro-brasileira, indígena e de autoria feminina têm aparecido com frequência.",
+      "mapa": "Literatura\n  Barroco\n  Arcadismo\n  Romantismo\n  Realismo: Machado\n  Parnasianismo e Simbolismo\n  Pré-Modernismo\n  Modernismo de 1922\n  Geração de 30\n  Clarice e Guimarães Rosa",
+      "video": ""
+     },
+     {
+      "id": "enem-linguagens-essencial/a4",
+      "titulo": "Artes, corpo e cultura",
+      "assunto": "Artes, corpo e cultura",
+      "disciplina": "enem-linguagens",
+      "min": 20,
+      "apostila": "## Artes visuais\n- **Vanguardas europeias**: cubismo (Picasso, formas geométricas), expressionismo (emoção, cores fortes), surrealismo (sonho, inconsciente), dadaísmo (anti-arte, *ready-made*) e futurismo (velocidade, máquina).\n- **Modernismo brasileiro**: Semana de 1922, Tarsila do Amaral (*Abaporu*), Anita Malfatti, antropofagia.\n- **Arte contemporânea**: instalação, performance, arte urbana (grafite) e arte conceitual — o **conceito** importa tanto quanto o objeto.\n\n## Música e cultura popular\nSamba, bossa nova, tropicália, *rap* e manifestações populares (frevo, maracatu, congada) como expressão de identidade e resistência.\n\n## Corpo e movimento (Educação Física)\n- Diferença entre **esporte de rendimento**, **de participação** (lazer) e **educacional**.\n- Práticas corporais como **cultura**: capoeira (patrimônio imaterial), danças e jogos populares.\n- Temas de saúde: sedentarismo, padrões de beleza, uso de anabolizantes e inclusão de pessoas com deficiência.\n\n## Dica\nQuestões de arte pedem relação entre **obra, contexto e intenção**; observe título, data e técnica indicados na legenda.",
+      "mapa": "Artes e corpo\n  Vanguardas\n    Cubismo\n    Expressionismo\n    Surrealismo\n    Dadaísmo\n  Modernismo de 1922\n  Arte contemporânea\n  Cultura popular\n  Corpo\n    Rendimento × participação\n    Capoeira\n    Saúde e padrões",
+      "video": ""
+     }
+    ]
+   }
+  ]
+ },
+ {
   "slug": "oab-primeira-fase",
   "titulo": "OAB 1ª Fase — Exame de Ordem completo",
   "descricao": "As 17 disciplinas da prova objetiva, na ordem de peso, com apostilas, mapas mentais, questões comentadas no estilo FGV e simulado de 80 questões.",

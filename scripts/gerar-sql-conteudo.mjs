@@ -249,3 +249,42 @@ begin;
   writeFileSync("supabase/fase-6c-aulas.sql", s);
   console.log(`fase-6c-aulas.sql: ${c.length} cursos, ${n} aulas, ${(s.length / 1024).toFixed(0)} KB`);
 }
+
+// ---------------------------------------------------------------------
+// FASE 6D: assuntos do ENEM e rebalanceamento de dificuldade → supabase/fase-6d-parte-N-de-2.sql
+// Atualiza apenas assunto (tópico) e dificuldade das questões já gravadas.
+// Requer as fases 3 a 6B. Pode rodar mais de uma vez.
+// ---------------------------------------------------------------------
+{
+  const ler = (f) => JSON.parse(readFileSync(`src/conteudo/dados/${f}.json`, "utf8"));
+  const grupos = [
+    ["provas do ENEM (assunto e dificuldade estimada)", ler("enem")],
+    ["questões Veritas OAB, INSS e ampliação (dificuldade)", [...ler("oab"), ...ler("inss"), ...ler("ampliacao")]],
+  ];
+  const D = "$" + "AJUSTE" + "$";
+  grupos.forEach(([titulo, qs], i) => {
+    const js = JSON.stringify(qs.map((x) => [x.id, x.disciplina, x.assunto, x.dificuldade]));
+    if (js.includes(D)) throw new Error("delimitador em conflito");
+    const nome = `fase-6d-parte-${i + 1}-de-${grupos.length}`;
+    const sql = `-- =====================================================================
+-- Academia Veritas UniClass — FASE 6D (${titulo}) — parte ${i + 1} de ${grupos.length}
+-- Rode DEPOIS das fases 3 a 6B. Pode rodar mais de uma vez.
+-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão.
+-- =====================================================================
+
+with v as (
+  select x->>0 as codigo, x->>1 as disciplina, x->>2 as assunto, (x->>3)::smallint as dificuldade
+  from jsonb_array_elements(${D}${js}${D}::jsonb) x
+)
+update public.questions q
+   set topic_id = public._topico(v.disciplina, v.assunto), difficulty = v.dificuldade, updated_at = now()
+  from v
+ where q.content_hash = v.codigo;
+
+select '${nome} instalada' as status, difficulty as dificuldade, count(*) as questoes
+  from public.questions where content_hash is not null group by difficulty order by difficulty;
+`;
+    writeFileSync(`supabase/${nome}.sql`, sql);
+    console.log(`${nome}.sql: ${qs.length} questões, ${(sql.length / 1024).toFixed(0)} KB`);
+  });
+}
