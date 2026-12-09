@@ -12,6 +12,7 @@ import enemJson from "./dados/enem.json";
 import oabJson from "./dados/oab.json";
 import inssJson from "./dados/inss.json";
 import ampliacaoJson from "./dados/ampliacao.json";
+import profissionalJson from "./dados/profissional.json";
 
 export type Letra = string;
 export type Questao = {
@@ -35,10 +36,18 @@ export type QuestaoPublica = Omit<Questao, "correta" | "comentario">;
 
 export type Aula = { id: string; titulo: string; assunto: string; disciplina: string; min: number; apostila: string; mapa: string; video: string; /** Lei da seção Lei Seca relacionada (slug). */ lei?: string };
 export type Modulo = { id: string; titulo: string; aulas: Aula[] };
-export type Curso = { slug: string; titulo: string; descricao: string; area: string; horas: number; modulos: Modulo[] };
+/** Preparatórios (provas e concursos), profissionalizantes (qualificação, cursos livres) e técnicos (diploma de escola credenciada). */
+export type Categoria = "preparatorio" | "profissionalizante" | "tecnico";
+export type Curso = { slug: string; titulo: string; descricao: string; area: string; horas: number; modulos: Modulo[]; categoria?: Categoria };
+export const CATEGORIAS: { id: Categoria; titulo: string; descricao: string }[] = [
+  { id: "preparatorio", titulo: "Preparatórios", descricao: "OAB, INSS, concursos e ENEM, com questões no padrão de cada banca." },
+  { id: "profissionalizante", titulo: "Profissionalizantes", descricao: "Qualificação para o mercado de trabalho, com projeto prático no final de cada curso." },
+  { id: "tecnico", titulo: "Técnicos", descricao: "Cursos técnicos de nível médio com diploma, oferecidos com escola credenciada." },
+];
+export const categoriaDoCurso = (c: Curso): Categoria => c.categoria ?? "preparatorio";
 
 /** Questões inéditas Veritas (comentadas, inclusive as trilhas OAB e INSS) + provas oficiais do ENEM (INEP, 2009–2023). */
-export const QUESTOES_VERITAS = [...(questoesJson as Questao[]), ...(oabJson as Questao[]), ...(inssJson as Questao[]), ...(ampliacaoJson as Questao[])];
+export const QUESTOES_VERITAS = [...(questoesJson as Questao[]), ...(oabJson as Questao[]), ...(inssJson as Questao[]), ...(ampliacaoJson as Questao[]), ...(profissionalJson as Questao[])];
 export const QUESTOES_ENEM = enemJson as Questao[];
 export const QUESTOES: Questao[] = [...QUESTOES_VERITAS, ...QUESTOES_ENEM];
 const POR_ID = new Map(QUESTOES.map((q) => [q.id, q]));

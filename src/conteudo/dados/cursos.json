@@ -777,6 +777,426 @@
   ]
  },
  {
+  "slug": "assistente-administrativo",
+  "titulo": "Qualificação em Assistente Administrativo",
+  "descricao": "Rotinas de escritório do jeito que as empresas cobram: comunicação escrita, agenda, arquivo e documentos, organização do trabalho, noções de estoque e de LGPD, com um projeto prático no final.",
+  "area": "profissional",
+  "horas": 8,
+  "modulos": [
+   {
+    "id": "assistente-administrativo/m1",
+    "titulo": "Comunicação e rotina de escritório",
+    "aulas": [
+     {
+      "id": "assistente-administrativo/a1",
+      "titulo": "O papel do assistente administrativo",
+      "assunto": "Rotinas de escritório",
+      "disciplina": "rotinas-administrativas",
+      "min": 18,
+      "apostila": "## O que faz um assistente administrativo\nÉ quem mantém a rotina da empresa funcionando: organiza documentos, agenda, atende clientes e fornecedores, controla prazos e apoia as áreas de compras, financeiro e pessoal.\n\n| Área | Tarefas comuns |\n|---|---|\n| Atendimento | Telefone, e-mail, recepção de visitantes |\n| Documentos | Protocolo, arquivo, digitalização |\n| Agenda | Reuniões, viagens, prazos |\n| Apoio financeiro | Lançar notas, conferir boletos, organizar comprovantes |\n| Apoio ao RH | Coletar documentos de admissão, controlar ponto |\n\n## Competências que mais pesam\n- **Organização**: saber onde está cada coisa e o que vence quando.\n- **Comunicação clara**: escrever e falar de forma objetiva.\n- **Sigilo**: dados de clientes, salários e contratos não se comentam.\n- **Uso de ferramentas**: e-mail, planilhas, editor de texto e sistemas da empresa.\n\n## Rotina diária que funciona\n1. Comece pela lista de prazos do dia.\n2. Separe o que é **urgente e importante** do resto.\n3. Responda mensagens em blocos de horário, não a cada notificação.\n4. Termine o dia anotando o que ficou pendente para amanhã.",
+      "mapa": "Assistente administrativo\n  Áreas\n    Atendimento\n    Documentos\n    Agenda\n    Apoio financeiro e RH\n  Competências\n    Organização\n    Comunicação\n    Sigilo\n    Ferramentas\n  Rotina\n    Prazos primeiro\n    Blocos de mensagens",
+      "video": ""
+     },
+     {
+      "id": "assistente-administrativo/a2",
+      "titulo": "Comunicação escrita: e-mail, ofício e ata",
+      "assunto": "Comunicação empresarial",
+      "disciplina": "rotinas-administrativas",
+      "min": 22,
+      "apostila": "## E-mail profissional\n- **Assunto** que diga o conteúdo: \"Orçamento de impressoras: aprovação até 12/03\".\n- Saudação, mensagem em parágrafos curtos, pedido claro e assinatura com nome, cargo e contato.\n- **Para** quem precisa agir; **Cc** quem só precisa saber; **Cco** para ocultar destinatários em envios para muitas pessoas.\n- Revise anexos e destinatários antes de enviar.\n\n## Ata de reunião\nRegistro oficial do que foi decidido. Deve conter:\n1. Data, horário, local e participantes.\n2. Pauta (assuntos tratados).\n3. Decisões, responsáveis e prazos.\n4. Assinatura ou aprovação dos participantes.\n\nA ata registra **decisões**, não a conversa palavra por palavra.\n\n## Memorando e comunicado\n- **Memorando**: comunicação interna entre setores, curta e direta.\n- **Comunicado/circular**: o mesmo aviso para muitas pessoas.\n\n## Clareza acima de tudo\n| Evite | Prefira |\n|---|---|\n| \"Venho por meio deste informar\" | \"Informo que\" |\n| \"Segue em anexo\" repetido | \"O relatório está anexo\" |\n| Frases de 5 linhas | Uma ideia por frase |",
+      "mapa": "Comunicação escrita\n  E-mail\n    Assunto claro\n    Para, Cc, Cco\n    Assinatura\n  Ata\n    Data e participantes\n    Pauta\n    Decisões e prazos\n  Memorando\n    Interno\n  Clareza\n    Frases curtas",
+      "video": ""
+     },
+     {
+      "id": "assistente-administrativo/a3",
+      "titulo": "Agenda, prioridades e atendimento telefônico",
+      "assunto": "Organização do trabalho",
+      "disciplina": "rotinas-administrativas",
+      "min": 20,
+      "apostila": "## Matriz de prioridades (urgente × importante)\n| | Urgente | Não urgente |\n|---|---|---|\n| **Importante** | Faça agora | Agende |\n| **Não importante** | Delegue | Elimine |\n\n## Agenda compartilhada\n- Toda reunião com **pauta**, local ou link e duração.\n- Deixe **intervalo** entre compromissos.\n- Confirme reuniões externas na véspera.\n\n## Atendimento telefônico\n1. Atenda com o nome da empresa, o seu nome e uma saudação.\n2. Escute sem interromper e anote: nome, empresa, telefone, assunto.\n3. Se não puder resolver, diga **quem** vai retornar e **quando**.\n4. Repasse o recado por escrito no mesmo dia.\n\n## 5S no escritório\n| Senso | Ação |\n|---|---|\n| Seiri (utilização) | Descartar o que não é usado |\n| Seiton (ordenação) | Um lugar para cada coisa |\n| Seiso (limpeza) | Manter o ambiente limpo |\n| Seiketsu (padronização) | Criar regras para manter |\n| Shitsuke (disciplina) | Cumprir as regras sem cobrança |",
+      "mapa": "Organização do trabalho\n  Prioridades\n    Urgente e importante: agora\n    Importante: agendar\n    Urgente: delegar\n  Agenda\n    Pauta\n    Intervalos\n  Telefone\n    Anotar tudo\n    Quem e quando retorna\n  5S\n    Utilização\n    Ordenação\n    Limpeza\n    Padronização\n    Disciplina",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "assistente-administrativo/m2",
+    "titulo": "Documentos, estoque e dados",
+    "aulas": [
+     {
+      "id": "assistente-administrativo/a4",
+      "titulo": "Arquivo e gestão de documentos",
+      "assunto": "Arquivo e documentos",
+      "disciplina": "rotinas-administrativas",
+      "min": 22,
+      "apostila": "## Teoria das três idades\n| Idade | Situação do documento | Onde fica |\n|---|---|---|\n| Corrente | Uso frequente | Perto de quem usa |\n| Intermediária | Uso raro, aguardando prazo | Arquivo central |\n| Permanente | Valor histórico ou de prova | Guarda definitiva |\n\nA **tabela de temporalidade** diz quanto tempo cada tipo de documento é guardado e quando pode ser eliminado.\n\n## Métodos de arquivamento\n- **Alfabético**: por nome (clientes, fornecedores). Simples e direto.\n- **Numérico**: por número (notas, contratos, processos).\n- **Geográfico**: por estado, cidade ou região.\n- **Por assunto**: por tema (compras, pessoal, jurídico).\n- **Cronológico**: por data.\n\n## Protocolo\nRegistro de **entrada e saída** de documentos: número, data, remetente, destino e assunto. Permite saber onde cada documento está.\n\n## Arquivo digital\n- Nome de arquivo padronizado: `2026-03-10_contrato_fornecedor-x.pdf`.\n- Pastas por assunto e ano.\n- Cópia de segurança (backup) em outro local.",
+      "mapa": "Arquivo\n  Três idades\n    Corrente\n    Intermediária\n    Permanente\n  Métodos\n    Alfabético\n    Numérico\n    Geográfico\n    Assunto\n    Cronológico\n  Protocolo\n    Entrada e saída\n  Digital\n    Nome padronizado\n    Backup",
+      "video": ""
+     },
+     {
+      "id": "assistente-administrativo/a5",
+      "titulo": "Noções de estoque, compras e notas fiscais",
+      "assunto": "Estoque e compras",
+      "disciplina": "rotinas-administrativas",
+      "min": 20,
+      "apostila": "## Controle de estoque\n- **Estoque mínimo**: quantidade que dispara a nova compra.\n- **Inventário**: contagem física para conferir o sistema.\n- **PEPS (FIFO)**: o primeiro que entra é o primeiro que sai. Essencial para produtos com validade.\n\n## Processo de compra\n1. Requisição do setor.\n2. Cotação com pelo menos **três** fornecedores.\n3. Aprovação de quem tem alçada.\n4. Pedido de compra.\n5. Recebimento: conferir quantidade, qualidade e nota fiscal.\n\n## Nota fiscal eletrônica (NF-e)\nDocumento que registra a venda de mercadorias ou a prestação de serviços. No recebimento, confira:\n- CNPJ do emitente e do destinatário;\n- descrição, quantidade e valor dos itens;\n- se o produto entregue é o mesmo da nota.\n\nA **DANFE** é a representação impressa da NF-e; a validade jurídica está no arquivo eletrônico.",
+      "mapa": "Estoque e compras\n  Estoque\n    Mínimo\n    Inventário\n    PEPS\n  Compra\n    Requisição\n    3 cotações\n    Aprovação\n    Recebimento\n  NF-e\n    Conferir CNPJ e itens\n    DANFE",
+      "video": ""
+     },
+     {
+      "id": "assistente-administrativo/a6",
+      "titulo": "LGPD no dia a dia do escritório",
+      "assunto": "LGPD no trabalho",
+      "disciplina": "rotinas-administrativas",
+      "min": 18,
+      "apostila": "## O que é a LGPD\nA Lei 13.709/2018 (Lei Geral de Proteção de Dados) regula o uso de **dados pessoais** por empresas e órgãos públicos.\n\n## Conceitos\n- **Dado pessoal**: informação que identifica uma pessoa (nome, CPF, e-mail, telefone).\n- **Dado sensível**: saúde, religião, origem racial, opinião política, biometria, vida sexual, filiação sindical. Exige cuidado redobrado.\n- **Titular**: a pessoa a quem os dados se referem.\n- **ANPD**: autoridade que fiscaliza a lei.\n\n## Boas práticas no escritório\n- Coletar **só o necessário** para a finalidade.\n- Não deixar documentos com dados à vista nem telas abertas.\n- Não enviar planilhas de clientes por e-mail pessoal ou aplicativo particular.\n- Descartar papel com dados em fragmentadora.\n- Comunicar ao responsável qualquer vazamento ou envio errado.",
+      "mapa": "LGPD\n  Conceitos\n    Dado pessoal\n    Dado sensível\n    Titular\n    ANPD\n  Práticas\n    Só o necessário\n    Mesa limpa\n    Nada em contas pessoais\n    Fragmentar papel\n    Avisar incidentes",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "assistente-administrativo/m3",
+    "titulo": "Projeto prático",
+    "aulas": [
+     {
+      "id": "assistente-administrativo/a7",
+      "titulo": "Projeto: kit de rotina administrativa",
+      "assunto": "Rotinas de escritório",
+      "disciplina": "rotinas-administrativas",
+      "min": 40,
+      "apostila": "## Como funciona o projeto\nO projeto é a avaliação prática do curso: você aplica o que aprendeu numa situação de trabalho realista e confere o resultado com a lista de verificação.\n\n## A situação\nVocê foi contratado por uma pequena clínica que está desorganizada: recados se perdem, ninguém sabe onde ficam os contratos e as compras são feitas sem cotação.\n\n## O que entregar\n1. Um **e-mail** ao gestor propondo as mudanças (até 15 linhas).\n2. Uma **ata** de uma reunião fictícia em que as mudanças foram aprovadas.\n3. Um **plano de arquivo**: método escolhido para cada tipo de documento e regra de nome de arquivo.\n4. Um **formulário de recado telefônico** com os campos obrigatórios.\n\n## Como entregar\n1. Faça o projeto no seu computador ou no papel.\n2. Confira cada item da lista de verificação. Se algum item falhar, volte à aula indicada.\n3. Guarde o arquivo: ele pode entrar no seu portfólio e ser mostrado em entrevistas.\n\n## Lista de verificação\n- [ ] O e-mail tem assunto claro, pedido objetivo e assinatura.\n- [ ] A ata traz data, participantes, decisões, responsáveis e prazos.\n- [ ] Cada tipo de documento tem método de arquivamento justificado.\n- [ ] O formulário de recado tem nome, contato, assunto, data e quem retorna.\n- [ ] Nenhum documento usa dado pessoal real.",
+      "mapa": "Projeto\n  E-mail ao gestor\n  Ata\n  Plano de arquivo\n  Formulário de recado",
+      "video": ""
+     }
+    ]
+   }
+  ],
+  "categoria": "profissionalizante"
+ },
+ {
+  "slug": "excel-para-o-trabalho",
+  "titulo": "Excel para o Trabalho",
+  "descricao": "Planilhas como as empresas usam: organização de dados, fórmulas, funções de busca e condição, tabelas dinâmicas e gráficos, com um projeto de controle financeiro no final.",
+  "area": "profissional",
+  "horas": 7,
+  "modulos": [
+   {
+    "id": "excel-para-o-trabalho/m1",
+    "titulo": "Fundamentos",
+    "aulas": [
+     {
+      "id": "excel-para-o-trabalho/a1",
+      "titulo": "Planilha bem organizada: dados, formatos e referências",
+      "assunto": "Fundamentos de planilha",
+      "disciplina": "excel-profissional",
+      "min": 22,
+      "apostila": "## Regras de uma base de dados limpa\n- **Uma linha por registro** e **uma coluna por informação**.\n- Cabeçalho em uma única linha, sem células mescladas.\n- Datas como data, números como número: nada de \"R$ 10,00\" digitado como texto.\n\n## Fórmulas\nToda fórmula começa com **=**. Operadores: `+ - * / ^`.\n\n## Referências\n| Tipo | Exemplo | Ao copiar a fórmula |\n|---|---|---|\n| Relativa | A1 | Linha e coluna mudam |\n| Absoluta | $A$1 | Nada muda |\n| Mista | $A1 ou A$1 | Só a parte sem $ muda |\n\nA tecla **F4** alterna entre os tipos de referência enquanto você edita a fórmula.\n\n## Exemplo\nPara calcular o preço com imposto em B2:B20 usando a alíquota fixa em E1:\n`=B2*(1+$E$1)` e copie para baixo. Sem o $, a fórmula procuraria E2, E3…",
+      "mapa": "Fundamentos\n  Base limpa\n    Linha = registro\n    Coluna = informação\n    Sem mesclar\n  Fórmulas\n    Começam com =\n  Referências\n    Relativa A1\n    Absoluta $A$1\n    Mista\n    F4",
+      "video": ""
+     },
+     {
+      "id": "excel-para-o-trabalho/a2",
+      "titulo": "Funções essenciais: SOMA, MÉDIA, SE e CONT.SE",
+      "assunto": "Funções essenciais",
+      "disciplina": "excel-profissional",
+      "min": 25,
+      "apostila": "## Funções de resumo\n| Função | O que faz |\n|---|---|\n| `SOMA(B2:B50)` | Soma o intervalo |\n| `MÉDIA(B2:B50)` | Média aritmética |\n| `MÍNIMO` / `MÁXIMO` | Menor e maior valor |\n| `CONT.NÚM` | Conta células com número |\n| `CONT.VALORES` | Conta células não vazias |\n\n## SE: decisão\n`=SE(teste; valor_se_verdadeiro; valor_se_falso)`\nExemplo: `=SE(C2>=7;\"Aprovado\";\"Recuperação\")`\n\nCombine condições com **E** (todas verdadeiras) e **OU** (pelo menos uma):\n`=SE(E(C2>=7;D2>=75%);\"Aprovado\";\"Reprovado\")`\n\n## Contar e somar com critério\n- `=CONT.SE(A2:A100;\"SP\")` conta quantas linhas têm SP.\n- `=SOMASE(A2:A100;\"SP\";C2:C100)` soma os valores de C onde A é SP.\n- `SOMASES` e `CONT.SES` aceitam vários critérios.",
+      "mapa": "Funções essenciais\n  Resumo\n    SOMA\n    MÉDIA\n    MÍNIMO e MÁXIMO\n    CONT.VALORES\n  SE\n    Teste; verdadeiro; falso\n    E e OU\n  Com critério\n    CONT.SE\n    SOMASE\n    SOMASES",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "excel-para-o-trabalho/m2",
+    "titulo": "Análise de dados",
+    "aulas": [
+     {
+      "id": "excel-para-o-trabalho/a3",
+      "titulo": "Busca de dados: PROCV e PROCX",
+      "assunto": "Funções de busca",
+      "disciplina": "excel-profissional",
+      "min": 25,
+      "apostila": "## PROCV\n`=PROCV(valor_procurado; tabela; nº_da_coluna; FALSO)`\n- Procura o valor na **primeira coluna** da tabela e devolve o dado da coluna indicada.\n- Use **FALSO** (ou 0) para correspondência **exata**. Com VERDADEIRO, o Excel aceita valor aproximado e a tabela precisa estar ordenada.\n- Limitação: só busca para a **direita** da coluna de procura.\n\nExemplo: preço do produto cujo código está em A2, numa tabela em Produtos!A:C, com o preço na 3ª coluna:\n`=PROCV(A2;Produtos!$A:$C;3;FALSO)`\n\n## PROCX (versões recentes)\n`=PROCX(valor; coluna_de_busca; coluna_de_retorno; \"não encontrado\")`\n- Busca em qualquer direção.\n- Exata por padrão.\n- Permite mensagem quando não encontra.\n\n## Erros comuns\n| Erro | Causa provável |\n|---|---|\n| #N/D | Valor não encontrado (espaço extra, número salvo como texto) |\n| #REF! | Coluna indicada não existe na tabela |\n| #VALOR! | Tipo de dado errado na fórmula |",
+      "mapa": "Busca\n  PROCV\n    1ª coluna\n    Nº da coluna\n    FALSO = exata\n    Só à direita\n  PROCX\n    Qualquer direção\n    Exata por padrão\n  Erros\n    #N/D\n    #REF!\n    #VALOR!",
+      "video": ""
+     },
+     {
+      "id": "excel-para-o-trabalho/a4",
+      "titulo": "Tabela dinâmica, gráficos e formatação condicional",
+      "assunto": "Tabelas dinâmicas e gráficos",
+      "disciplina": "excel-profissional",
+      "min": 25,
+      "apostila": "## Tabela dinâmica\nResume milhares de linhas em segundos, sem fórmulas.\n1. Clique na base de dados.\n2. Inserir → Tabela Dinâmica.\n3. Arraste os campos para **Linhas**, **Colunas**, **Valores** e **Filtros**.\n\nExemplo: vendedores em Linhas, meses em Colunas e Soma de Vendas em Valores.\n\nQuando a base mudar, use **Atualizar**: a tabela dinâmica não recalcula sozinha.\n\n## Qual gráfico usar\n| Objetivo | Gráfico |\n|---|---|\n| Comparar categorias | Barras ou colunas |\n| Mostrar evolução no tempo | Linhas |\n| Partes de um todo (poucas fatias) | Pizza ou rosca |\n| Relação entre duas medidas | Dispersão |\n\n## Formatação condicional\nDestaca células automaticamente: vencidos em vermelho, metas batidas em verde, barras de dados para comparar valores.\n\n## Validação de dados\nLimita o que pode ser digitado (lista suspensa, datas, números dentro de um intervalo). Evita erros de digitação na origem.",
+      "mapa": "Análise\n  Tabela dinâmica\n    Linhas\n    Colunas\n    Valores\n    Filtros\n    Atualizar\n  Gráficos\n    Barras: comparar\n    Linhas: tempo\n    Pizza: partes\n  Formatação condicional\n  Validação de dados",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "excel-para-o-trabalho/m3",
+    "titulo": "Projeto prático",
+    "aulas": [
+     {
+      "id": "excel-para-o-trabalho/a5",
+      "titulo": "Projeto: controle financeiro de uma loja",
+      "assunto": "Funções essenciais",
+      "disciplina": "excel-profissional",
+      "min": 45,
+      "apostila": "## Como funciona o projeto\nO projeto é a avaliação prática do curso: você aplica o que aprendeu numa situação de trabalho realista e confere o resultado com a lista de verificação.\n\n## A situação\nUma loja de roupas anota as vendas num caderno. Monte a planilha que vai substituir o caderno.\n\n## O que montar\n1. Aba **Produtos**: código, descrição, categoria e preço.\n2. Aba **Vendas**: data, código do produto, quantidade, vendedor. A descrição e o preço vêm por **PROCV** ou **PROCX**, e o total é calculado.\n3. Aba **Resumo**: vendas por mês e por vendedor com **tabela dinâmica** e um gráfico adequado.\n4. Coluna \"Meta\" com **SE**: \"Bateu\" quando o vendedor passou de R$ 10.000 no mês.\n\n## Como entregar\n1. Faça o projeto no seu computador ou no papel.\n2. Confira cada item da lista de verificação. Se algum item falhar, volte à aula indicada.\n3. Guarde o arquivo: ele pode entrar no seu portfólio e ser mostrado em entrevistas.\n\n## Lista de verificação\n- [ ] A base de vendas tem uma linha por venda e nenhuma célula mesclada.\n- [ ] Descrição e preço são buscados por fórmula, sem digitação manual.\n- [ ] A alíquota ou meta usada em fórmulas está numa célula com referência absoluta.\n- [ ] A tabela dinâmica soma as vendas por mês e por vendedor.\n- [ ] O gráfico escolhido combina com o objetivo (evolução no tempo: linhas).\n- [ ] Há validação de dados na coluna de vendedor.",
+      "mapa": "Projeto\n  Produtos\n  Vendas com PROCV\n  Resumo dinâmico\n  Meta com SE",
+      "video": ""
+     }
+    ]
+   }
+  ],
+  "categoria": "profissionalizante"
+ },
+ {
+  "slug": "auxiliar-departamento-pessoal",
+  "titulo": "Qualificação em Auxiliar de Departamento Pessoal",
+  "descricao": "A rotina do DP de ponta a ponta: admissão, jornada e ponto, folha de pagamento, férias, 13º, FGTS e rescisão, com base na CLT e um projeto de cálculo no final.",
+  "area": "profissional",
+  "horas": 8,
+  "modulos": [
+   {
+    "id": "auxiliar-departamento-pessoal/m1",
+    "titulo": "Admissão e jornada",
+    "aulas": [
+     {
+      "id": "auxiliar-departamento-pessoal/a1",
+      "titulo": "Admissão do empregado e eSocial",
+      "assunto": "Admissão e eSocial",
+      "disciplina": "departamento-pessoal",
+      "min": 22,
+      "apostila": "## Documentos usuais na admissão\n- Documento de identidade e CPF.\n- Carteira de Trabalho Digital (consultada pelo CPF).\n- Comprovante de residência.\n- Dados bancários para pagamento.\n- Exame médico **admissional** (ASO), feito antes do início das atividades.\n- Dados de dependentes, quando houver (salário-família, IR).\n\n## Contrato de trabalho\nPode ser por prazo **indeterminado** (regra) ou **determinado**, como o **contrato de experiência**, de no máximo **90 dias** (pode ser prorrogado uma vez dentro desse limite).\n\n## eSocial\nSistema do governo em que o empregador informa os eventos trabalhistas: admissão, afastamentos, folha, desligamento. A admissão deve ser informada **antes de o empregado começar a trabalhar**.\n\n## Checklist do DP na admissão\n1. Conferir documentos.\n2. Agendar o exame admissional.\n3. Assinar contrato e termos (vale-transporte, uso de imagem quando aplicável).\n4. Enviar o evento de admissão ao eSocial.\n5. Cadastrar no ponto e na folha.",
+      "mapa": "Admissão\n  Documentos\n    Identidade e CPF\n    CTPS Digital\n    ASO admissional\n  Contrato\n    Indeterminado\n    Experiência até 90 dias\n  eSocial\n    Antes do início\n  Checklist\n    Exame\n    Contrato\n    eSocial\n    Ponto e folha",
+      "video": ""
+     },
+     {
+      "id": "auxiliar-departamento-pessoal/a2",
+      "titulo": "Jornada, horas extras e intervalos",
+      "assunto": "Jornada de trabalho",
+      "disciplina": "departamento-pessoal",
+      "min": 22,
+      "apostila": "## Limites da jornada (CLT e Constituição)\n- **8 horas por dia** e **44 horas por semana**, salvo regime especial.\n- Hora extra com adicional de, no mínimo, **50%** sobre a hora normal.\n- Em regra, até **2 horas extras por dia**.\n\n## Intervalos\n| Jornada diária | Intervalo para repouso e alimentação |\n|---|---|\n| Até 4 horas | Não obrigatório |\n| Mais de 4 até 6 horas | 15 minutos |\n| Mais de 6 horas | Mínimo 1 hora, máximo 2 horas |\n\n- **Interjornada**: pelo menos **11 horas** de descanso entre um dia de trabalho e outro.\n- **Descanso semanal remunerado (DSR)**: 24 horas consecutivas, preferencialmente aos domingos.\n\n## Cálculo da hora normal\nSalário mensal ÷ **220** (divisor da jornada de 44 horas semanais).\nExemplo: salário de R$ 2.200 → hora normal de R$ 10 → hora extra a 50% = R$ 15.\n\n## Adicional noturno (trabalhador urbano)\nTrabalho entre **22h e 5h**, com adicional mínimo de **20%** e hora noturna reduzida de 52 minutos e 30 segundos.",
+      "mapa": "Jornada\n  Limites\n    8h por dia\n    44h por semana\n    Extra: +50%\n  Intervalos\n    4 a 6h: 15 min\n    Mais de 6h: 1 a 2h\n    Interjornada 11h\n    DSR\n  Cálculo\n    Salário ÷ 220\n  Noturno\n    22h às 5h\n    +20%",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "auxiliar-departamento-pessoal/m2",
+    "titulo": "Folha, férias e rescisão",
+    "aulas": [
+     {
+      "id": "auxiliar-departamento-pessoal/a3",
+      "titulo": "Folha de pagamento: proventos e descontos",
+      "assunto": "Folha de pagamento",
+      "disciplina": "departamento-pessoal",
+      "min": 25,
+      "apostila": "## Estrutura do holerite\n| Proventos | Descontos |\n|---|---|\n| Salário | INSS do empregado |\n| Horas extras | Imposto de Renda retido (IRRF) |\n| Adicionais (noturno, insalubridade, periculosidade) | Vale-transporte (até 6% do salário básico) |\n| DSR sobre variáveis | Faltas injustificadas |\n\n## Encargos que o empregado não vê no desconto\n- **FGTS**: **8%** da remuneração, depositado pelo empregador (2% para o jovem aprendiz). Não é descontado do salário.\n- Contribuição previdenciária patronal e outras contribuições sobre a folha.\n\n## INSS do empregado\nAlíquotas **progressivas** de 7,5%, 9%, 12% e 14%, aplicadas por faixa de salário. As faixas e o teto são atualizados todo ano: consulte a tabela vigente antes de calcular.\n\n## Prazos\n- Salário mensal: até o **5º dia útil** do mês seguinte.\n- FGTS: até o **dia 20** do mês seguinte, pelo FGTS Digital.",
+      "mapa": "Folha\n  Proventos\n    Salário\n    Extras\n    Adicionais\n  Descontos\n    INSS progressivo\n    IRRF\n    VT até 6%\n    Faltas\n  FGTS\n    8% do empregador\n    Não desconta\n  Prazos\n    Salário: 5º dia útil\n    FGTS: dia 20",
+      "video": ""
+     },
+     {
+      "id": "auxiliar-departamento-pessoal/a4",
+      "titulo": "Férias e 13º salário",
+      "assunto": "Férias e 13º salário",
+      "disciplina": "departamento-pessoal",
+      "min": 22,
+      "apostila": "## Férias\n- Direito a **30 dias** após cada **12 meses** de trabalho (período aquisitivo).\n- A empresa concede nos **12 meses seguintes** (período concessivo). Fora do prazo, paga **em dobro**.\n- Remuneração com **1/3 constitucional** a mais.\n- Pagamento até **2 dias antes** do início das férias.\n- Podem ser divididas em até **3 períodos**: um com pelo menos 14 dias e os demais com pelo menos 5 dias cada, com concordância do empregado.\n- **Abono pecuniário**: o empregado pode converter 1/3 das férias (10 dias) em dinheiro, pedindo até 15 dias antes do fim do período aquisitivo.\n\nExemplo: salário de R$ 3.000 → férias de 30 dias = R$ 3.000 + R$ 1.000 (1/3) = R$ 4.000 brutos.\n\n## 13º salário\n- Equivale a **1/12 da remuneração por mês trabalhado**. Fração de **15 dias ou mais** no mês conta como mês inteiro.\n- **1ª parcela**: entre fevereiro e **30 de novembro** (ou com as férias, se o empregado pedir em janeiro).\n- **2ª parcela**: até **20 de dezembro**, com os descontos de INSS e IR.",
+      "mapa": "Férias e 13º\n  Férias\n    30 dias a cada 12 meses\n    Concessivo 12 meses\n    Atraso: em dobro\n    +1/3\n    Pagar 2 dias antes\n    Até 3 períodos\n    Abono: 10 dias\n  13º\n    1/12 por mês\n    15 dias = mês\n    1ª até 30/11\n    2ª até 20/12",
+      "video": ""
+     },
+     {
+      "id": "auxiliar-departamento-pessoal/a5",
+      "titulo": "Rescisão do contrato de trabalho",
+      "assunto": "Rescisão do contrato",
+      "disciplina": "departamento-pessoal",
+      "min": 25,
+      "apostila": "## Tipos de desligamento e principais verbas\n| Tipo | Aviso prévio | Multa do FGTS | Saque do FGTS | Seguro-desemprego |\n|---|---|---|---|---|\n| Dispensa sem justa causa | Sim | 40% | Sim | Sim (se cumprir requisitos) |\n| Pedido de demissão | Empregado cumpre ou é descontado | Não | Não | Não |\n| Justa causa | Não | Não | Não | Não |\n| Acordo (art. 484-A) | Metade, se indenizado | 20% | Até 80% | Não |\n\n## Aviso prévio\n**30 dias**, mais **3 dias por ano completo** de serviço, até o máximo de **90 dias** (Lei 12.506/2011).\n\n## Verbas comuns na rescisão\n- Saldo de salário (dias trabalhados no mês).\n- Férias vencidas e proporcionais, com 1/3.\n- 13º proporcional.\n- Aviso prévio indenizado, quando houver.\n\n## Prazo\nAs verbas rescisórias são pagas em até **10 dias** contados do término do contrato, com a entrega dos documentos e a comunicação aos órgãos.",
+      "mapa": "Rescisão\n  Sem justa causa\n    Aviso\n    Multa 40%\n    Saque FGTS\n  Pedido de demissão\n    Sem multa e saque\n  Justa causa\n    Só saldo e vencidas\n  Acordo\n    Multa 20%\n    Saque 80%\n  Aviso prévio\n    30 + 3 por ano\n    Máx. 90\n  Prazo\n    10 dias",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "auxiliar-departamento-pessoal/m3",
+    "titulo": "Projeto prático",
+    "aulas": [
+     {
+      "id": "auxiliar-departamento-pessoal/a6",
+      "titulo": "Projeto: cálculos do DP de um funcionário",
+      "assunto": "Folha de pagamento",
+      "disciplina": "departamento-pessoal",
+      "min": 40,
+      "apostila": "## Como funciona o projeto\nO projeto é a avaliação prática do curso: você aplica o que aprendeu numa situação de trabalho realista e confere o resultado com a lista de verificação.\n\n## A situação\nAna foi admitida em 01/03/2025 com salário de R$ 2.640 e jornada de 44 horas semanais. Em março de 2026 fez 10 horas extras e saiu de férias em abril de 2026.\n\n## O que calcular (mostre as contas)\n1. Valor da hora normal e da hora extra a 50%.\n2. Total das horas extras de março.\n3. Valor bruto das férias de 30 dias com 1/3.\n4. Prazo máximo para pagar as férias, sabendo que começam em 06/04/2026.\n5. Valor do depósito de FGTS sobre o salário de março sem as extras, e o prazo de depósito.\n\n## Como entregar\n1. Faça o projeto no seu computador ou no papel.\n2. Confira cada item da lista de verificação. Se algum item falhar, volte à aula indicada.\n3. Guarde o arquivo: ele pode entrar no seu portfólio e ser mostrado em entrevistas.\n\n## Lista de verificação\n- [ ] Hora normal = 2.640 ÷ 220 = R$ 12,00; hora extra = R$ 18,00.\n- [ ] Horas extras de março = 10 × 18 = R$ 180,00.\n- [ ] Férias brutas = 2.640 + 880 = R$ 3.520,00.\n- [ ] Pagamento das férias até 04/04/2026 (2 dias antes).\n- [ ] FGTS = 8% × 2.640 = R$ 211,20, depositado até o dia 20 do mês seguinte.\n- [ ] Nenhum desconto de FGTS aparece no salário da empregada.",
+      "mapa": "Projeto\n  Hora normal e extra\n  Total de extras\n  Férias com 1/3\n  Prazo das férias\n  FGTS",
+      "video": ""
+     }
+    ]
+   }
+  ],
+  "categoria": "profissionalizante"
+ },
+ {
+  "slug": "atendimento-e-vendas",
+  "titulo": "Atendimento ao Cliente e Vendas",
+  "descricao": "Técnicas de atendimento, direitos do consumidor que todo vendedor precisa conhecer, processo de vendas, objeções e métricas de satisfação, com um projeto de roteiro de vendas no final.",
+  "area": "profissional",
+  "horas": 6,
+  "modulos": [
+   {
+    "id": "atendimento-e-vendas/m1",
+    "titulo": "Atendimento",
+    "aulas": [
+     {
+      "id": "atendimento-e-vendas/a1",
+      "titulo": "Fundamentos do bom atendimento",
+      "assunto": "Técnicas de atendimento",
+      "disciplina": "atendimento-vendas",
+      "min": 20,
+      "apostila": "## O que o cliente espera\n1. Ser **ouvido** sem ser interrompido.\n2. Uma **resposta clara**, mesmo que seja \"não\".\n3. Um **prazo** realista para a solução.\n4. Que alguém **assuma** o problema até o fim.\n\n## Escuta ativa\n- Deixe o cliente terminar de falar.\n- Repita com suas palavras para confirmar: \"Se entendi, o produto chegou com defeito na tampa, certo?\".\n- Anote nome, pedido e o que foi combinado.\n\n## Cliente irritado\n| Faça | Evite |\n|---|---|\n| Manter o tom calmo | Discutir ou ironizar |\n| Reconhecer o incômodo | \"Não é comigo\" |\n| Oferecer opções | Prometer o que não pode cumprir |\n| Dar retorno no prazo combinado | Sumir depois do atendimento |\n\n## Canais\nTelefone, WhatsApp, e-mail, chat e redes sociais. Em todos, o registro do atendimento evita que o cliente precise repetir a história.",
+      "mapa": "Atendimento\n  Expectativas\n    Ser ouvido\n    Resposta clara\n    Prazo\n    Responsável\n  Escuta ativa\n    Não interromper\n    Confirmar\n    Anotar\n  Cliente irritado\n    Calma\n    Opções\n    Retorno",
+      "video": ""
+     },
+     {
+      "id": "atendimento-e-vendas/a2",
+      "titulo": "Direitos do consumidor no balcão",
+      "assunto": "Direitos do consumidor",
+      "disciplina": "atendimento-vendas",
+      "min": 22,
+      "apostila": "## Código de Defesa do Consumidor (Lei 8.078/1990): o essencial\n- **Arrependimento**: em compras **fora do estabelecimento** (internet, telefone, domicílio), o consumidor pode desistir em **7 dias** a contar da assinatura ou do recebimento, com devolução integral do valor.\n- Na loja física, a troca por arrependimento **não é obrigatória**: é política da loja (se anunciada, deve ser cumprida).\n\n## Produto com defeito (vício)\n- Prazo para reclamar: **30 dias** para produtos **não duráveis** e **90 dias** para **duráveis**.\n- O fornecedor tem até **30 dias** para consertar. Se não resolver, o consumidor escolhe entre troca, devolução do dinheiro ou abatimento do preço.\n\n## Oferta e preço\n- A oferta anunciada **obriga** o fornecedor.\n- Havendo dois preços para o mesmo produto, vale o **menor**.\n\n## Postura correta\nConhecer as regras evita prometer o que a lei não exige e negar o que ela garante.",
+      "mapa": "Direitos do consumidor\n  Arrependimento\n    Fora da loja\n    7 dias\n  Vício\n    30 dias não durável\n    90 dias durável\n    Conserto em 30 dias\n  Oferta\n    Obriga\n    Menor preço vale",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "atendimento-e-vendas/m2",
+    "titulo": "Vendas e resultados",
+    "aulas": [
+     {
+      "id": "atendimento-e-vendas/a3",
+      "titulo": "Processo de vendas e objeções",
+      "assunto": "Processo de vendas",
+      "disciplina": "atendimento-vendas",
+      "min": 22,
+      "apostila": "## Etapas da venda consultiva\n1. **Abordagem**: cumprimente e crie conexão (rapport).\n2. **Sondagem**: pergunte antes de oferecer. Para quem é? Para que vai usar? Quanto pretende investir?\n3. **Apresentação**: fale de **benefícios** ligados ao que o cliente disse, não só de características.\n4. **Objeções**: trate as dúvidas.\n5. **Fechamento**: proponha o próximo passo.\n6. **Pós-venda**: confirme a entrega e a satisfação.\n\n## Característica × benefício\n| Característica | Benefício para o cliente |\n|---|---|\n| Bateria de 5.000 mAh | Passa o dia inteiro sem carregar |\n| Tecido antimanchas | Menos tempo lavando roupa |\n\n## Objeções mais comuns\n- **\"Está caro\"**: mostre valor, compare custo por uso, ofereça condições.\n- **\"Vou pensar\"**: pergunte qual ponto ainda gera dúvida.\n- **\"Já tenho fornecedor\"**: descubra o que poderia ser melhor.\n\nObjeção é sinal de interesse: quem não tem interesse não pergunta.",
+      "mapa": "Vendas\n  Etapas\n    Abordagem\n    Sondagem\n    Apresentação\n    Objeções\n    Fechamento\n    Pós-venda\n  Benefício > característica\n  Objeções\n    Caro: valor\n    Vou pensar: qual dúvida\n    Já tenho: o que melhorar",
+      "video": ""
+     },
+     {
+      "id": "atendimento-e-vendas/a4",
+      "titulo": "Métricas: conversão, ticket médio e NPS",
+      "assunto": "Métricas de vendas e satisfação",
+      "disciplina": "atendimento-vendas",
+      "min": 20,
+      "apostila": "## Indicadores de vendas\n| Indicador | Fórmula |\n|---|---|\n| Taxa de conversão | vendas ÷ atendimentos (ou visitas) × 100 |\n| Ticket médio | faturamento ÷ número de vendas |\n| Meta atingida | realizado ÷ meta × 100 |\n\nExemplo: 200 atendimentos e 30 vendas → conversão de 15%. Faturamento de R$ 6.000 em 30 vendas → ticket médio de R$ 200.\n\n## NPS (Net Promoter Score)\nPergunta: \"De 0 a 10, quanto você recomendaria nossa empresa a um amigo?\"\n- **Promotores**: notas 9 e 10.\n- **Neutros**: 7 e 8.\n- **Detratores**: 0 a 6.\n\n**NPS = % de promotores − % de detratores** (os neutros não entram na conta). O resultado vai de −100 a +100.\n\nExemplo: 100 respostas, 60 promotores, 25 neutros, 15 detratores → NPS = 60 − 15 = **45**.",
+      "mapa": "Métricas\n  Conversão\n    Vendas ÷ atendimentos\n  Ticket médio\n    Faturamento ÷ vendas\n  NPS\n    Promotores 9-10\n    Neutros 7-8\n    Detratores 0-6\n    % prom. − % detr.",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "atendimento-e-vendas/m3",
+    "titulo": "Projeto prático",
+    "aulas": [
+     {
+      "id": "atendimento-e-vendas/a5",
+      "titulo": "Projeto: roteiro de atendimento e vendas",
+      "assunto": "Processo de vendas",
+      "disciplina": "atendimento-vendas",
+      "min": 35,
+      "apostila": "## Como funciona o projeto\nO projeto é a avaliação prática do curso: você aplica o que aprendeu numa situação de trabalho realista e confere o resultado com a lista de verificação.\n\n## A situação\nUma loja de eletrodomésticos quer padronizar o atendimento. Você vai escrever o roteiro.\n\n## O que entregar\n1. Roteiro de **abordagem e sondagem** com 5 perguntas abertas.\n2. Tabela com 5 **características e benefícios** de um produto à sua escolha.\n3. Respostas para as objeções \"está caro\" e \"vou pensar\".\n4. Texto de resposta a um cliente que quer devolver um produto comprado **pelo site** há 4 dias.\n5. Cálculo do NPS de uma pesquisa com 80 respostas: 40 promotores, 24 neutros e 16 detratores.\n\n## Como entregar\n1. Faça o projeto no seu computador ou no papel.\n2. Confira cada item da lista de verificação. Se algum item falhar, volte à aula indicada.\n3. Guarde o arquivo: ele pode entrar no seu portfólio e ser mostrado em entrevistas.\n\n## Lista de verificação\n- [ ] As perguntas de sondagem são abertas (não se respondem com sim ou não).\n- [ ] Cada característica tem um benefício para o cliente.\n- [ ] A resposta ao 'está caro' fala de valor, não só de desconto.\n- [ ] A resposta sobre a devolução reconhece o direito de arrependimento de 7 dias.\n- [ ] NPS = 50% − 20% = 30.",
+      "mapa": "Projeto\n  Sondagem\n  Benefícios\n  Objeções\n  Devolução online\n  NPS",
+      "video": ""
+     }
+    ]
+   }
+  ],
+  "categoria": "profissionalizante"
+ },
+ {
+  "slug": "financas-e-empreendedorismo",
+  "titulo": "Finanças Pessoais e Empreendedorismo",
+  "descricao": "Organização do dinheiro pessoal e do pequeno negócio: orçamento, juros, preço de venda, fluxo de caixa, ponto de equilíbrio e noções de MEI, com um projeto de plano financeiro no final.",
+  "area": "profissional",
+  "horas": 6,
+  "modulos": [
+   {
+    "id": "financas-e-empreendedorismo/m1",
+    "titulo": "Finanças pessoais",
+    "aulas": [
+     {
+      "id": "financas-e-empreendedorismo/a1",
+      "titulo": "Orçamento, reserva de emergência e dívidas",
+      "assunto": "Finanças pessoais",
+      "disciplina": "financas-empreendedorismo",
+      "min": 22,
+      "apostila": "## Orçamento em três passos\n1. Anote **todas** as entradas do mês.\n2. Separe os gastos em **fixos** (aluguel, contas) e **variáveis** (mercado, lazer).\n3. Defina quanto vai para cada categoria **antes** de gastar.\n\nUma referência comum é a divisão **50-30-20**: 50% para necessidades, 30% para desejos e 20% para objetivos e reserva. Ajuste à sua realidade.\n\n## Reserva de emergência\nDinheiro para imprevistos (desemprego, saúde, conserto). Referência: de **3 a 6 meses** do custo de vida, numa aplicação de **baixo risco e resgate rápido**.\n\n## Dívidas\n- Liste todas com saldo e **taxa de juros**.\n- Priorize quitar as de **juros mais altos** (rotativo do cartão e cheque especial costumam ser as mais caras).\n- Troque dívida cara por mais barata (portabilidade, consignado) só se não for gerar nova dívida.",
+      "mapa": "Finanças pessoais\n  Orçamento\n    Entradas\n    Fixos e variáveis\n    50-30-20\n  Reserva\n    3 a 6 meses\n    Baixo risco\n    Resgate rápido\n  Dívidas\n    Listar com juros\n    Pagar as mais caras primeiro",
+      "video": ""
+     },
+     {
+      "id": "financas-e-empreendedorismo/a2",
+      "titulo": "Juros simples e compostos",
+      "assunto": "Matemática financeira",
+      "disciplina": "financas-empreendedorismo",
+      "min": 22,
+      "apostila": "## Juros simples\nOs juros incidem sempre sobre o **capital inicial**.\n**J = C × i × t** e **M = C + J**\nExemplo: R$ 1.000 a 2% ao mês por 5 meses → J = 1.000 × 0,02 × 5 = R$ 100 → M = R$ 1.100.\n\n## Juros compostos\nOs juros incidem sobre o **montante acumulado** (juros sobre juros).\n**M = C × (1 + i)ⁿ**\nExemplo: R$ 1.000 a 2% ao mês por 2 meses → M = 1.000 × 1,02² = R$ 1.040,40.\n\n## Por que importa\n| Situação | Efeito dos juros compostos |\n|---|---|\n| Investimento de longo prazo | Trabalha a seu favor |\n| Dívida do cartão | Trabalha contra você |\n\n## Taxa e prazo na mesma unidade\nTaxa mensal com prazo em meses; taxa anual com prazo em anos. Nunca misture.",
+      "mapa": "Juros\n  Simples\n    J = C·i·t\n    Sobre o capital\n  Compostos\n    M = C(1+i)^n\n    Juros sobre juros\n  Unidades\n    Taxa e prazo iguais",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "financas-e-empreendedorismo/m2",
+    "titulo": "Pequeno negócio",
+    "aulas": [
+     {
+      "id": "financas-e-empreendedorismo/a3",
+      "titulo": "Preço de venda, fluxo de caixa e ponto de equilíbrio",
+      "assunto": "Gestão do pequeno negócio",
+      "disciplina": "financas-empreendedorismo",
+      "min": 25,
+      "apostila": "## Custos\n- **Fixos**: não mudam com a quantidade vendida (aluguel, internet, pró-labore).\n- **Variáveis**: crescem com cada venda (matéria-prima, embalagem, comissão, taxa do cartão).\n\n## Margem de contribuição\n**Preço de venda − custo variável unitário**. É quanto cada venda sobra para pagar os custos fixos e gerar lucro.\n\n## Ponto de equilíbrio\n**Quantidade = custos fixos ÷ margem de contribuição unitária**\nExemplo: custos fixos de R$ 4.000; produto vendido a R$ 50 com custo variável de R$ 30 → margem de R$ 20 → é preciso vender **200 unidades** por mês para não ter prejuízo.\n\n## Fluxo de caixa\nRegistro de **entradas e saídas** por data. Mostra se vai faltar dinheiro **antes** de faltar.\n- Separe o dinheiro da empresa do dinheiro pessoal.\n- Lucro no papel não é dinheiro no caixa: vendas a prazo entram depois.\n\n## Capital de giro\nDinheiro necessário para manter a operação enquanto os clientes não pagam (estoque, salários, fornecedores).",
+      "mapa": "Pequeno negócio\n  Custos\n    Fixos\n    Variáveis\n  Margem\n    Preço − variável\n  Ponto de equilíbrio\n    Fixos ÷ margem\n  Fluxo de caixa\n    Entradas e saídas\n    Separar PF e PJ\n  Capital de giro",
+      "video": ""
+     },
+     {
+      "id": "financas-e-empreendedorismo/a4",
+      "titulo": "MEI e formalização",
+      "assunto": "MEI e formalização",
+      "disciplina": "financas-empreendedorismo",
+      "min": 20,
+      "apostila": "## O que é o MEI\nO **Microempreendedor Individual** é a forma mais simples de formalizar um pequeno negócio. Dá CNPJ, permite emitir nota fiscal e garante cobertura previdenciária.\n\n## Regras principais\n- Limite **anual de faturamento** definido em lei. Confira o valor vigente no Portal do Empreendedor antes de abrir.\n- Atividade precisa constar na **lista de ocupações permitidas**.\n- Pode contratar **um empregado**.\n- Não pode ser sócio ou titular de outra empresa.\n\n## Obrigações\n- Pagar o **DAS** mensal (valor fixo que inclui INSS e, conforme a atividade, ICMS e/ou ISS).\n- Entregar a **declaração anual** de faturamento (DASN-SIMEI) até **31 de maio** do ano seguinte.\n- Guardar as notas de compras e vendas.\n\n## Canvas do modelo de negócio\nFerramenta de uma página com 9 blocos: segmentos de clientes, proposta de valor, canais, relacionamento, fontes de receita, recursos-chave, atividades-chave, parcerias e estrutura de custos.",
+      "mapa": "MEI\n  Vantagens\n    CNPJ\n    Nota fiscal\n    Previdência\n  Regras\n    Limite anual\n    Atividades permitidas\n    1 empregado\n  Obrigações\n    DAS mensal\n    DASN até 31/05\n  Canvas\n    9 blocos",
+      "video": ""
+     }
+    ]
+   },
+   {
+    "id": "financas-e-empreendedorismo/m3",
+    "titulo": "Projeto prático",
+    "aulas": [
+     {
+      "id": "financas-e-empreendedorismo/a5",
+      "titulo": "Projeto: plano financeiro de um pequeno negócio",
+      "assunto": "Gestão do pequeno negócio",
+      "disciplina": "financas-empreendedorismo",
+      "min": 40,
+      "apostila": "## Como funciona o projeto\nO projeto é a avaliação prática do curso: você aplica o que aprendeu numa situação de trabalho realista e confere o resultado com a lista de verificação.\n\n## A situação\nCarla quer vender bolos por encomenda. Cada bolo é vendido a R$ 80 e custa R$ 35 em ingredientes e embalagem. Os custos fixos mensais são R$ 1.800 (gás, energia, internet e o DAS).\n\n## O que entregar\n1. Margem de contribuição por bolo.\n2. Ponto de equilíbrio em bolos por mês.\n3. Lucro se ela vender 60 bolos no mês.\n4. Um fluxo de caixa simples de 4 semanas, considerando que metade das vendas é recebida só na semana seguinte.\n5. Um Canvas de uma página para o negócio.\n\n## Como entregar\n1. Faça o projeto no seu computador ou no papel.\n2. Confira cada item da lista de verificação. Se algum item falhar, volte à aula indicada.\n3. Guarde o arquivo: ele pode entrar no seu portfólio e ser mostrado em entrevistas.\n\n## Lista de verificação\n- [ ] Margem de contribuição = 80 − 35 = R$ 45.\n- [ ] Ponto de equilíbrio = 1.800 ÷ 45 = 40 bolos.\n- [ ] Lucro com 60 bolos = 60 × 45 − 1.800 = R$ 900.\n- [ ] O fluxo de caixa mostra recebimentos atrasados na semana seguinte.\n- [ ] O Canvas preenche os 9 blocos.",
+      "mapa": "Projeto\n  Margem\n  Ponto de equilíbrio\n  Lucro\n  Fluxo de caixa\n  Canvas",
+      "video": ""
+     }
+    ]
+   }
+  ],
+  "categoria": "profissionalizante"
+ },
+ {
   "slug": "oab-primeira-fase",
   "titulo": "OAB 1ª Fase — Exame de Ordem completo",
   "descricao": "As 17 disciplinas da prova objetiva, na ordem de peso, com apostilas, mapas mentais, questões comentadas no estilo FGV e simulado de 80 questões.",

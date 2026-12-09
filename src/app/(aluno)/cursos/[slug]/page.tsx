@@ -2,7 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, CheckCircle2, Circle, Clock3, FileText, ListChecks, Network, PlayCircle } from "lucide-react";
-import { aulasDoCurso, cursoPorSlug, questoesDoCurso } from "@/conteudo";
+import { QUESTOES, aulasDoCurso, cursoPorSlug, questoesDoCurso } from "@/conteudo";
+import { DOMINIO_MINIMO, dominioDoModulo } from "@/lib/metodo";
+import { cn } from "@/lib/utils";
 import { getProgresso } from "@/lib/progresso";
 import { Anel } from "@/components/ui/progress";
 import { BotaoCertificado } from "@/components/estudo/acoes";
@@ -58,10 +60,17 @@ export default async function CursoPage({ params }: { params: Promise<{ slug: st
       </header>
 
       <div className="space-y-5">
-        {c.modulos.map((m, mi) => (
+        {c.modulos.map((m, mi) => {
+          const chaves = new Set(m.aulas.map((a) => `${a.disciplina}|${a.assunto}`));
+          const dom = dominioDoModulo(QUESTOES.filter((q) => chaves.has(`${q.disciplina}|${q.assunto}`)), prog.respostas);
+          return (
           <section key={m.id} className="cartao-premium overflow-hidden rounded-2xl border border-borda">
-            <h2 className="flex items-center gap-3 border-b border-borda bg-superficie-alta/50 px-5 py-3 text-[0.9375rem] font-semibold">
-              <span className="num grid h-6 w-6 place-items-center rounded-full bg-primaria text-[0.6875rem] text-primaria-texto">{mi + 1}</span> {m.titulo}
+            <h2 className="flex flex-wrap items-center gap-3 border-b border-borda bg-superficie-alta/50 px-5 py-3 text-[0.9375rem] font-semibold">
+              <span className="num grid h-6 w-6 place-items-center rounded-full bg-primaria text-[0.6875rem] text-primaria-texto">{mi + 1}</span> <span className="min-w-0 flex-1">{m.titulo}</span>
+              <span title={`Domínio do módulo: acerto nas questões dos assuntos deste módulo. Meta: ${Math.round(DOMINIO_MINIMO * 100)}%.`}
+                className={cn("rounded-full px-2.5 py-0.5 text-[0.75rem] font-semibold", dom.status === "dominado" ? "bg-acerto/10 text-acerto" : dom.status === "revisar" ? "bg-revisar/10 text-revisar" : "bg-superficie-alta text-texto-suave")}>
+                {dom.status === "dominado" ? `Dominado · ${Math.round(dom.taxa * 100)}%` : dom.status === "revisar" ? `Revise antes de avançar · ${Math.round(dom.taxa * 100)}%` : `Domínio: responda ${Math.max(1, Math.min(4, dom.total) - dom.respondidas)} questão(ões)`}
+              </span>
             </h2>
             <ol>
               {m.aulas.map((a) => {
@@ -86,7 +95,8 @@ export default async function CursoPage({ params }: { params: Promise<{ slug: st
               })}
             </ol>
           </section>
-        ))}
+          );
+        })}
       </div>
     </div>
   );

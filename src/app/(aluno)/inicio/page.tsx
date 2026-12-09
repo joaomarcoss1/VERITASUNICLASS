@@ -23,6 +23,8 @@ import { EstudosDoDia } from "@/components/painel/caderno/estudos-do-dia";
 import { formatDuracao } from "@/lib/utils";
 import { CURSOS, aulasDoCurso } from "@/conteudo";
 import { getProgresso } from "@/lib/progresso";
+import { getEstadoCiclo } from "@/lib/data/ciclo";
+import { CicloHoje } from "@/components/painel/ciclo-hoje";
 
 export const metadata: Metadata = { title: "Início" };
 export const dynamic = "force-dynamic";
@@ -35,6 +37,7 @@ function saudacao() {
 export default async function InicioPage() {
   const painel = await getPainel();
   if ("precisaOnboarding" in painel) redirect("/onboarding");
+  const { dia: ciclo } = await getEstadoCiclo();
   const nivel = nivelPorXp(painel.aluno.xpTotal);
   // "Continuar de onde parou": próxima aula real do curso em andamento
   const prog = await getProgresso();
@@ -72,6 +75,8 @@ export default async function InicioPage() {
           <Link href="/rotina" className={botaoClasses("secundaria", "rounded-full")}><Plus className="h-4 w-4" /> Adicionar estudo</Link>
         </div>
       </div>
+
+      <CicloHoje {...ciclo} />
 
       {/* Indicadores */}
       <div className="grid grid-cols-2 gap-3 sm:gap-4 xl:grid-cols-4">

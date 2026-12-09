@@ -7,7 +7,7 @@ import { CabecalhoPagina } from "@/components/ui/card";
 import { QuestaoCartao } from "@/components/estudo/questao";
 import { botaoClasses } from "@/components/ui/button";
 
-export const metadata: Metadata = { title: "Fixação" };
+export const metadata: Metadata = { title: "Revisão" };
 export const dynamic = "force-dynamic";
 
 /** Revisão dos erros: toda questão errada volta aqui até ser acertada (no banco, com repetição espaçada). */
@@ -19,7 +19,7 @@ export default async function FixacaoPage() {
   const resolvidas = Object.keys(prog.respostas).length;
   return (
     <div className="escalonado space-y-6">
-      <CabecalhoPagina sobretitulo="Praticar" titulo="Fixação" descricao="Seus erros viram revisão: refaça até acertar. O intervalo aumenta a cada acerto (1, 3, 7, 15 e 30 dias)."
+      <CabecalhoPagina sobretitulo="Ciclo Veritas · Revisar" titulo="Revisão" descricao="Erros e acertos sem certeza voltam aqui. A cada acerto seguro, a questão some e volta mais tarde: 1, 3, 7, 21 e 60 dias. Acerto no chute não avança o intervalo."
         acoes={<div className="flex items-center gap-2 rounded-xl border border-borda bg-superficie px-4 py-2.5"><BrainCircuit className="h-5 w-5 text-revisar" /><span className="num text-xl font-semibold">{fila.length}</span><span className="text-[0.75rem] text-texto-suave">para revisar</span></div>} />
       {fila.length === 0 ? (
         <div className="rounded-2xl border border-dashed border-borda-forte p-10 text-center">
@@ -29,7 +29,7 @@ export default async function FixacaoPage() {
           <Link href="/questoes?s=nao" className={botaoClasses("primaria", "mt-4")}>Resolver questões</Link>
         </div>
       ) : (
-        <div className="space-y-5">{fila.map((q, i) => <QuestaoCartao key={q.id} q={publica(q)} numero={i + 1} origem="revisao" anterior={prog.respostas[q.id]} />)}</div>
+        <div className="space-y-5">{fila.map((q, i) => <QuestaoCartao key={q.id} q={publica(q)} numero={i + 1} origem="revisao" confianca="obrigatoria" anterior={prog.respostas[q.id]} />)}</div>
       )}
     </div>
   );

@@ -10,6 +10,7 @@ const Resp = z.object({
   letra: z.string().min(1).max(1),
   origem: z.enum(["banco", "aula", "revisao", "diagnostico"]).default("banco"),
   tempo: z.number().int().min(0).max(7200).optional(),
+  confianca: z.union([z.literal(1), z.literal(2), z.literal(3)]).optional(),
 });
 
 export type Correcao = { ok: true; correta: boolean; gabarito: string; comentario: string; estatistica: Record<string, number> | null } | { ok: false; erro: string };
@@ -28,7 +29,8 @@ export async function responderQuestao(input: z.input<typeof Resp>): Promise<Cor
   }
   if (!letras(q).includes(d.data.letra)) return { ok: false, erro: "Questão ou alternativa inválida." };
   const correta = q.correta === d.data.letra;
-  await salvarResposta(q.id, d.data.letra, correta, d.data.origem, d.data.tempo);
+  await salvarResposta(q.id, d.data.letra, correta, d.data.origem, d.data.tempo, d.data.confianca);
+  revalidatePath("/praticar");
   const estatistica = await estatisticaQuestao(q.id);
   revalidatePath("/inicio");
   return { ok: true, correta, gabarito: q.correta, comentario: q.comentario, estatistica };

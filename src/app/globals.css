@@ -74,6 +74,11 @@
   --disc-processo-trabalho: #7A5A2E;
   --disc-direito-previdenciario: #1F7A5C;
   --disc-etica-servico-publico: #8A6A12;
+  --disc-rotinas-administrativas: #4A6FA5;
+  --disc-excel-profissional: #217A4B;
+  --disc-departamento-pessoal: #A3543A;
+  --disc-atendimento-vendas: #C2457A;
+  --disc-financas-empreendedorismo: #2F8A8A;
   color-scheme: light;
 }
 
@@ -128,6 +133,11 @@
   --disc-processo-trabalho: #B1813F;
   --disc-direito-previdenciario: #2AB688;
   --disc-etica-servico-publico: #CE9D16;
+  --disc-rotinas-administrativas: #6E8FC4;
+  --disc-excel-profissional: #3FA56D;
+  --disc-departamento-pessoal: #C7745A;
+  --disc-atendimento-vendas: #DB6A98;
+  --disc-financas-empreendedorismo: #48A8A8;
   color-scheme: dark;
 }
 

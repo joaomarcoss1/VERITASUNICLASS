@@ -40,7 +40,7 @@ out += "insert into public.question_comments (question_id, body, status)\nselect
 out += q.map((x) => `(${lit(x.id)}, ${lit(x.comentario)})`).join(",\n");
 out += "\n) as v(code, body) join public.questions q on q.content_hash = v.code\non conflict (question_id) do update set body = excluded.body, status = 'publicado';\n\n";
 
-for (const cu of c.filter((x) => x.area !== "oab" && x.area !== "inss")) {
+for (const cu of c.filter((x) => x.area !== "oab" && x.area !== "inss" && !x.categoria)) {
   out += `insert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
   cu.modulos.forEach((m, mi) => {
     out += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
@@ -235,7 +235,7 @@ select '${nome} instalada' as status, (select count(*) from public.questions whe
 begin;
 `;
   let n = 0;
-  for (const cu of c) {
+  for (const cu of c.filter((x) => !x.categoria)) {
     s += `\n-- ${cu.titulo}\ninsert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
     cu.modulos.forEach((m, mi) => {
       s += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
@@ -247,7 +247,7 @@ begin;
   }
   s += `\ncommit;\n\nselect 'Fase 6C instalada' as status, (select count(*) from public.courses) as cursos, (select count(*) from public.lessons where code is not null) as aulas;\n`;
   writeFileSync("supabase/fase-6c-aulas.sql", s);
-  console.log(`fase-6c-aulas.sql: ${c.length} cursos, ${n} aulas, ${(s.length / 1024).toFixed(0)} KB`);
+  console.log(`fase-6c-aulas.sql: ${c.filter((x) => !x.categoria).length} cursos, ${n} aulas, ${(s.length / 1024).toFixed(0)} KB`);
 }
 
 // ---------------------------------------------------------------------
@@ -287,4 +287,67 @@ select '${nome} instalada' as status, difficulty as dificuldade, count(*) as que
     writeFileSync(`supabase/${nome}.sql`, sql);
     console.log(`${nome}.sql: ${qs.length} questões, ${(sql.length / 1024).toFixed(0)} KB`);
   });
+}
+
+// ---------------------------------------------------------------------
+// FASE 7: Ciclo Veritas (confiança, revisão 1-3-7-21-60, meu_ciclo) e cursos
+// profissionalizantes (disciplinas, questões vf-* e aulas) → supabase/fase-7.sql
+// Requer as fases 2 a 6. Pode rodar mais de uma vez.
+// ---------------------------------------------------------------------
+{
+  const prof = JSON.parse(readFileSync("src/conteudo/dados/profissional.json", "utf8"));
+  const cursos = c.filter((x) => x.categoria === "profissionalizante");
+  const cat = readFileSync("src/lib/catalog.ts", "utf8");
+  const css = readFileSync("src/app/globals.css", "utf8");
+  const ids = [...new Set(prof.map((x) => x.disciplina))];
+  const subj = ids.map((id) => {
+    const m = cat.match(new RegExp(`id: "${id}", nome: "([^"]+)", curto: "([^"]+)"`));
+    const cor = css.match(new RegExp(`--disc-${id}: (#[0-9A-Fa-f]{6})`));
+    if (!m || !cor) throw new Error(`disciplina sem catálogo/cor: ${id}`);
+    return `  (${lit(id)}, ${lit(m[1])}, ${lit(m[2])}, ${lit(cor[1])})`;
+  });
+  const itens = prof.map((x) => ({ codigo: x.id, disciplina: x.disciplina, assunto: x.assunto, tipo: x.tipo, banca: x.banca, orgao: x.orgao, ano: x.ano, dificuldade: x.dificuldade, enunciado: x.enunciado, alternativas: x.alternativas, correta: x.correta, comentario: x.comentario, inedita: true }));
+  const DELIM = "$" + "ACERVO" + "$";
+  const js = JSON.stringify(itens);
+  if (js.includes(DELIM)) throw new Error("delimitador em conflito");
+  let s = `-- =====================================================================
+-- Academia Veritas UniClass — FASE 7: Ciclo Veritas e cursos profissionalizantes
+-- Rode DEPOIS das fases 2 a 6. Pode rodar mais de uma vez (atualiza sem apagar histórico).
+-- Atenção: não rode a fase 2 de novo depois desta (ela recria a versão antiga de registrar_resposta).
+-- Arquivo gerado por scripts/gerar-sql-conteudo.mjs — não edite à mão.
+-- =====================================================================
+
+${readFileSync("supabase/fase-7-funcoes.sql", "utf8")}
+-- ---------------------------------------------------------------------
+-- Área e disciplinas da qualificação profissional
+-- ---------------------------------------------------------------------
+insert into public.areas (id, name) values ('profissional', 'Qualificação profissional') on conflict do nothing;
+
+insert into public.subjects (id, name, short_name, color) values
+${subj.join(",\n")}
+on conflict (id) do update set name = excluded.name, short_name = excluded.short_name, color = excluded.color;
+
+-- ${itens.length} questões inéditas comentadas dos cursos profissionalizantes
+do $f7$
+declare r jsonb;
+begin
+  for r in select * from jsonb_array_elements(${DELIM}${js}${DELIM}::jsonb) loop
+    perform public._gravar_questao(r);
+  end loop;
+end $f7$;
+`;
+  let n = 0;
+  for (const cu of cursos) {
+    s += `\n-- ${cu.titulo}\ninsert into public.courses (slug, title, description, area_id, workload_hours, status) values (${lit(cu.slug)}, ${lit(cu.titulo)}, ${lit(cu.descricao)}, ${lit(cu.area)}, ${cu.horas}, 'publicado')\non conflict (slug) do update set title = excluded.title, description = excluded.description, area_id = excluded.area_id, workload_hours = excluded.workload_hours, status = 'publicado';\n`;
+    cu.modulos.forEach((m, mi) => {
+      s += `insert into public.modules (course_id, title, position, code) select id, ${lit(m.titulo)}, ${mi + 1}, ${lit(m.id)} from public.courses where slug = ${lit(cu.slug)}\non conflict (code) do update set title = excluded.title, position = excluded.position;\n`;
+      m.aulas.forEach((a, ai) => {
+        n++;
+        s += `insert into public.lessons (module_id, topic_id, title, position, duration_minutes, status, code) select m.id, public._topico(${lit(a.disciplina)}, ${lit(a.assunto)}), ${lit(a.titulo)}, ${ai + 1}, ${a.min}, 'publicado', ${lit(a.id)} from public.modules m where m.code = ${lit(m.id)}\non conflict (code) do update set module_id = excluded.module_id, title = excluded.title, position = excluded.position, duration_minutes = excluded.duration_minutes, topic_id = excluded.topic_id, status = 'publicado';\n`;
+      });
+    });
+  }
+  s += `\nselect 'Fase 7 instalada' as status, (select count(*) from public.questions where content_hash like 'vf-%') as questoes_profissionais, (select count(*) from public.courses where area_id = 'profissional') as cursos_profissionais;\n`;
+  writeFileSync("supabase/fase-7.sql", s);
+  console.log(`fase-7.sql: ${itens.length} questões, ${cursos.length} cursos, ${n} aulas, ${(s.length / 1024).toFixed(0)} KB`);
 }

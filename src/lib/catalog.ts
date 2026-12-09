@@ -27,6 +27,7 @@ export const AREAS: Area[] = [
   { id: "enem", nome: "ENEM / Vestibular", descricao: "Ensino médio e acesso à universidade" },
   { id: "oab", nome: "OAB / Exame de Ordem", descricao: "1ª fase do Exame da Ordem dos Advogados" },
   { id: "inss", nome: "INSS e Previdência", descricao: "Técnico e Analista do Seguro Social" },
+  { id: "profissional", nome: "Qualificação profissional", descricao: "Cursos livres para o mercado de trabalho" },
 ];
 
 export const DISCIPLINAS = [
@@ -56,6 +57,11 @@ export const DISCIPLINAS = [
   { id: "enem-humanas", nome: "ENEM · Ciências Humanas", curto: "Humanas" },
   { id: "enem-natureza", nome: "ENEM · Ciências da Natureza", curto: "Natureza" },
   { id: "enem-matematica", nome: "ENEM · Matemática", curto: "Matemática" },
+  { id: "rotinas-administrativas", nome: "Rotinas Administrativas", curto: "Administrativo" },
+  { id: "excel-profissional", nome: "Excel e Planilhas", curto: "Excel" },
+  { id: "departamento-pessoal", nome: "Departamento Pessoal", curto: "DP" },
+  { id: "atendimento-vendas", nome: "Atendimento e Vendas", curto: "Vendas" },
+  { id: "financas-empreendedorismo", nome: "Finanças e Empreendedorismo", curto: "Finanças" },
 ] as const;
 
 /** Disciplinas das provas do ENEM (questões oficiais do INEP). */
@@ -88,6 +94,11 @@ export const CONTEUDOS: Record<string, string[]> = {
   "processo-trabalho": ["Competência e reclamação", "Audiência e provas", "Recursos trabalhistas", "Execução trabalhista"],
   "direito-previdenciario": ["Seguridade social na Constituição", "Segurados e dependentes", "Custeio e contribuições", "Carência e salário de benefício", "Benefícios previdenciários", "Regras gerais do RGPS", "Assistência social (LOAS)", "Reforma da Previdência (EC 103/2019)"],
   "etica-servico-publico": ["Código de Ética do servidor (Decreto 1.171/1994)"],
+  "rotinas-administrativas": ["Rotinas de escritório", "Comunicação empresarial", "Organização do trabalho", "Arquivo e documentos", "Estoque e compras", "LGPD no trabalho"],
+  "excel-profissional": ["Fundamentos de planilha", "Funções essenciais", "Funções de busca", "Tabelas dinâmicas e gráficos"],
+  "departamento-pessoal": ["Admissão e eSocial", "Jornada de trabalho", "Folha de pagamento", "Férias e 13º salário", "Rescisão do contrato"],
+  "atendimento-vendas": ["Técnicas de atendimento", "Direitos do consumidor", "Processo de vendas", "Métricas de vendas e satisfação"],
+  "financas-empreendedorismo": ["Finanças pessoais", "Matemática financeira", "Gestão do pequeno negócio", "MEI e formalização"],
 };
 
 export type DisciplinaId = (typeof DISCIPLINAS)[number]["id"];
@@ -153,6 +164,7 @@ export const EDITAIS: Edital[] = [
 /** Pesos padrão quando o aluno ainda não escolheu edital ("ainda não sei"). */
 export function pesosPorArea(areaId: string): Record<string, number> {
   if (areaId === "enem") return { "enem-linguagens": 45, "enem-humanas": 45, "enem-natureza": 45, "enem-matematica": 45 };
+  if (areaId === "profissional") return { "rotinas-administrativas": 3, "excel-profissional": 3, "departamento-pessoal": 2, "atendimento-vendas": 2, "financas-empreendedorismo": 2 };
   const e = EDITAIS.find((x) => x.areaId === areaId);
   if (e) return e.pesos;
   return Object.fromEntries(DISCIPLINAS.slice(0, 5).map((d) => [d.id, 1]));

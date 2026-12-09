@@ -1,10 +1,16 @@
-import { Award, FileSignature, BarChart3, BookOpen, CalendarClock, ClipboardList, CreditCard, FileCheck2, LayoutDashboard, Layers, Newspaper, Scale, Settings, Swords } from "lucide-react";
+import { Award, Compass, Gauge, Repeat, FileSignature, BarChart3, BookOpen, CalendarClock, ClipboardList, CreditCard, FileCheck2, LayoutDashboard, Layers, Newspaper, Scale, Settings, Swords } from "lucide-react";
 
 type Item = { href: string; label: string; icon: React.ComponentType<{ className?: string }> };
 
 /** Menu agrupado pela tarefa do aluno (estudar → praticar → acompanhar → conta). */
 export const NAV_GRUPOS: { titulo: string | null; itens: Item[] }[] = [
-  { titulo: null, itens: [{ href: "/inicio", label: "Início", icon: LayoutDashboard }] },
+  {
+    titulo: null,
+    itens: [
+      { href: "/inicio", label: "Hoje", icon: LayoutDashboard },
+      { href: "/metodo", label: "Método Veritas", icon: Compass },
+    ],
+  },
   {
     titulo: "Estudar",
     itens: [
@@ -17,9 +23,11 @@ export const NAV_GRUPOS: { titulo: string | null; itens: Item[] }[] = [
   {
     titulo: "Praticar",
     itens: [
-      { href: "/questoes", label: "Questões", icon: ClipboardList },
+      { href: "/praticar", label: "Bloco do dia", icon: Repeat },
+      { href: "/fixacao", label: "Revisão", icon: Layers },
+      { href: "/questoes", label: "Banco de questões", icon: ClipboardList },
       { href: "/simulados", label: "Simulados", icon: Swords },
-      { href: "/fixacao", label: "Fixação", icon: Layers },
+      { href: "/diagnostico", label: "Diagnóstico", icon: Gauge },
     ],
   },
   {
@@ -43,4 +51,4 @@ export const NAV_GRUPOS: { titulo: string | null; itens: Item[] }[] = [
 export const NAV_TODOS = NAV_GRUPOS.flatMap((g) => g.itens);
 
 /** Barra inferior no celular: 4 destinos + "Menu". */
-export const NAV_MOBILE = ["/inicio", "/questoes", "/rotina", "/desempenho"] as const;
+export const NAV_MOBILE = ["/inicio", "/praticar", "/fixacao", "/cursos"] as const;

@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
-import { PlayCircle } from "lucide-react";
-import { CURSOS, aulasDoCurso } from "@/conteudo";
+import { GraduationCap, PlayCircle } from "lucide-react";
+import { CATEGORIAS, CURSOS, aulasDoCurso, categoriaDoCurso } from "@/conteudo";
 import { getProgresso } from "@/lib/progresso";
 import { CabecalhoPagina } from "@/components/ui/card";
 import { Barra } from "@/components/ui/progress";
@@ -25,7 +25,7 @@ export default async function CursosPage() {
 
   return (
     <div className="escalonado space-y-8">
-      <CabecalhoPagina sobretitulo="Assinatura · acesso total" titulo="Meus cursos" descricao="Videoaulas, apostilas em PDF, mapas mentais e exercícios comentados em cada aula." />
+      <CabecalhoPagina sobretitulo="Assinatura · acesso total" titulo="Meus cursos" descricao="Preparatórios, profissionalizantes e técnicos, todos no Ciclo Veritas: aula curta, exercícios comentados, revisão e avaliação." />
 
       {andamento.length > 0 && (
         <section>
@@ -47,15 +47,41 @@ export default async function CursosPage() {
         </section>
       )}
 
-      <section>
-        <div className="mb-3 flex items-end justify-between">
-          <h2 className="text-[0.9375rem] font-semibold">Cursos Veritas</h2>
-          <span className="text-xs text-texto-suave">{CURSOS.length} cursos · {CURSOS.reduce((n, c) => n + aulasDoCurso(c).length, 0)} aulas</span>
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-          {CURSOS.map((c) => <CursoCartao key={c.slug} c={c} feitas={prog.aulas} />)}
-        </div>
-      </section>
+      <nav aria-label="Áreas do catálogo" className="flex flex-wrap gap-2">
+        {CATEGORIAS.map((cat) => (
+          <a key={cat.id} href={`#${cat.id}`} className="rounded-full border border-borda bg-superficie px-4 py-2 text-[0.8125rem] font-semibold transition hover:border-borda-forte">
+            {cat.titulo} <span className="num ml-1 text-texto-suave">{CURSOS.filter((c) => categoriaDoCurso(c) === cat.id).length}</span>
+          </a>
+        ))}
+      </nav>
+
+      {CATEGORIAS.map((cat) => {
+        const lista = CURSOS.filter((c) => categoriaDoCurso(c) === cat.id);
+        return (
+          <section key={cat.id} id={cat.id} className="scroll-mt-24">
+            <div className="mb-3 flex flex-wrap items-end justify-between gap-2">
+              <div>
+                <h2 className="text-[1.0625rem] font-semibold">{cat.titulo}</h2>
+                <p className="text-[0.8125rem] text-texto-suave">{cat.descricao}</p>
+              </div>
+              {lista.length > 0 && <span className="text-xs text-texto-suave">{lista.length} cursos · {lista.reduce((n, c) => n + aulasDoCurso(c).length, 0)} aulas</span>}
+            </div>
+            {lista.length > 0 ? (
+              <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                {lista.map((c) => <CursoCartao key={c.slug} c={c} feitas={prog.aulas} />)}
+              </div>
+            ) : (
+              <div className="flex flex-col gap-3 rounded-2xl border border-dashed border-borda-forte p-6 sm:flex-row sm:items-start">
+                <GraduationCap className="h-7 w-7 shrink-0 text-texto-suave" />
+                <div className="text-sm">
+                  <p className="font-semibold">Em preparação</p>
+                  <p className="mt-1 max-w-2xl text-texto-suave">Curso técnico só tem diploma válido quando é autorizado pelo Conselho Estadual de Educação e registrado no sistema do MEC. A Veritas vai oferecer essa área junto com uma escola técnica credenciada, e os cursos aparecem aqui quando estiverem autorizados. Enquanto isso, os cursos profissionalizantes acima são cursos livres de qualificação.</p>
+                </div>
+              </div>
+            )}
+          </section>
+        );
+      })}
 
       <section>
         <h2 className="mb-3 text-[0.9375rem] font-semibold">Preparatórios por concurso</h2>

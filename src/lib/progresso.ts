@@ -3,6 +3,7 @@ import { cookies } from "next/headers";
 import { createHash } from "node:crypto";
 import { isDemoMode } from "@/lib/env";
 import { createClient } from "@/lib/supabase/server";
+import { diaLocal } from "@/lib/utils";
 
 /**
  * Progresso do aluno (respostas, aulas, simulados e certificados).
@@ -29,6 +30,8 @@ export type Progresso = {
   revisar: string[];
 };
 
+/** Atividade de hoje no armazenamento local: [dia, aulas concluídas, questões respondidas]. */
+type Hoje = [string, number, string[]?];
 const COOKIE = "vu-progresso";
 const COOKIE_RESP = "vu-respostas";
 const LIMITE = 3800;
@@ -39,10 +42,11 @@ const expandirChave = (k: string) => k.replace(/^e(\d\d)(\d{3})([se])?$/, (_, a,
 const vazio = (): Omit<Progresso, "fonte"> => ({ respostas: {}, aulas: [], simulados: [], certificados: [], revisar: [] });
 
 // Formato compacto do cookie (limite de ~4 KB por cookie)
-type Compacto = { r?: Record<string, string>; a?: string[]; s?: [string, string, string, string, string[], string][]; c?: [string, string, string, number, string, string][] };
+type Compacto = { h?: Hoje; r?: Record<string, string>; a?: string[]; s?: [string, string, string, string, string[], string][]; c?: [string, string, string, number, string, string][] };
 
-function compactar(p: Omit<Progresso, "fonte">): Compacto {
+function compactar(p: Omit<Progresso, "fonte">, h?: Hoje): Compacto {
   return {
+    ...(h ? { h } : {}),
     a: p.aulas,
     s: p.simulados.slice(0, 3).map((x) => [x.id, x.titulo.slice(0, 60), x.regra, x.data, x.detalhes.questoes.map(encurtar), x.detalhes.questoes.map((q) => { const r = x.detalhes.respostas[q]; return r?.l ? `${r.l}${r.c ? 1 : 0}` : "-"; }).join(",")]),
     c: p.certificados.map((x) => [x.codigo, x.curso, x.titulo, x.horas, x.nome, x.emitido]),
@@ -75,15 +79,28 @@ async function lerCookie(): Promise<Omit<Progresso, "fonte">> {
     const ler = (nome: string) => { const v = jar.get(nome)?.value; return v ? JSON.parse(Buffer.from(v, "base64url").toString("utf8")) : null; };
     const base = (ler(COOKIE) ?? {}) as Compacto;
     const r = (ler(COOKIE_RESP) as Record<string, string> | null) ?? base.r ?? {};
-    return expandir({ ...base, r });
+    const p = expandir({ ...base, r });
+    // Respostas de hoje recebem horário, para o Ciclo Veritas saber o que já foi feito no dia
+    if (base.h?.[0] === diaLocal()) for (const k of base.h[2] ?? []) { const id = expandirChave(k); if (p.respostas[id]) p.respostas[id].t = Date.now(); }
+    return p;
   } catch {
     return vazio();
   }
 }
 
-async function gravarCookie(p: Omit<Progresso, "fonte">) {
+/** Aulas concluídas hoje no armazenamento local: [dia, quantidade]. */
+async function lerHoje(): Promise<Hoje | undefined> {
+  try {
+    const v = (await cookies()).get(COOKIE)?.value;
+    return v ? (JSON.parse(Buffer.from(v, "base64url").toString("utf8")) as Compacto).h : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
+async function gravarCookie(p: Omit<Progresso, "fonte">, h?: Hoje) {
   const b64 = (x: unknown) => Buffer.from(JSON.stringify(x)).toString("base64url");
-  let comp = compactar(p);
+  let comp = compactar(p, h ?? (await lerHoje()));
   let valor = b64(comp);
   for (let n = 2; valor.length > LIMITE && n >= 0; n--) {
     comp = { ...comp, s: (comp.s ?? []).slice(0, n) };
@@ -126,10 +143,13 @@ export async function getProgresso(): Promise<Progresso> {
   return { fonte: "local", ...(await lerCookie()) };
 }
 
-export async function salvarResposta(codigo: string, letra: string, correta: boolean, origem: string, tempo?: number) {
+export async function salvarResposta(codigo: string, letra: string, correta: boolean, origem: string, tempo?: number, confianca?: number) {
   const b = await banco();
   if (b) {
-    const { error } = await b.supabase.rpc("registrar_resposta", { p_codigo: codigo, p_letra: letra, p_origem: origem, p_tempo: tempo ?? null });
+    const base = { p_codigo: codigo, p_letra: letra, p_origem: origem, p_tempo: tempo ?? null };
+    let { error } = await b.supabase.rpc("registrar_resposta", confianca ? { ...base, p_confianca: confianca } : base);
+    // Banco sem a fase 7 (sem o parâmetro de confiança): grava sem ele
+    if (error?.code === "PGRST202" && confianca) ({ error } = await b.supabase.rpc("registrar_resposta", base));
     if (!error) return;
     console.warn("[progresso] registrar_resposta:", error.code, error.message);
   }
@@ -137,7 +157,11 @@ export async function salvarResposta(codigo: string, letra: string, correta: boo
   const ant = p.respostas[codigo];
   delete p.respostas[codigo];
   p.respostas[codigo] = { l: letra, c: correta, t: Date.now(), n: (ant?.n ?? 0) + 1 };
-  await gravarCookie(p);
+  const hoje = diaLocal();
+  const h = await lerHoje();
+  const ids = h?.[0] === hoje ? (h[2] ?? []) : [];
+  const curto = encurtar(codigo);
+  await gravarCookie(p, [hoje, h?.[0] === hoje ? h[1] : 0, ids.includes(curto) ? ids : [...ids, curto].slice(-60)]);
 }
 
 export async function salvarAulaConcluida(codigo: string) {
@@ -148,8 +172,28 @@ export async function salvarAulaConcluida(codigo: string) {
     console.warn("[progresso] concluir_aula:", error.code, error.message);
   }
   const p = await lerCookie();
-  if (!p.aulas.includes(codigo)) p.aulas.push(codigo);
-  await gravarCookie(p);
+  const hoje = diaLocal();
+  const h = await lerHoje();
+  const ja = p.aulas.includes(codigo);
+  if (!ja) p.aulas.push(codigo);
+  await gravarCookie(p, [hoje, (h?.[0] === hoje ? h[1] : 0) + (ja ? 0 : 1), h?.[0] === hoje ? h[2] : []]);
+}
+
+export type Ciclo = { aulasHoje: number; revisoesHoje: number; calibracao: Partial<Record<1 | 2 | 3, { n: number; c: number }>> };
+
+/** Dados do dia para o Ciclo Veritas (fase 7 no banco; sem ela, o que o armazenamento local sabe). */
+export async function getCiclo(): Promise<Ciclo> {
+  const b = await banco();
+  if (b) {
+    const { data, error } = await b.supabase.rpc("meu_ciclo");
+    if (!error && data) {
+      const d = data as { aulas_hoje: number; revisoes_hoje: number; calibracao: Record<string, { n: number; c: number }> };
+      return { aulasHoje: d.aulas_hoje ?? 0, revisoesHoje: d.revisoes_hoje ?? 0, calibracao: d.calibracao ?? {} };
+    }
+    if (error) console.warn("[progresso] meu_ciclo indisponível (rode a fase 7):", error.code, error.message);
+  }
+  const h = await lerHoje();
+  return { aulasHoje: h?.[0] === diaLocal() ? h[1] : 0, revisoesHoje: 0, calibracao: {} };
 }
 
 export async function salvarSimulado(s: Omit<SimuladoFeito, "id" | "data" | "nota">, duracao: number, respostas: Record<string, string>): Promise<string> {
