@@ -34,6 +34,7 @@ export type Questao = {
 };
 export type QuestaoPublica = Omit<Questao, "correta" | "comentario">;
 
+
 export type Aula = { id: string; titulo: string; assunto: string; disciplina: string; min: number; apostila: string; mapa: string; video: string; /** Lei da seção Lei Seca relacionada (slug). */ lei?: string };
 export type Modulo = { id: string; titulo: string; aulas: Aula[] };
 /** Preparatórios (provas e concursos), profissionalizantes (qualificação, cursos livres) e técnicos (diploma de escola credenciada). */
@@ -121,4 +122,4 @@ export function parseMapa(txt: string): NoMapa {
   return raiz.f[0] ?? { t: "", f: [] };
 }
 
-export { ROTULO_TIPO, ROTULO_DIFICULDADE } from "./rotulos";
+export { ROTULO_TIPO, ROTULO_DIFICULDADE, ehOficial } from "./rotulos";

@@ -16,7 +16,7 @@ export function PainelInstitucional() {
           {[
             { i: CalendarCheck2, t: "Rotina que se ajusta ao seu tempo e ao edital-alvo" },
             { i: BarChart3, t: "Domínio por assunto, não só porcentagem de acerto" },
-            { i: ShieldCheck, t: "Questões comentadas e revisadas por professores" },
+            { i: ShieldCheck, t: "Questões inéditas com comentário e base legal" },
           ].map(({ i: Icon, t }) => (
             <li key={t} className="flex items-start gap-3"><span className="grid h-7 w-7 shrink-0 place-items-center rounded-md bg-white/[.06] ring-1 ring-white/10"><Icon className="h-4 w-4 text-veritas-ouro" /></span><span className="pt-1">{t}</span></li>
           ))}

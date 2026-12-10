@@ -50,7 +50,7 @@ const Sim = z.object({
   regra: z.enum(["sem_penalidade", "cebraspe"]),
   duracao: z.number().int().min(1).max(600),
   questoes: z.array(z.string().max(60).regex(CODIGO_QUESTAO)).min(1).max(120),
-  respostas: z.record(z.string(), z.string().max(1)),
+  respostas: z.record(z.string().max(60), z.string().max(1)).refine((r) => Object.keys(r).length <= 120, "Respostas demais."),
 });
 
 export type ResultadoSimulado = {

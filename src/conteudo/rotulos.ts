@@ -7,3 +7,6 @@ export const CURSO_POR_DISCIPLINA: Record<string, string> = {"direito-constituci
 
 /** Texto da alternativa; itens certo/errado não têm texto próprio. */
 export const textoAlternativa = (alternativas: string[], i: number, letra: string) => alternativas[i] ?? (letra === "C" ? "Certo" : letra === "E" ? "Errado" : "");
+
+/** Questão de prova oficial (ex.: ENEM). As inéditas da Veritas citam o órgão só como referência de estilo. */
+export const ehOficial = (q: { orgao?: string; fonte?: string }) => !!q.orgao && !/inédita/i.test(q.fonte ?? "");

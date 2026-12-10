@@ -6,8 +6,14 @@ const PUBLIC_PREFIXES = ["/login", "/cadastro", "/auth", "/validar", "/recuperar
 export async function middleware(request: NextRequest) {
   const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
   const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY;
-  // Modo demonstração: nada a proteger
-  if (!url || !key) return NextResponse.next();
+  if (!url || !key) {
+    // Em produção, faltar a configuração do banco é falha de implantação: nunca abrir o modo demonstração.
+    if (process.env.VERCEL_ENV === "production" || process.env.EXIGIR_SUPABASE === "1") {
+      return new NextResponse("Plataforma em manutenção. Tente novamente em alguns minutos.", { status: 503, headers: { "content-type": "text/plain; charset=utf-8", "retry-after": "300" } });
+    }
+    // Modo demonstração (desenvolvimento): nada a proteger
+    return NextResponse.next();
+  }
 
   let response = NextResponse.next({ request });
   const supabase = createServerClient(url, key, {

@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { cookies } from "next/headers";
 import { createHash } from "node:crypto";
 import { isDemoMode } from "@/lib/env";
@@ -120,14 +121,15 @@ async function gravarCookie(p: Omit<Progresso, "fonte">, h?: Hoje) {
 }
 
 /** true quando a fase 2 está instalada no banco e há usuário logado. */
-async function banco() {
+const banco = cache(async () => {
   if (isDemoMode) return null;
   const supabase = await createClient();
   const { data } = await supabase.auth.getUser();
   return data.user ? { supabase, user: data.user } : null;
-}
+});
 
-export async function getProgresso(): Promise<Progresso> {
+/** Progresso do aluno; memorizado durante a requisição (layout e página não repetem a consulta). */
+export const getProgresso = cache(async (): Promise<Progresso> => {
   const b = await banco();
   if (b) {
     const { data, error } = await b.supabase.rpc("meu_progresso");
@@ -141,7 +143,7 @@ export async function getProgresso(): Promise<Progresso> {
     if (error) console.warn("[progresso] fase 2 indisponível, usando armazenamento local:", error.code, error.message);
   }
   return { fonte: "local", ...(await lerCookie()) };
-}
+});
 
 export async function salvarResposta(codigo: string, letra: string, correta: boolean, origem: string, tempo?: number, confianca?: number) {
   const b = await banco();

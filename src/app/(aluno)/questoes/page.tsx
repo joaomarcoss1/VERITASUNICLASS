@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { PESOS_OAB } from "@/lib/oab";
+import { ehOficial } from "@/conteudo/rotulos";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight, FileQuestion } from "lucide-react";
@@ -35,7 +36,7 @@ export default async function QuestoesPage({ searchParams }: { searchParams: Pro
   const bancas = [...new Set(todas.map((q) => q.banca))].sort();
   const lista = todas.filter((q) => {
     if (sp.o === "enem" && q.orgao !== "ENEM") return false;
-    if (sp.o === "veritas" && q.orgao) return false;
+    if (sp.o === "veritas" && ehOficial(q)) return false;
     if (sp.y && String(q.ano) !== sp.y) return false;
     if (sp.d && q.disciplina !== sp.d) return false;
     if (sp.area === "oab" && !(q.disciplina in PESOS_OAB)) return false;
@@ -68,7 +69,7 @@ export default async function QuestoesPage({ searchParams }: { searchParams: Pro
       <CabecalhoPagina
         sobretitulo="Praticar"
         titulo="Banco de Questões"
-        descricao="Inéditas Veritas comentadas por professor e provas oficiais do ENEM (INEP, 2009–2023) com gabarito oficial."
+        descricao="Inéditas Veritas comentadas, com base legal, e provas oficiais do ENEM (INEP, 2009–2023) com gabarito oficial."
         acoes={
           <div className="flex gap-6 text-right">
             <div><p className="num text-xl font-semibold">{todas.length.toLocaleString("pt-BR")}</p><p className="text-[0.75rem] text-texto-suave">no acervo</p></div>

@@ -6,7 +6,7 @@ import { botaoClasses } from "@/components/ui/button";
 const RECURSOS = [
   { i: CalendarCheck2, t: "Rotina que se ajusta", d: "Plano semanal gerado pelo edital e pelo seu tempo; se você atrasar, ele replaneja sozinho." },
   { i: BarChart3, t: "Domínio por assunto", d: "Mais que % de acerto: veja onde você erra e o que pesa mais na prova." },
-  { i: BookOpenCheck, t: "Questões comentadas", d: "Banco filtrável por banca, órgão e assunto, com comentário revisado por professor." },
+  { i: BookOpenCheck, t: "Questões comentadas", d: "Banco filtrável por banca, órgão e assunto, com comentário e base legal em cada questão." },
   { i: GraduationCap, t: "Cursos e certificados", d: "Trilhas com vídeo, PDF, mapa mental e exercícios; certificado com validação pública." },
 ];
 

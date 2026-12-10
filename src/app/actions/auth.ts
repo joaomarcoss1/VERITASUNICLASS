@@ -65,7 +65,7 @@ const Cadastro = z.object({
   email: Email,
   celular: z.string().transform((v) => v.replace(/\D/g, "")).pipe(z.string().regex(/^\d{10,11}$/, "Informe um celular com DDD.")),
   senha: Senha,
-  termos: z.literal("on", { errorMap: () => ({ message: "É preciso aceitar os Termos e a Política de Privacidade." }) }),
+  termos: z.literal("on", { error: "É preciso aceitar os Termos e a Política de Privacidade." }),
 });
 
 export async function cadastrar(_: AuthState, form: FormData): Promise<AuthState> {

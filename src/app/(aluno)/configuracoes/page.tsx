@@ -3,6 +3,7 @@ import { LogOut } from "lucide-react";
 import { sair } from "@/app/actions/auth";
 import { Button } from "@/components/ui/button";
 import { Card, CardTitulo } from "@/components/ui/card";
+import { ExcluirConta } from "@/components/aluno/excluir-conta";
 
 export const metadata = { title: "Configurações" };
 
@@ -22,7 +23,12 @@ export default function ConfiguracoesPage() {
       </Card>
       <Card>
         <CardTitulo>Privacidade (LGPD)</CardTitulo>
-        <p className="text-sm text-texto-suave">Exportação e exclusão dos seus dados pelo próprio painel chegam na Fase 4. Até lá, solicite pelo suporte.</p>
+        <p className="text-sm text-texto-suave">Você pode baixar uma cópia de todos os seus dados ou excluir a conta a qualquer momento.</p>
+        <div className="mt-3 flex flex-wrap items-start gap-3">
+          <a href="/api/meus-dados" className="inline-flex h-10 items-center rounded-lg border border-borda px-4 text-sm font-semibold hover:border-borda-forte" download>Exportar meus dados (JSON)</a>
+          <ExcluirConta />
+        </div>
+        <p className="mt-3 text-[0.8125rem] text-texto-suave">Veja a <Link href="/privacidade" className="text-info hover:underline">Política de Privacidade</Link>.</p>
       </Card>
       <form action={sair}><Button variante="secundaria"><LogOut className="h-4 w-4" /> Sair da conta</Button></form>
     </div>

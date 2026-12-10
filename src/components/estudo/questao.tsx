@@ -2,7 +2,7 @@
 import { useRef, useState, useTransition } from "react";
 import { BarChart3, Check, MessageSquareText, Scissors, X } from "lucide-react";
 import type { QuestaoPublica } from "@/conteudo";
-import { ROTULO_DIFICULDADE, textoAlternativa } from "@/conteudo/rotulos";
+import { ROTULO_DIFICULDADE, ehOficial, textoAlternativa } from "@/conteudo/rotulos";
 import { responderQuestao, type Correcao } from "@/app/actions/estudo";
 import { nomeDisciplina } from "@/lib/catalog";
 import { cn } from "@/lib/utils";
@@ -79,12 +79,12 @@ export function QuestaoCartao({ q, numero, origem = "banco", anterior, confianca
         <span aria-hidden>›</span>
         <span className="truncate">{q.assunto}</span>
         <span className="ml-auto flex flex-wrap items-center gap-x-3 gap-y-1">
-          {q.orgao ? (
+          {ehOficial(q) ? (
             <span>Prova: <strong className="font-semibold text-texto">{q.orgao} {q.ano}</strong> · {q.banca}</span>
-          ) : q.banca === "Cebraspe" || q.banca === "FCC" ? (
-            <span>Banca: <strong className="font-semibold text-texto">Inédita Veritas</strong> · estilo {q.banca}</span>
+          ) : q.banca && q.banca !== "Treino Veritas" ? (
+            <span title={q.fonte}>Banca: <strong className="font-semibold text-texto">Inédita Veritas</strong> · estilo {q.banca}{q.orgao ? ` · treino ${q.orgao}` : ""}</span>
           ) : (
-            <span>Banca: <strong className="font-semibold text-texto">{q.banca}</strong></span>
+            <span>Banca: <strong className="font-semibold text-texto">Inédita Veritas</strong></span>
           )}
           <span>Ano: <strong className="num font-semibold text-texto">{q.ano}</strong></span>
           <span className="hidden sm:inline">{ROTULO_DIFICULDADE[q.dificuldade]}</span>
