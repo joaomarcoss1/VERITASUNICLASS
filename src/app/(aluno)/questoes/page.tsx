@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PESOS_OAB } from "@/lib/oab";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ChevronLeft, ChevronRight, FileQuestion } from "lucide-react";
@@ -37,6 +38,7 @@ export default async function QuestoesPage({ searchParams }: { searchParams: Pro
     if (sp.o === "veritas" && q.orgao) return false;
     if (sp.y && String(q.ano) !== sp.y) return false;
     if (sp.d && q.disciplina !== sp.d) return false;
+    if (sp.area === "oab" && !(q.disciplina in PESOS_OAB)) return false;
     if (sp.a && q.assunto !== sp.a) return false;
     if (sp.t && q.tipo !== sp.t) return false;
     if (sp.b && q.banca !== sp.b) return false;

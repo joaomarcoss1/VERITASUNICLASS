@@ -14,7 +14,7 @@ export default function SegundaFasePage() {
         sobretitulo="Estudar"
         titulo="OAB 2ª fase — Prática Profissional"
         descricao="Edição 2026: técnica da peça, estrutura de cada peça, teses recorrentes, questões discursivas com resposta-padrão e peça cronometrada com espelho de correção, nas 7 áreas."
-        acoes={<Link href="/cursos/oab-segunda-fase" className={botaoClasses("secundaria")}><BookOpen className="h-4 w-4" /> Trilha de aulas</Link>}
+        acoes={<span className="flex flex-wrap gap-2"><Link href="/oab?fase=2" className={botaoClasses("primaria")}>Estratégia e plano de 8 semanas</Link><Link href="/cursos/oab-segunda-fase" className={botaoClasses("secundaria")}><BookOpen className="h-4 w-4" /> Trilha de aulas</Link></span>}
       />
 
       <div className="grid gap-4 lg:grid-cols-[1fr_1.4fr]">
