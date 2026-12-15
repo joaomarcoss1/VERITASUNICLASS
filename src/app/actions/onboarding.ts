@@ -43,15 +43,21 @@ export async function concluirOnboarding(input: OnboardingInput) {
   if (!auth.user) redirect("/login");
 
   // RPC transacional: desativa objetivo anterior, cria goal, plano e marca onboarding concluído
-  const { error } = await supabase.rpc("complete_onboarding", {
-    p_exam_id: edital?.id ?? null,
+  const args = {
+    p_exam_id: edital?.id ?? null as string | null,
     p_area_id: d.areaId,
     p_exam_date: d.dataProva,
     p_weekdays: d.dias,
     p_minutes_per_day: d.minutosPorDia,
     p_self_levels: d.niveis,
     p_plan: plano,
-  });
+  };
+  let { error } = await supabase.rpc("complete_onboarding", args);
+  // Edital existe no site mas ainda não no banco (fase 9 não rodada): salva a rotina sem vincular o edital
+  if (error?.code === "23503" && args.p_exam_id) {
+    console.warn("[onboarding] edital ausente no banco, salvando sem exam_id:", args.p_exam_id);
+    ({ error } = await supabase.rpc("complete_onboarding", { ...args, p_exam_id: null }));
+  }
   if (error) {
     console.error("[onboarding] complete_onboarding falhou:", error.code, error.message);
     return { erro: `Não foi possível salvar seu plano (${error.code ?? "erro"}: ${error.message}).` };
