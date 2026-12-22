@@ -33,3 +33,8 @@ export function relogio(min: number) {
   const s = Math.max(0, Math.round(min * 60));
   return `${Math.floor(s / 3600)}:${String(Math.floor((s % 3600) / 60)).padStart(2, "0")}:${String(s % 60).padStart(2, "0")}`;
 }
+
+/** Caminho interno seguro para redirecionar (bloqueia //host, /\host e caracteres de controle). */
+export function caminhoSeguro(n: unknown, padrao = "/inicio") {
+  return typeof n === "string" && /^\/(?![\/\\])[^\\\s\x00-\x1f]*$/.test(n) ? n : padrao;
+}

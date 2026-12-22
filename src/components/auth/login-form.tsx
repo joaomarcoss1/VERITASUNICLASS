@@ -18,7 +18,7 @@ export function LoginForm({ next, erroUrl }: { next?: string; erroUrl?: string }
         <p className="mt-1.5 text-sm text-texto-suave">Sua missão de hoje já está pronta.</p>
       </div>
 
-      {erroUrl && <Aviso tipo="erro">{erroUrl === "google" ? "Não foi possível entrar com o Google." : "Link inválido ou expirado. Peça um novo."}</Aviso>}
+      {erroUrl && <Aviso tipo="erro">{erroUrl === "google" ? "Não foi possível entrar com o Google." : "Não conseguimos abrir sua sessão por este link. Se você acabou de confirmar o e-mail, sua conta já está ativa: entre com e-mail e senha abaixo. Se o link expirou, peça um novo."}</Aviso>}
       {estado?.erro && <Aviso tipo="erro">{estado.erro}</Aviso>}
       {estado?.ok && <Aviso tipo="ok">{estado.ok}</Aviso>}
 

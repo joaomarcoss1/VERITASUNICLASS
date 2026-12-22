@@ -1,6 +1,7 @@
 "use server";
 import { redirect } from "next/navigation";
 import { headers } from "next/headers";
+import { caminhoSeguro } from "@/lib/utils";
 import { z } from "zod";
 import { isDemoMode, SITE_URL } from "@/lib/env";
 import { createClient } from "@/lib/supabase/server";
@@ -11,11 +12,12 @@ const Email = z.string().trim().toLowerCase().email("Informe um e-mail válido."
 const Senha = z.string().min(8, "A senha precisa ter ao menos 8 caracteres.");
 
 function destinoSeguro(next: FormDataEntryValue | null) {
-  const n = typeof next === "string" ? next : "";
-  return n.startsWith("/") && !n.startsWith("//") ? n : "/inicio";
+  return caminhoSeguro(next);
 }
 
 async function origem() {
+  // Em produção, os links de e-mail sempre apontam para o domínio oficial (não para o Host da requisição)
+  if (process.env.VERCEL_ENV === "production" && process.env.NEXT_PUBLIC_SITE_URL) return SITE_URL.replace(/\/$/, "");
   const h = await headers();
   const host = h.get("x-forwarded-host") ?? h.get("host");
   const proto = h.get("x-forwarded-proto") ?? "https";
