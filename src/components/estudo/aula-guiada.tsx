@@ -47,6 +47,8 @@ export function AulaGuiada({ titulo, apostila, minutos, cor }: { titulo: string;
   const [som, setSom] = useState(true);
   const [temVoz, setTemVoz] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const palco = useRef<HTMLDivElement>(null);
+  useEffect(() => { palco.current?.scrollTo({ top: 0 }); }, [i]);
   const ultima = cenas.length - 1;
 
   useEffect(() => {
@@ -104,7 +106,7 @@ export function AulaGuiada({ titulo, apostila, minutos, cor }: { titulo: string;
     <section aria-label={`Aula guiada: ${titulo}`} className="overflow-hidden rounded-2xl border border-borda bg-[linear-gradient(160deg,#13233D,#0E1B2E_60%,#0B1626)] text-white shadow-lg">
       <div className="h-1 bg-white/10"><div className="h-full bg-veritas-ouro transition-all duration-700 ease-premium" style={{ width: `${pct}%` }} /></div>
 
-      <div className="relative min-h-[340px] px-6 py-8 sm:min-h-[400px] sm:px-10" aria-live="polite">
+      <div ref={palco} className="relative max-h-[62vh] min-h-[340px] overflow-y-auto overscroll-contain px-6 py-8 sm:max-h-[560px] sm:min-h-[400px] sm:px-10" aria-live="polite">
         <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full opacity-20 blur-3xl" style={{ background: cor }} aria-hidden />
         <div key={i} className="relative animate-sobe-fade">
           {i === 0 ? (
