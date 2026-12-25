@@ -96,7 +96,7 @@ export function FundoVeritas({ variante = "estudo", className, fixo = true, grav
   return (
     <div className={cn("papel-pontilhado pointer-events-none inset-0 -z-10 overflow-hidden", fixo ? "fixed" : "absolute", className)} aria-hidden>
       {gravura && (
-        <div className="absolute -bottom-[10vmin] -right-[6vmin] h-[58vmin] w-[58vmin] opacity-80 dark:opacity-40">
+        <div className="absolute -bottom-[10vmin] -right-[6vmin] h-[58vmin] w-[58vmin] opacity-30 dark:opacity-15">
           <SimboloColorido className="h-full w-full" />
         </div>
       )}

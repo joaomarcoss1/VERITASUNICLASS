@@ -48,7 +48,7 @@ export default async function CursosPage() {
       )}
 
       <nav aria-label="Áreas do catálogo" className="flex flex-wrap gap-2">
-        {CATEGORIAS.map((cat) => (
+        {CATEGORIAS.filter((cat) => CURSOS.some((c) => categoriaDoCurso(c) === cat.id)).map((cat) => (
           <a key={cat.id} href={`#${cat.id}`} className="rounded-full border border-borda bg-superficie px-4 py-2 text-[0.8125rem] font-semibold transition hover:border-borda-forte">
             {cat.titulo} <span className="num ml-1 text-texto-suave">{CURSOS.filter((c) => categoriaDoCurso(c) === cat.id).length}</span>
           </a>

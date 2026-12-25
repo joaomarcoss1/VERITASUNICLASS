@@ -16,7 +16,7 @@ export function CursoCartao({ c, feitas }: { c: Curso; feitas: string[] }) {
     <Link href={`/cursos/${c.slug}`} className="cartao-premium group flex flex-col overflow-hidden rounded-2xl border border-borda">
       <div className="relative h-28 overflow-hidden" style={{ background: `linear-gradient(135deg, color-mix(in srgb, ${cor} 92%, #0E1B2E), color-mix(in srgb, ${cor} 60%, #0E1B2E))` }}>
         <div className="absolute inset-0 opacity-[.18] [background-image:radial-gradient(#fff_1px,transparent_1px)] [background-size:14px_14px]" aria-hidden />
-        <span className="absolute -bottom-6 -right-2 font-titulo text-[6.5rem] font-semibold italic leading-none text-white/20 transition-transform duration-700 ease-premium group-hover:-translate-y-2" aria-hidden>{iniciais}</span>
+        <span className="absolute -bottom-3 right-4 font-titulo text-[4.75rem] font-semibold italic leading-none text-white/20 transition-transform duration-700 ease-premium group-hover:-translate-y-2" aria-hidden>{iniciais}</span>
         <span className="absolute left-4 top-4 rounded-md bg-white/15 px-2 py-0.5 text-[0.6875rem] font-semibold uppercase tracking-[0.08em] text-white backdrop-blur">{aulas.length} aulas</span>
       </div>
       <div className="flex flex-1 flex-col p-5">

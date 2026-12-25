@@ -140,13 +140,13 @@ export function StudyTimer() {
       <button
         onClick={() => setAberto((v) => !v)}
         className={cn(
-          "group fixed bottom-24 right-4 z-40 inline-flex h-12 items-center gap-2 rounded-full px-5 text-sm font-semibold shadow-[0_6px_18px_-6px_rgba(14,27,46,.45)] transition duration-300 ease-premium hover:-translate-y-0.5 active:scale-95 lg:bottom-6 lg:right-6",
+          "group fixed bottom-24 right-4 z-40 inline-flex h-12 min-w-12 items-center justify-center gap-2 rounded-full px-3.5 sm:px-5 text-sm font-semibold shadow-[0_6px_18px_-6px_rgba(14,27,46,.45)] transition duration-300 ease-premium hover:-translate-y-0.5 active:scale-95 lg:bottom-6 lg:right-6",
           estado ? "bg-veritas-tinta text-veritas-ouro ring-1 ring-veritas-ouro/60" : "bg-veritas-tinta text-white lg:hidden",
         )}
         aria-expanded={aberto}
       >
         {estado && <span className="pointer-events-none absolute inset-0 -z-10 animate-halo rounded-full bg-veritas-ouro/40" aria-hidden />}
-        {estado ? <><Timer className="h-4 w-4" /><span className="num">{mmss(liquidoMs)}</span></> : <><Play className="h-4 w-4 fill-current" /><span className="sm:hidden">Estudar</span><span className="hidden sm:inline">Iniciar sessão de estudo</span></>}
+        {estado ? <><Timer className="h-4 w-4" /><span className="num">{mmss(liquidoMs)}</span></> : <><Play className="h-4 w-4 fill-current" /><span className="sr-only sm:not-sr-only">Iniciar sessão de estudo</span></>}
       </button>
     </>
   );
