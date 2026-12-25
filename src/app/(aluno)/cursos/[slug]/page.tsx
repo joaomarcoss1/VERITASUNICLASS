@@ -1,3 +1,4 @@
+import { CERTIFICADOS_ATIVOS } from "@/lib/recursos";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -41,7 +42,7 @@ export default async function CursoPage({ params }: { params: Promise<{ slug: st
             <h1 className="titulo-institucional mt-1.5 text-[1.75rem] leading-tight sm:text-[2rem]">{c.titulo}</h1>
             <p className="mt-2 text-sm text-texto-suave">{c.descricao}</p>
             <div className="mt-4 flex flex-wrap gap-4 text-[0.8125rem] text-texto-suave">
-              <span className="inline-flex items-center gap-1.5"><Clock3 className="h-4 w-4" />{c.horas} horas · certificado</span>
+              <span className="inline-flex items-center gap-1.5"><Clock3 className="h-4 w-4" />{c.horas} horas</span>
               <span className="inline-flex items-center gap-1.5"><PlayCircle className="h-4 w-4" />{aulas.length} aulas</span>
               <span className="inline-flex items-center gap-1.5"><ListChecks className="h-4 w-4" />{questoesDoCurso(c).length} exercícios comentados</span>
             </div>
@@ -49,7 +50,7 @@ export default async function CursoPage({ params }: { params: Promise<{ slug: st
               <Link href={`/cursos/${c.slug}/aula/${prox >= 0 ? prox + 1 : 1}`} className={botaoClasses("primaria")}>
                 <PlayCircle className="h-4 w-4" /> {feitas === 0 ? "Começar a 1ª aula" : prox >= 0 ? `Continuar na aula ${prox + 1}` : "Revisar desde o início"}
               </Link>
-              <BotaoCertificado slug={c.slug} liberado={feitas === aulas.length} codigo={cert?.codigo} />
+              {CERTIFICADOS_ATIVOS && <BotaoCertificado slug={c.slug} liberado={feitas === aulas.length} codigo={cert?.codigo} />}
             </div>
           </div>
           <Anel valor={feitas / aulas.length} tamanho={128} cor={cor} rotulo={`${feitas} de ${aulas.length} aulas concluídas`}>

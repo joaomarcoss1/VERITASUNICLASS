@@ -1,4 +1,5 @@
 "use server";
+import { CERTIFICADOS_ATIVOS } from "@/lib/recursos";
 import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { CODIGO_QUESTAO, aulasDoCurso, cursoPorSlug, letras, localizarAula, questaoPorId } from "@/conteudo";
@@ -89,6 +90,7 @@ export async function finalizarSimulado(input: z.input<typeof Sim>): Promise<Res
 }
 
 export async function emitirCertificado(slug: string) {
+  if (!CERTIFICADOS_ATIVOS) return { ok: false as const, erro: "A emissão de certificados ainda não está disponível." };
   const c = cursoPorSlug(slug);
   if (!c) return { ok: false as const, erro: "Curso não encontrado." };
   const prog = await getProgresso();

@@ -7,7 +7,7 @@ const RECURSOS = [
   { i: CalendarCheck2, t: "Rotina que se ajusta", d: "Plano semanal gerado pelo edital e pelo seu tempo; se você atrasar, ele replaneja sozinho." },
   { i: BarChart3, t: "Domínio por assunto", d: "Mais que % de acerto: veja onde você erra e o que pesa mais na prova." },
   { i: BookOpenCheck, t: "Questões comentadas", d: "Banco filtrável por banca, órgão e assunto, com comentário e base legal em cada questão." },
-  { i: GraduationCap, t: "Cursos e certificados", d: "Trilhas com vídeo, PDF, mapa mental e exercícios; certificado com validação pública." },
+  { i: GraduationCap, t: "Cursos completos", d: "Trilhas com aula guiada, apostila, mapa mental e exercícios comentados." },
 ];
 
 /** Prévia do produto montada com os mesmos padrões da interface (não é imagem). */
@@ -77,7 +77,7 @@ export default function Home() {
               <Link href="/cadastro" className={botaoClasses("ouro", "h-11 px-5 text-[0.9375rem]")}>Começar grátis <ArrowRight className="h-4 w-4" /></Link>
               <Link href="/inicio" className="inline-flex h-11 items-center rounded-lg border border-white/20 px-5 text-[0.9375rem] font-semibold text-white transition hover:bg-white/[.06]">Ver demonstração</Link>
             </div>
-            <p className="mt-6 flex items-center gap-2 text-xs text-slate-400"><ShieldCheck className="h-4 w-4 text-veritas-ouro" /> Sem cartão de crédito · LGPD · Certificados com validação pública</p>
+            <p className="mt-6 flex items-center gap-2 text-xs text-slate-400"><ShieldCheck className="h-4 w-4 text-veritas-ouro" /> Sem cartão de crédito · LGPD · Cursos livres com acesso imediato</p>
           </div>
           <div className="hidden lg:block"><PreviaProduto /></div>
         </div>

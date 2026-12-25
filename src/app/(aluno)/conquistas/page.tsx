@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { redirect } from "next/navigation";
-import { Award, BookOpenCheck, ClipboardCheck, Flame, GraduationCap, Lock, Medal, Sparkles, Target, Trophy } from "lucide-react";
+import { BookOpenCheck, ClipboardCheck, Flame, GraduationCap, Lock, Medal, Sparkles, Target, Trophy } from "lucide-react";
 import { getPainel } from "@/lib/data/painel";
 import { getProgresso } from "@/lib/progresso";
 import { nivelPorXp } from "@/lib/services/habit";
@@ -25,7 +25,6 @@ export default async function ConquistasPage() {
     { i: BookOpenCheck, t: "Aula dada", d: "Conclua sua primeira aula", v: prog.aulas.length, m: 1 },
     { i: GraduationCap, t: "Maratonista", d: "Conclua 10 aulas", v: prog.aulas.length, m: 10 },
     { i: ClipboardCheck, t: "Dia de prova", d: "Faça seu primeiro simulado", v: prog.simulados.length, m: 1 },
-    { i: Award, t: "Diplomado", d: "Emita um certificado", v: prog.certificados.length, m: 1 },
     { i: Flame, t: "Constância", d: "Estude 7 dias seguidos", v: painel.streak.recorde, m: 7 },
     { i: Trophy, t: "Disciplina de ferro", d: "Estude 30 dias seguidos", v: painel.streak.recorde, m: 30 },
   ];

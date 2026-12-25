@@ -7,11 +7,23 @@ import { CabecalhoPagina, Card, CardTitulo } from "@/components/ui/card";
 import { Barra } from "@/components/ui/progress";
 import { BotaoCertificado } from "@/components/estudo/acoes";
 import { corCurso } from "@/components/estudo/curso-cartao";
+import { CERTIFICADOS_ATIVOS } from "@/lib/recursos";
 
 export const metadata: Metadata = { title: "Certificados" };
 export const dynamic = "force-dynamic";
 
 export default async function CertificadosPage() {
+  if (!CERTIFICADOS_ATIVOS) {
+    return (
+      <div className="space-y-6">
+        <CabecalhoPagina sobretitulo="Acompanhar" titulo="Certificados" descricao="A emissão de certificados está em preparação." />
+        <Card className="flex items-start gap-3 p-6 text-sm">
+          <Award className="h-6 w-6 shrink-0 text-veritas-ouro" />
+          <p className="max-w-2xl text-texto-suave">Estamos finalizando a parte legal dos certificados. Seu progresso em cada aula fica salvo e vai contar quando a emissão for liberada.</p>
+        </Card>
+      </div>
+    );
+  }
   const prog = await getProgresso();
   const cursos = CURSOS.map((c) => {
     const aulas = aulasDoCurso(c);

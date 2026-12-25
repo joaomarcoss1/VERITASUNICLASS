@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Financeiro" };
 const PLANOS = [
   { id: "gratuito", nome: "Gratuito", preco: "R$ 0", itens: ["20 questões por dia", "Aulas demonstrativas", "Simulado diagnóstico"] },
   { id: "essencial", nome: "Essencial", preco: "R$ 39,90/mês", itens: ["Questões ilimitadas", "Todos os cursos e apostilas", "Simulados semanais"] },
-  { id: "pro", nome: "Pro", preco: "R$ 59,90/mês", itens: ["Tudo do Essencial", "Certificados", "Fixação com revisão espaçada", "Radar de editais"], destaque: true },
+  { id: "pro", nome: "Pro", preco: "R$ 59,90/mês", itens: ["Tudo do Essencial", "Fixação com revisão espaçada", "Radar de editais"], destaque: true },
   { id: "elite", nome: "Elite", preco: "R$ 89,90/mês", itens: ["Tudo do Pro", "Simulados nacionais com ranking", "Mentoria mensal"] },
 ];
 
