@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, ChevronLeft, ChevronRight, Download, FileSignature, PlayCircle, Scale } from "lucide-react";
+import { ArrowLeft, ChevronLeft, ChevronRight, Download, FileSignature, Scale } from "lucide-react";
 import { AREAS_2F } from "@/conteudo/segunda-fase";
 import { resumoLei } from "@/conteudo/leis";
 import { aulasDoCurso, cursoPorSlug, parseMapa, publica, questoesDoAssunto } from "@/conteudo";
@@ -9,11 +9,11 @@ import { getProgresso } from "@/lib/progresso";
 import { videosDasAulas } from "@/lib/questoes";
 import { nomeDisciplina } from "@/lib/catalog";
 import { AbasAula } from "@/components/estudo/abas-aula";
+import { AulaGuiada } from "@/components/estudo/aula-guiada";
 import { Apostila } from "@/components/estudo/apostila";
 import { MapaMental } from "@/components/estudo/mapa-mental";
 import { QuestaoCartao } from "@/components/estudo/questao";
 import { BotaoConcluir } from "@/components/estudo/acoes";
-import { SimboloMarcaDagua } from "@/components/brand/fundo";
 import { botaoClasses } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -55,14 +55,7 @@ export default async function AulaPage({ params }: P) {
       <iframe src={src} title={a.titulo} className="h-full w-full" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerPolicy="strict-origin-when-cross-origin" allowFullScreen />
     </div>
   ) : (
-    <div className="relative grid aspect-video place-items-center overflow-hidden rounded-2xl bg-[linear-gradient(160deg,#13233D,#0E1B2E_60%,#0B1626)] text-center text-white">
-      <SimboloMarcaDagua className="absolute -right-10 -top-10 h-72 w-72 text-veritas-ouro/15" />
-      <div className="relative max-w-md px-6">
-        <span className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-white/10 ring-1 ring-white/20 backdrop-blur"><PlayCircle className="h-8 w-8 text-veritas-ouro" /></span>
-        <p className="mt-4 font-titulo text-2xl font-semibold">{a.titulo}</p>
-        <p className="mt-2 text-sm text-white/70">Videoaula em gravação pelo professor ({a.min} min). Enquanto isso, a apostila e o mapa mental desta aula já estão completos — e os exercícios comentados também.</p>
-      </div>
-    </div>
+    <AulaGuiada titulo={a.titulo} apostila={a.apostila} minutos={a.min} cor={cor} />
   );
 
   return (
@@ -81,6 +74,7 @@ export default async function AulaPage({ params }: P) {
 
           <AbasAula
             qtdExercicios={questoes.length}
+            rotuloAula={src ? "Videoaula" : "Aula guiada"}
             paineis={{
               video,
               apostila: (

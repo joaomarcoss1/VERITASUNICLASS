@@ -8,6 +8,7 @@
  */
 import questoesJson from "./dados/questoes.json";
 import cursosJson from "./dados/cursos.json";
+import aprofundamentoJson from "./dados/aprofundamento.json";
 import enemJson from "./dados/enem.json";
 import oabJson from "./dados/oab.json";
 import inssJson from "./dados/inss.json";
@@ -54,7 +55,12 @@ export const QUESTOES: Questao[] = [...QUESTOES_VERITAS, ...QUESTOES_ENEM];
 const POR_ID = new Map(QUESTOES.map((q) => [q.id, q]));
 /** Formato dos códigos de questão aceitos pelas ações do servidor. */
 export const CODIGO_QUESTAO = /^(q-\d{3}|enem-\d{4}-\d{3}(-[a-z]{1,2})?|[a-z0-9]{2,12}-[a-z0-9-]{1,40})$/;
-export const CURSOS = cursosJson as Curso[];
+/** Aprofundamentos (como a banca cobra, exemplos comentados, pegadinhas) anexados às apostilas. */
+const APROFUNDAMENTO = aprofundamentoJson as Record<string, string>;
+export const CURSOS = (cursosJson as Curso[]).map((c) => ({
+  ...c,
+  modulos: c.modulos.map((m) => ({ ...m, aulas: m.aulas.map((a) => (APROFUNDAMENTO[a.id] ? { ...a, apostila: `${a.apostila.trim()}\n\n${APROFUNDAMENTO[a.id].trim()}` } : a)) })),
+}));
 
 export function letras(q: Pick<Questao, "tipo" | "alternativas">): string[] {
   return q.tipo === "certo_errado" ? ["C", "E"] : q.alternativas.map((_, i) => String.fromCharCode(65 + i));

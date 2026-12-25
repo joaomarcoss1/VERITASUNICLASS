@@ -226,3 +226,10 @@
   .papel-pontilhado, [role="timer"] { display: none !important; }
   main { padding: 0 !important; max-width: none !important; }
 }
+
+/* Aula guiada: apostila sobre fundo escuro */
+.aula-guiada strong { color: #fff; }
+.aula-guiada li::before { background: rgb(255 255 255 / .5) !important; }
+.aula-guiada table, .aula-guiada tr, .aula-guiada div { border-color: rgb(255 255 255 / .15); }
+.aula-guiada thead { background: rgb(255 255 255 / .08); }
+.aula-guiada blockquote { color: #fff; }

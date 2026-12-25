@@ -11,7 +11,7 @@ const ABAS = [
 ] as const;
 type Id = (typeof ABAS)[number]["id"];
 
-export function AbasAula({ paineis, inicial = "video", qtdExercicios }: { paineis: Record<Id, ReactNode>; inicial?: Id; qtdExercicios: number }) {
+export function AbasAula({ paineis, inicial = "video", qtdExercicios, rotuloAula }: { paineis: Record<Id, ReactNode>; inicial?: Id; qtdExercicios: number; rotuloAula?: string }) {
   const [aba, setAba] = useState<Id>(inicial);
   const ref = useRef<HTMLDivElement>(null);
   const [m, setM] = useState({ left: 0, width: 0 });
@@ -26,7 +26,7 @@ export function AbasAula({ paineis, inicial = "video", qtdExercicios }: { painei
         {ABAS.map(({ id, t, i: I }) => (
           <button key={id} data-aba={id} role="tab" aria-selected={aba === id} aria-controls={`painel-${id}`} onClick={() => setAba(id)}
             className={cn("inline-flex shrink-0 items-center gap-2 whitespace-nowrap px-4 py-3 text-sm font-semibold transition-colors", aba === id ? "text-texto" : "text-texto-suave hover:text-texto")}>
-            <I className="h-4 w-4" /> {t}
+            <I className="h-4 w-4" /> {id === "video" && rotuloAula ? rotuloAula : t}
             {id === "exercicios" && <span className="num rounded-full bg-superficie-alta px-1.5 text-[0.6875rem]">{qtdExercicios}</span>}
           </button>
         ))}
